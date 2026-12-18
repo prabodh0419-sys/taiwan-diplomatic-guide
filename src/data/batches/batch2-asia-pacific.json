@@ -1,0 +1,2052 @@
+[
+  {
+    "id": "south-korea",
+    "isoCode": "KR",
+    "name": { "zh": "南韓", "en": "South Korea" },
+    "officialName": { "zh": "大韓民國", "en": "Republic of Korea" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#FFFFFF", "#CD2E3A", "#0047A0"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1993,
+      "establishedDate": "1993-11-25",
+      "missionName": {
+        "zh": "駐台北韓國代表部",
+        "en": "Korean Mission in Taipei"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 15 樓 1506 室（國貿大樓）",
+        "en": "Suite 1506, 15F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2758-8320",
+      "website": "https://overseas.mofa.go.kr/tw-zh/index.do",
+      "services": [
+        { "zh": "韓國簽證與領務服務", "en": "Visas & Consular Affairs" },
+        { "zh": "臺韓半導體與科技交流", "en": "Semiconductor & Tech Exchange" },
+        { "zh": "韓流文化與觀光推廣", "en": "K-Culture & Tourism Promotion" },
+        { "zh": "旅臺韓僑與留學事務", "en": "Korean Community & Study Ties" }
+      ]
+    },
+    "tagline": {
+      "zh": "東亞數位與文化創新強國，與臺灣同為全球半導體重鎮且雙向觀光極為熱絡。",
+      "en": "East Asian tech and cultural powerhouse linked with Taiwan in semiconductors, trade, and record tourism."
+    },
+    "summary": {
+      "zh": "駐台北韓國代表部自 1993 年成立以來，積極促進臺韓經貿、航空、打工度假與文化交流。兩國同居全球先進晶片、面板與資通訊供應鏈關鍵位置，K-POP、影視與美食亦深植臺灣日常生活。",
+      "en": "Established in 1993, the Korean Mission in Taipei fosters dynamic ties in advanced electronics, bilateral aviation, working-holiday visas, and K-culture—while Taiwan and South Korea serve as pillars of the global semiconductor ecosystem."
+    },
+    "tags": [
+      { "zh": "半導體與 ICT", "en": "Tech & Memory Chips" },
+      { "zh": "韓流文化創意", "en": "K-Culture" },
+      { "zh": "臺韓免簽互訪", "en": "Tourism & Exchange" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1790768423415-42e38da3a76c?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "首爾景福宮朝鮮王朝宮殿與背後壯麗北岳山景致",
+          "en": "Gyeongbokgung Palace Framed by Mountain Peaks in Seoul"
+        },
+        "location": { "zh": "首爾景福宮", "en": "Seoul, South Korea" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1754297098386-fd44e780cb9d?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "韓國傳統彩繪丹青宮殿屋簷建築工藝",
+          "en": "Traditional Korean Palace Architecture at Gyeongbokgung"
+        },
+        "location": { "zh": "首爾古宮建築", "en": "Gyeongbokgung, Seoul" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1768006378015-2cb810dbeb90?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "秋楓掩映下的首爾景福宮庭園與池畔風光",
+          "en": "Autumn Colors Across Gyeongbokgung Palace Grounds"
+        },
+        "location": { "zh": "首爾秋季宮苑", "en": "Autumn in Seoul" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "東北亞朝鮮半島南半部，東臨東海、西瀕黃海、南接朝鮮海峽",
+          "en": "Southern half of the Korean Peninsula in East Asia, surrounded by sea on three sides"
+        },
+        "area": { "zh": "100,413 平方公里（約臺灣面積 2.8 倍）", "en": "100,413 km² (~2.8x size of Taiwan)" },
+        "climate": {
+          "zh": "溫帶季風氣候，四季分明，春季櫻花與秋季楓紅極具魅力",
+          "en": "Temperate continental-monsoon climate with four distinct seasons"
+        },
+        "capital": { "zh": "首爾", "en": "Seoul" }
+      },
+      "demographics": {
+        "population": { "zh": "約 5,170 萬人", "en": "Approx. 51.7 Million" },
+        "ethnicGroups": {
+          "zh": "單一民族性極高，主要為韓民族（朝鮮族），近年外籍定居與留學人口穩步增加",
+          "en": "Highly homogeneous Korean population with growing international and student communities"
+        },
+        "officialLanguages": {
+          "zh": "韓語（使用 15 世紀創製之科學表音文字「韓字 Hangul」）",
+          "en": "Korean (written in the scientific Hangul script)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 1.87 兆美元（亞洲第四大、全球前十二大經濟體）", "en": "Approx. US$1.87 Trillion (OECD major economy)" },
+        "mainIndustries": {
+          "zh": "記憶體與晶圓半導體、智慧手機、電動車與電池、造船工業及流行文化產業",
+          "en": "Memory chips & semiconductors, electronics, EVs & batteries, shipbuilding, and K-content"
+        },
+        "currency": { "zh": "韓元 (KRW)", "en": "South Korean Won (KRW)" },
+        "taiwanTradeHighlight": {
+          "zh": "南韓為臺灣第五大貿易夥伴與重要記憶體／半導體設備貿易對象，臺韓直航密布首爾、釜山、濟州與大邱",
+          "en": "Taiwan's 5th largest trading partner with deep semiconductor trade and dense direct flights across Seoul, Busan & Jeju"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "韓國春節（Seollal）、秋夕中秋節（Chuseok）與釜山國際電影節",
+          "en": "Seollal (Lunar New Year), Chuseok (Harvest Festival), and Busan International Film Festival"
+        },
+        "cuisine": {
+          "zh": "辛奇泡菜（Kimchi，UNESCO 無形文化遺產）、韓式烤肉、石鍋拌飯與炸雞配啤酒",
+          "en": "Kimchi (UNESCO Intangible Heritage), Korean BBQ, Bibimbap, and Chimaek"
+        },
+        "worldHeritage": {
+          "zh": "昌德宮、佛國寺與石窟庵、慶州歷史區及濟州火山島與熔岩洞窟等 16 處遺產",
+          "en": "16 UNESCO Sites including Changdeokgung Palace, Gyeongju Historic Areas & Jeju Volcanic Island"
+        },
+        "funFact": {
+          "zh": "現任駐台北韓國代表黃載皓博士早年於臺灣中國文化大學及政治大學求學研究，是通曉流利中文的資深「知臺派」學者型外交代表",
+          "en": "Current Representative Dr. Hwang Jaeho earned his B.A. in Taipei and speaks fluent Mandarin—a veteran scholar-diplomat of Taiwan affairs"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "駐台北韓國代表部代表", "en": "Representative, Korean Mission in Taipei" },
+      "name": { "zh": "黃載皓", "en": "Dr. Hwang Jaeho (황재호)" },
+      "initials": "HJ",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 7 月就任駐台北韓國代表部代表（中國文化大學校友、著名「知臺派」學者外交代表）",
+        "en": "Assumed office in Jul 2026 (Chinese Culture University alumnus & renowned Taiwan specialist)"
+      },
+      "education": {
+        "zh": "臺灣中國文化大學東方語文學系俄文組學士、英國倫敦政經學院（LSE）國際關係博士",
+        "en": "B.A. in Oriental Languages (Chinese Culture Univ., Taipei); Ph.D. in International Relations (LSE)"
+      },
+      "careerTimeline": [
+        {
+          "period": "1989–1990s",
+          "role": {
+            "zh": "負笈臺灣就讀中國文化大學並曾任國立政治大學國際關係研究中心訪問學者",
+            "en": "Studied in Taipei at Chinese Culture University and served as Visiting Scholar at NCCU"
+          }
+        },
+        {
+          "period": "學界深耕",
+          "role": {
+            "zh": "出任韓國外國語大學（HUFS）國際學部教授兼全球戰略合作研究院院長",
+            "en": "Professor of International Studies at Hankuk University of Foreign Studies & Institute Director"
+          }
+        },
+        {
+          "period": "國安諮詢",
+          "role": {
+            "zh": "擔任大韓民國總統府青瓦臺國家安保室諮詢委員，深度參與印太與東亞安全政策",
+            "en": "Advisory Member to the National Security Office at the Presidential Blue House"
+          }
+        },
+        {
+          "period": "2026.07–現今",
+          "role": {
+            "zh": "出任駐台北韓國代表部代表，以流利中文與學政經驗深化臺韓晶片與文化合作",
+            "en": "Representative of Korean Mission in Taipei, advancing bilateral semiconductor & cultural ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "singapore",
+    "isoCode": "SG",
+    "name": { "zh": "新加坡", "en": "Singapore" },
+    "officialName": { "zh": "新加坡共和國", "en": "Republic of Singapore" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#EF3340", "#FFFFFF", "#121212"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1979,
+      "establishedDate": "1979-01-01",
+      "missionName": {
+        "zh": "新加坡駐台北商務辦事處",
+        "en": "Singapore Trade Office in Taipei"
+      },
+      "address": {
+        "zh": "臺北市大安區仁愛路四段 85 號 9 樓",
+        "en": "9F, No. 85, Sec. 4, Ren'ai Rd., Da'an Dist., Taipei"
+      },
+      "phone": "(02) 2772-1940",
+      "website": "https://www.mfa.gov.sg/taipei",
+      "services": [
+        { "zh": "領事服務與簽證諮詢", "en": "Consular & Visa Services" },
+        { "zh": "臺星 ASTEP 貿易投資推廣", "en": "ASTEP Trade & Investment" },
+        { "zh": "科技新創與金融科技對接", "en": "FinTech & Startup Collaboration" },
+        { "zh": "高教與雙語政策交流", "en": "Education & Bilingual Policy" }
+      ]
+    },
+    "tagline": {
+      "zh": "東南亞金融與航運樞紐「花園城市」，與臺灣簽署《臺星經濟夥伴協定》（ASTEP）並維持深厚往來。",
+      "en": "Southeast Asia's Garden City and financial hub—bound with Taiwan by the landmark ASTEP free trade pact."
+    },
+    "summary": {
+      "zh": "新加坡與臺灣於 2013 年簽署《臺星經濟夥伴協定》（ASTEP），是臺灣與東南亞國協（ASEAN）成員國簽署的第一個自由貿易協定。雙方在半導體投資、金融科技、海運物流、軍事訓練交流（星光計畫）及觀光方面互動極為深厚。",
+      "en": "Singapore and Taiwan signed the landmark ASTEP economic partnership agreement in 2013—Taiwan's first FTA with an ASEAN nation—underpinning massive two-way trade in semiconductors, wealth management, maritime logistics, and tourism."
+    },
+    "tags": [
+      { "zh": "臺星 ASTEP", "en": "ASTEP Trade Pact" },
+      { "zh": "亞太金融中心", "en": "Financial Hub" },
+      { "zh": "花園城市", "en": "Garden City" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1506092354914-509dc4bff79c?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "新加坡濱海灣金沙酒店建築群與海灣天際線",
+          "en": "Marina Bay Sands and Waterfront Skyline in Singapore"
+        },
+        "location": { "zh": "新加坡濱海灣", "en": "Marina Bay, Singapore" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1747582587612-de6061c9abad?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "夜幕下燈火璀璨的濱海灣金沙與現代建築群",
+          "en": "Illuminated Marina Bay Sands Architecture at Night"
+        },
+        "location": { "zh": "濱海灣夜景", "en": "Marina Bay Night" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1686455746257-7f063846e3cb?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "暮色降臨下的新加坡金融區與港灣全景",
+          "en": "Evening View of the Singapore Financial District Skyline"
+        },
+        "location": { "zh": "新加坡金融中心", "en": "Singapore CBD" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "東南亞馬來半島南端島嶼城市國家，扼守麻六甲海峽與南海國際航運咽喉",
+          "en": "Island city-state at the southern tip of the Malay Peninsula guarding the Strait of Malacca"
+        },
+        "area": { "zh": "735 平方公里（約三個臺北市大小）", "en": "735 km²" },
+        "climate": {
+          "zh": "赤道熱帶雨林氣候，終年高溫多雨，城市綠化與遮蔭設計全球頂尖",
+          "en": "Equatorial tropical climate softened by urban greenery and biophilic architecture"
+        },
+        "capital": { "zh": "新加坡市（城邦國家）", "en": "Singapore (City-State)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 604 萬人", "en": "Approx. 6.04 Million" },
+        "ethnicGroups": {
+          "zh": "多元種族和諧社會：華裔（約 74%）、馬來裔（約 13.5%）、印度裔（約 9%）及歐亞裔",
+          "en": "Multiracial society: Chinese (~74%), Malay (~13.5%), Indian (~9%), and Eurasian communities"
+        },
+        "officialLanguages": {
+          "zh": "英語、華語、馬來語、淡米爾語（四種官方語言，英語為行政與商業主要工作語）",
+          "en": "English, Mandarin, Malay & Tamil (four official languages)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 5,300 億美元（人均 GDP 居亞洲第一）", "en": "Approx. US$530 Billion (Highest GDP per capita in Asia)" },
+        "mainIndustries": {
+          "zh": "國際金融與財富管理、半導體晶圓與精煉石化、全球貨櫃航運轉口港及生醫研發",
+          "en": "Banking & wealth management, semiconductor fabs, maritime transshipment, refining & biomedtech"
+        },
+        "currency": { "zh": "新加坡元 (SGD)", "en": "Singapore Dollar (SGD)" },
+        "taiwanTradeHighlight": {
+          "zh": "受惠《臺星經濟夥伴協定》（ASTEP），新加坡長年位居臺灣前五大貿易夥伴，且星國晶圓廠與金融投資與臺灣高度連結",
+          "en": "Taiwan's top-5 trading partner via ASTEP, featuring deep cross-investments in wafer fabrication and wealth management"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "跨多元族群慶典：農曆新年、開齋節（Hari Raya）、屠妖節（Deepavali）與國慶慶典",
+          "en": "Chinese New Year, Hari Raya Puasa, Deepavali, and National Day Parade (Aug 9)"
+        },
+        "cuisine": {
+          "zh": "小販中心飲食文化入列 UNESCO 無形文化遺產——海南雞飯、辣椒螃蟹、肉骨茶與叻沙",
+          "en": "Hawker Culture (UNESCO Intangible Heritage): Hainanese Chicken Rice, Chili Crab, Bak Kut Teh & Laksa"
+        },
+        "worldHeritage": {
+          "zh": "新加坡植物園（Singapore Botanic Gardens — 全球首座熱帶植物園世界遺產）",
+          "en": "Singapore Botanic Gardens (UNESCO World Heritage Site)"
+        },
+        "funFact": {
+          "zh": "樟宜機場常年蟬聯全球最佳機場，機場內的「星耀樟宜」擁有高達 40 公尺的世界最高室內瀑布「雨漩渦」",
+          "en": "Changi Airport's Jewel complex houses the 40-meter Rain Vortex—the world's tallest indoor waterfall"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "新加坡駐台北商務辦事處代表", "en": "Trade Representative, Singapore Trade Office in Taipei" },
+      "name": { "zh": "符秀麗", "en": "Foo Teow Lee" },
+      "initials": "FL",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 1 月就任代表（前任駐法國暨葡萄牙大使、外交學院院長）",
+        "en": "Assumed office in Taipei in Jan 2026 (former Ambassador to France & Portugal)"
+      },
+      "education": {
+        "zh": "新加坡國立大學藥劑學榮譽理學士（1995）、美國哈佛大學東亞區域研究碩士（2003，外交部獎學金）",
+        "en": "B.Sc. (Hons) Pharmacy (National Univ. of Singapore, 1995); M.A. East Asian Regional Studies (Harvard Univ., 2003)"
+      },
+      "careerTimeline": [
+        {
+          "period": "1995–2011",
+          "role": {
+            "zh": "加入新加坡外交部，先後派駐北京大使館擔任一等秘書、政務參事兼副館長",
+            "en": "Joined MFA Singapore (1995); served as Political Counsellor & Deputy Chief of Mission in Beijing"
+          }
+        },
+        {
+          "period": "2012–2016",
+          "role": {
+            "zh": "歷任新加坡外交部東南亞二司司長及外交部外交學院院長",
+            "en": "Director of Southeast Asia II Directorate & Dean of the MFA Diplomatic Academy"
+          }
+        },
+        {
+          "period": "2016–2025",
+          "role": {
+            "zh": "出任新加坡駐香港總領事（2016–2021）及駐法國暨葡萄牙特命全權大使（2021–2025）",
+            "en": "Consul-General in Hong Kong (2016–2021) & Ambassador to France and Portugal (2021–2025)"
+          }
+        },
+        {
+          "period": "2026.01–現今",
+          "role": {
+            "zh": "履新新加坡駐台北商務辦事處代表，深化臺星 ASTEP 經貿、數位與科技交流",
+            "en": "Trade Representative in Taipei, advancing ASTEP commerce, digital economy & innovation"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "australia",
+    "isoCode": "AU",
+    "name": { "zh": "澳大利亞", "en": "Australia" },
+    "officialName": { "zh": "澳大利亞聯邦", "en": "Commonwealth of Australia" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#012169", "#FFFFFF", "#E4002B"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1981,
+      "establishedDate": "1981-01-01",
+      "missionName": {
+        "zh": "澳洲辦事處",
+        "en": "Australian Office Taipei"
+      },
+      "address": {
+        "zh": "臺北市信義區松高路 9-11 號 27–28 樓（統一國際大樓）",
+        "en": "27–28F, No. 9-11, Songgao Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 8725-4100",
+      "website": "https://australia.org.tw/tpeichinese/home.html",
+      "services": [
+        { "zh": "澳洲簽證與公民領務", "en": "Visas & Australian Citizen Services" },
+        { "zh": "潔淨能源與關鍵礦產貿易", "en": "Clean Energy & Critical Minerals" },
+        { "zh": "原住民族與語言文化交流", "en": "First Nations & Cultural Links" },
+        { "zh": "赴澳留學與打工度假", "en": "Study in Australia & Working Holiday" }
+      ]
+    },
+    "tagline": {
+      "zh": "南半球能源與生技礦產大國，是臺灣重要液化天然氣供應國與青年打工度假首選地。",
+      "en": "Southern Hemisphere energy and innovation partner—supplying LNG and minerals to Taiwan while hosting vibrant youth exchanges."
+    },
+    "summary": {
+      "zh": "澳洲辦事處自 1981 年在臺設立，雙邊經貿高度互補：澳洲提供臺灣關鍵的液化天然氣（LNG）、煤炭、鐵礦砂、牛肉與農乳製品，臺灣則是澳洲重要資通訊科技產品來源與南島原住民族文化對話夥伴。",
+      "en": "Operating since 1981, the Australian Office Taipei oversees a deeply complementary relationship: Australia supplies Taiwan with LNG, critical minerals, and agri-food, while collaborating closely on clean hydrogen, working-holiday youth mobility, and First Nations heritage."
+    },
+    "tags": [
+      { "zh": "能源與關鍵礦產", "en": "Energy & Minerals" },
+      { "zh": "打工度假與留學", "en": "Working Holiday Hub" },
+      { "zh": "雪梨歌劇院大堡礁", "en": "Great Barrier Reef" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1524820197278-540916411e20?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "夕陽餘暉映照下的雪梨歌劇院帆船屋頂地標",
+          "en": "Sydney Opera House Glowing at Sunset"
+        },
+        "location": { "zh": "新南威爾斯州雪梨", "en": "Sydney, Australia" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1736134392311-5645796f340c?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "晴空萬里下的雪梨港灣與歌劇院海濱全景",
+          "en": "Sydney Opera House Across Sparkling Sydney Harbour"
+        },
+        "location": { "zh": "雪梨港灣", "en": "Sydney Harbour" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1785812945865-eee65953e6df?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "藍天襯托下的雪梨歌劇院現代建築幾何線條",
+          "en": "Architectural Sails of the Sydney Opera House"
+        },
+        "location": { "zh": "班尼朗角", "en": "Bennelong Point, Sydney" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "南半球大洋洲大陸與塔斯馬尼亞島國，東臨太平洋、西瀕印度洋",
+          "en": "Continent-country in the Southern Hemisphere between the Indian and Pacific oceans"
+        },
+        "area": { "zh": "7,692,024 平方公里（全球第六大國，獨佔整座大陸）", "en": "7,692,024 km² (World's 6th largest country)" },
+        "climate": {
+          "zh": "北部熱帶季風、內陸廣闊乾燥荒漠（Outback），東南部及沿海呈溫和地中海與溫帶氣候",
+          "en": "Tropical north, vast arid Outback interior, and temperate/Mediterranean southern coasts"
+        },
+        "capital": { "zh": "坎培拉（最大城市為雪梨與墨爾本）", "en": "Canberra (Largest cities: Sydney & Melbourne)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 2,720 萬人", "en": "Approx. 27.2 Million" },
+        "ethnicGroups": {
+          "zh": "多元移民社會：英愛及歐裔、亞裔（含數萬名旅澳臺僑）、澳洲原住民與托雷斯海峽島民",
+          "en": "Multicultural society spanning European, Asian (vibrant Taiwanese-Australian community) & First Nations peoples"
+        },
+        "officialLanguages": {
+          "zh": "英語（全國通用），並保存逾百種澳洲原住民族語言",
+          "en": "English alongside 100+ Aboriginal & Torres Strait Islander languages"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 1.8 兆美元（連續近三十年穩健成長之資源與服務經濟體）", "en": "Approx. US$1.8 Trillion" },
+        "mainIndustries": {
+          "zh": "鐵礦砂與鋰礦等關鍵礦產、液化天然氣（LNG）、畜牧穀物、高等教育輸出與金融科技",
+          "en": "Iron ore, lithium & critical minerals, LNG, beef & wheat, international education & fintech"
+        },
+        "currency": { "zh": "澳大利亞元 (AUD)", "en": "Australian Dollar (AUD)" },
+        "taiwanTradeHighlight": {
+          "zh": "澳洲長期為臺灣能源（LNG 與燃煤）及鐵礦砂最大供應國之一，雙方近年擴大綠氫、離岸風電及生物科技合作",
+          "en": "Top supplier of LNG, coal, iron ore, and beef to Taiwan, expanding partnership into green hydrogen and biotech"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "澳洲國慶日（1 月 26 日）、澳網公開賽（Australian Open）與雪梨燈光音樂節（Vivid Sydney）",
+          "en": "Australia Day (Jan 26), Australian Open Tennis, and Vivid Sydney"
+        },
+        "cuisine": {
+          "zh": "澳式精品咖啡（Flat White）、肉派、維吉麥醬（Vegemite）、帕夫洛娃蛋白霜甜點與優質牛排海鮮",
+          "en": "Flat White coffee culture, meat pies, Vegemite, Pavlova, and premium grass-fed beef"
+        },
+        "worldHeritage": {
+          "zh": "大堡礁、烏魯魯—卡塔丘塔國家公園、雪梨歌劇院與藍山等 20 處世界遺產",
+          "en": "20 UNESCO Sites including Great Barrier Reef, Uluru-Kata Tjuta & Sydney Opera House"
+        },
+        "funFact": {
+          "zh": "地球上逾八成原生哺乳動物與爬蟲類（如袋鼠、無尾熊、鴨嘴獸）皆為澳洲特有種；墨爾本的「小白咖啡 Flat White」文化風靡全球",
+          "en": "Over 80% of its native mammals (kangaroos, koalas, platypus) exist nowhere else on Earth, and Aussie coffee culture shaped global specialty cafés"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "澳洲辦事處代表", "en": "Representative, Australian Office Taipei" },
+      "name": { "zh": "馮國斌", "en": "Robert Fergusson" },
+      "initials": "RF",
+      "photoUrl": null,
+      "arrivalYear": 2023,
+      "arrivalDetail": {
+        "zh": "2023 年 11 月就任第十二任澳洲駐臺代表（具印太戰略與貿易雙重歷練）",
+        "en": "Appointed 12th Australian Representative in Taipei in Nov 2023"
+      },
+      "education": {
+        "zh": "雪梨大學法學與印尼研究雙學士、澳洲國立大學（ANU）國際法碩士",
+        "en": "Bachelor of Laws & Indonesian (Univ. of Sydney); Master of International Law (ANU)"
+      },
+      "careerTimeline": [
+        {
+          "period": "1996–2012",
+          "role": {
+            "zh": "任雪梨商務律師後加入外交貿易部（DFAT），派駐雅加達、香港及北京（政治戰略參事）",
+            "en": "Commercial lawyer before joining DFAT; posted to Jakarta, Hong Kong, and Beijing (Political Counsellor)"
+          }
+        },
+        {
+          "period": "2013–2016",
+          "role": {
+            "zh": "擔任澳洲外交部長東北亞與東南亞資深事務顧問",
+            "en": "Senior Adviser on North and Southeast Asia to the Australian Minister for Foreign Affairs"
+          }
+        },
+        {
+          "period": "2017–2021",
+          "role": {
+            "zh": "出任澳洲駐智利暨厄瓜多特命全權大使，隨後任 DFAT 內閣國會司及印尼海洋東南亞司主管",
+            "en": "Australian Ambassador to Chile and Ecuador; later Assistant Secretary at DFAT Canberra"
+          }
+        },
+        {
+          "period": "2023.11–現今",
+          "role": {
+            "zh": "就任澳洲辦事處代表，推動臺澳能源轉型、關鍵礦產、原住民族與高教互動",
+            "en": "Representative of Australian Office Taipei, advancing clean energy, minerals & Indigenous cultural links"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "new-zealand",
+    "isoCode": "NZ",
+    "name": { "zh": "紐西蘭", "en": "New Zealand" },
+    "officialName": { "zh": "紐西蘭", "en": "New Zealand (Aotearoa)" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#012169", "#CC142B", "#FFFFFF"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1987,
+      "establishedDate": "1987-01-01",
+      "missionName": {
+        "zh": "紐西蘭商工辦事處",
+        "en": "New Zealand Commerce and Industry Office (NZCIO)"
+      },
+      "address": {
+        "zh": "臺北市信義區松智路 1 號 9 樓（華新麗華大樓）",
+        "en": "9F, No. 1, Songzhi Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2720-5228",
+      "website": "https://www.nzcio.com",
+      "services": [
+        { "zh": "臺紐 ANZTEC 經濟合作協定業務", "en": "ANZTEC Trade Agreement Facilitation" },
+        { "zh": "乳製品奇異果與農產貿易", "en": "Dairy, Kiwifruit & Agri-Food Trade" },
+        { "zh": "毛利與臺灣原住民族交流", "en": "Māori & Austronesian Cultural Ties" },
+        { "zh": "教育影視與打工度假推廣", "en": "Education, Film & Working Holiday" }
+      ]
+    },
+    "tagline": {
+      "zh": "「長白雲之鄉」與南島文化發源連結之邦，與臺灣簽署高標準《臺紐經濟合作協定》（ANZTEC）。",
+      "en": "Aotearoa, Land of the Long White Cloud—sharing ANZTEC free trade and Austronesian Māori–Taiwanese heritage."
+    },
+    "summary": {
+      "zh": "紐西蘭與臺灣於 2013 年簽署並生效《臺紐經濟合作協定》（ANZTEC），為臺灣與已開發國家簽署的首部全面性經貿協定，包含首創的「原住民族合作專章」，雙邊乳製品、奇異果與南島文化交流成果豐碩。",
+      "en": "Bound since 2013 by the landmark ANZTEC agreement—Taiwan's first comprehensive FTA with a developed economy, uniquely featuring an Indigenous Peoples cooperation chapter—New Zealand and Taiwan thrive across dairy, kiwifruit, and Māori–Austronesian cultural links."
+    },
+    "tags": [
+      { "zh": "臺紐 ANZTEC", "en": "ANZTEC FTA" },
+      { "zh": "毛利南島文化", "en": "Māori & Austronesian" },
+      { "zh": "奇異果乳製品", "en": "Kiwifruit & Dairy" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1786341899923-969bbc53c564?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "南島峽灣國家公園米爾福德峽灣主教冠峰壯麗倒影",
+          "en": "Mitre Peak Rising Above Milford Sound in Fiordland"
+        },
+        "location": { "zh": "米爾福德峽灣", "en": "Milford Sound, South Island" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1547314283-befb6cc5cf29?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "皇后鎮瓦卡蒂普湖與南阿爾卑斯山脈全景",
+          "en": "Queenstown and Lake Wakatipu Framed by the Southern Alps"
+        },
+        "location": { "zh": "皇后鎮瓦卡蒂普湖", "en": "Queenstown, New Zealand" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1602366242300-7ba8b37a16ec?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "峽灣純淨水域與瀑布飛瀉的原始自然保護地",
+          "en": "Pristine Glacial Waters of Fiordland National Park"
+        },
+        "location": { "zh": "峽灣國家公園", "en": "Fiordland, New Zealand" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "南太平洋西南部，由北島（Te Ika-a-Māui）與南島（Te Waipounamu）及離島組成",
+          "en": "Southwestern Pacific island nation comprising the North and South Islands"
+        },
+        "area": { "zh": "268,021 平方公里（約臺灣 7.4 倍大）", "en": "268,021 km² (~7.4x size of Taiwan)" },
+        "climate": {
+          "zh": "溫帶海洋性氣候，北島溫暖、南島冬季冰川雪山壯麗",
+          "en": "Temperate maritime climate with mild north and alpine glacial south"
+        },
+        "capital": { "zh": "威靈頓（最大城市為奧克蘭）", "en": "Wellington (Largest city: Auckland)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 530 萬人", "en": "Approx. 5.3 Million" },
+        "ethnicGroups": {
+          "zh": "歐裔（約 68%）、原住民毛利人（Māori 約 17.8%）、亞裔及太平洋島民社群",
+          "en": "European (~68%), Indigenous Māori (~17.8%), Asian, and Pacific Peoples"
+        },
+        "officialLanguages": {
+          "zh": "英語、毛利語（Te Reo Māori）及紐西蘭手語（NZSL）",
+          "en": "English, Te Reo Māori & New Zealand Sign Language"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 2,580 億美元", "en": "Approx. US$258 Billion" },
+        "mainIndustries": {
+          "zh": "乳製品（恆天然）、黃金奇異果（Zespri）、牛羊肉、地熱與水力綠能、電影特效與觀光",
+          "en": "Dairy, kiwifruit, lamb & beef, geothermal energy, film VFX (Wētā) & eco-tourism"
+        },
+        "currency": { "zh": "紐西蘭元 (NZD)", "en": "New Zealand Dollar (NZD)" },
+        "taiwanTradeHighlight": {
+          "zh": "《臺紐 ANZTEC 協定》自 2025 年起邁向幾乎全面零關稅，紐西蘭奇異果、奶油、蘋果與櫻桃在臺灣市佔率極高",
+          "en": "ANZTEC unlocks near-total tariff elimination; NZ kiwifruit, dairy, apples, and cherries are household favorites in Taiwan"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "毛利新年星宿節（Matariki，國定假日）與懷唐伊日（Waitangi Day，2 月 6 日）",
+          "en": "Matariki (Māori New Year) and Waitangi Day (Feb 6)"
+        },
+        "cuisine": {
+          "zh": "毛利傳統地窯燜烤（Hāngī）、鮮甜藍貽貝（Green-lipped Mussels）、Hokey Pokey 冰淇淋與白蘇維翁白酒",
+          "en": "Traditional Māori Hāngī earth-oven feast, Greenshell mussels, Hokey Pokey ice cream & Marlborough Sauvignon Blanc"
+        },
+        "worldHeritage": {
+          "zh": "蒂瓦希波烏納穆西南紐西蘭自然區、東加里羅國家公園與亞南極群島",
+          "en": "Te Wahipounamu (South West NZ), Tongariro National Park & Sub-Antarctic Islands (UNESCO)"
+        },
+        "funFact": {
+          "zh": "毛利人屬南島語族大家庭的一支，與臺灣原住民族在語言詞彙與歷史航海遷徙上淵源深厚；同時紐西蘭也是全球第一個賦予女性投票權的國家（1893 年）",
+          "en": "Māori share Austronesian linguistic roots tracing back to Taiwan, and NZ became the world's first self-governing nation to grant women the vote (1893)"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "紐西蘭商工辦事處代表", "en": "Director, New Zealand Commerce and Industry Office" },
+      "name": { "zh": "梁思齊", "en": "Chris Langley (Christopher John Langley)" },
+      "initials": "CL",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 4 月就任紐西蘭商工辦事處代表（前任駐巴西大使與貿易談判專家）",
+        "en": "Assumed office as Director of NZCIO Taipei in Apr 2025 (former Ambassador to Brazil)"
+      },
+      "education": {
+        "zh": "紐西蘭外交貿易部（MFAT）資深職業外交與貿易談判官員（公開簡歷未另揭露大學學位）",
+        "en": "Senior Career Trade & Foreign Policy Diplomat, NZ Ministry of Foreign Affairs and Trade (MFAT)"
+      },
+      "careerTimeline": [
+        {
+          "period": "1999–2010s",
+          "role": {
+            "zh": "1999 年進入紐西蘭外交貿易部，專精 APEC、自貿協定談判（含紐中 FTA）與國際安全事務",
+            "en": "Joined MFAT in 1999; specialized in APEC, FTA negotiations, and international security"
+          }
+        },
+        {
+          "period": "駐外與顧問",
+          "role": {
+            "zh": "先後派駐印尼與智利大使館，並擔任紐西蘭外交部長及貿易部長資深顧問",
+            "en": "Posted to NZ Embassies in Indonesia & Chile; Senior Adviser to NZ Foreign & Trade Ministers"
+          }
+        },
+        {
+          "period": "2018–2021",
+          "role": {
+            "zh": "出任紐西蘭駐巴西特命全權大使，拓展南美洲農貿與外交夥伴關係",
+            "en": "Ambassador of New Zealand to Brazil (2018–2021)"
+          }
+        },
+        {
+          "period": "2025.04–現今",
+          "role": {
+            "zh": "接任紐西蘭商工辦事處（NZCIO）代表，推展 ANZTEC 全面降稅後的經貿與毛利文化互動",
+            "en": "Director of NZCIO Taipei, driving post-ANZTEC commerce, clean energy & Indigenous ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "india",
+    "isoCode": "IN",
+    "name": { "zh": "印度", "en": "India" },
+    "officialName": { "zh": "印度共和國", "en": "Republic of India" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#FF9933", "#FFFFFF", "#138808"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1995,
+      "establishedDate": "1995-01-01",
+      "missionName": {
+        "zh": "印度台北協會",
+        "en": "India-Taipei Association (ITA)"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 17 樓 1708 室（國貿大樓）",
+        "en": "Suite 1708, 17F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2757-6112",
+      "website": "https://www.india.org.tw/",
+      "services": [
+        { "zh": "赴印電子與商務簽證", "en": "India Visas & Consular Services" },
+        { "zh": "臺印半導體與電子製造合作", "en": "Semiconductor & EMS Cooperation" },
+        { "zh": "勞務合作備忘錄與人才媒合", "en": "Mobility & Talent Partnership" },
+        { "zh": "瑜伽文化與高教獎學金", "en": "Yoga, Culture & STEM Scholars" }
+      ]
+    },
+    "tagline": {
+      "zh": "全球人口第一大國與「新南向政策」關鍵樞紐，近年與臺灣在半導體設廠、AI 工程師及醫療領域合作爆發性成長。",
+      "en": "World's most populous democracy and New Southbound partner—rapidly deepening semiconductor, STEM, and labor ties with Taiwan."
+    },
+    "summary": {
+      "zh": "印度台北協會（ITA）自 1995 年成立，見證臺印關係在近年急速升溫。隨印度大力推動「印度製造」與半導體生態系，鴻海、力積電等臺灣科技業者與印度夥伴展開密切合作，雙方亦簽署勞務合作備忘錄促進產業人才互通。",
+      "en": "Established in 1995, the India-Taipei Association oversees surging bilateral ties as Taiwan's electronics and semiconductor leaders invest in India's 'Make in India' ecosystem alongside new STEM academic and labor-mobility agreements."
+    },
+    "tags": [
+      { "zh": "新南向關鍵夥伴", "en": "New Southbound Hub" },
+      { "zh": "半導體與工程人才", "en": "Semiconductors & STEM" },
+      { "zh": "泰姬瑪哈陵文化", "en": "Taj Mahal & Yoga" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "阿格拉泰姬瑪哈陵白色大理石陵寢與鏡面水池倒影",
+          "en": "Taj Mahal and Reflecting Pool at Sunrise in Agra"
+        },
+        "location": { "zh": "北方邦阿格拉", "en": "Agra, India" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1705861145715-3c6faa47d1be?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "「粉紅城市」齋浦爾風之宮殿（Hawa Mahal）精緻蜂巢窗格立面",
+          "en": "Intricate Sandstone Facade of Hawa Mahal in Jaipur"
+        },
+        "location": { "zh": "拉賈斯坦邦齋浦爾", "en": "Jaipur, Rajasthan" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1761646826240-2fd9906fda28?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "千年聖城瓦拉納西恆河畔晨曦階梯與河岸生活",
+          "en": "Historic Riverfront Ghats Along the Ganges in Varanasi"
+        },
+        "location": { "zh": "瓦拉納西恆河", "en": "Varanasi, India" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "南亞印度次大陸主體，北倚喜馬拉雅山脈，南伸入印度洋、西臨阿拉伯海、東瀕孟加拉灣",
+          "en": "South Asian subcontinent bounded by the Himalayas to the north and the Indian Ocean to the south"
+        },
+        "area": { "zh": "3,287,263 平方公里（全球第七大國）", "en": "3,287,263 km² (7th largest country)" },
+        "climate": {
+          "zh": "橫跨喜馬拉雅高山寒帶、塔爾沙漠至熱帶季風氣候，雨季（Monsoon）極為鮮明",
+          "en": "Alpine Himalayas, arid Thar Desert, and tropical monsoon plains"
+        },
+        "capital": { "zh": "新德里（金融娛樂中心為孟買、科技重鎮為班加羅爾）", "en": "New Delhi (Tech hub: Bengaluru)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 14.5 億人（全球人口第一大國，青年人口比例極高）", "en": "Approx. 1.45 Billion (World's #1 most populous nation)" },
+        "ethnicGroups": {
+          "zh": "印度-雅利安人、達羅毗荼人及東北部藏緬與多元族群共構之文化大熔爐",
+          "en": "Richly diverse Indo-Aryan, Dravidian, and northeastern Tibeto-Burman communities"
+        },
+        "officialLanguages": {
+          "zh": "印地語與英語（聯邦行政官方語言），憲法另承認 22 種主要地方語言",
+          "en": "Hindi & English (federal official), plus 22 constitutionally scheduled regional languages"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 3.9 兆美元（全球第五大且成長最快的 major 經濟體）", "en": "Approx. US$3.9 Trillion (Fastest-growing major economy)" },
+        "mainIndustries": {
+          "zh": "軟體外包與 IT 服務、製藥學名藥、電子組裝製造、汽車工業、太空科技與電影產業（寶萊塢）",
+          "en": "IT & software services, pharmaceuticals, electronics assembly, automotive, space tech & cinema"
+        },
+        "currency": { "zh": "印度盧比 (INR)", "en": "Indian Rupee (INR)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣企業如鴻海、台達電、中鋼積極布局印度，雙邊在半導體晶圓技術授權、IT 人才及勞務合作持續升溫",
+          "en": "Major Taiwanese tech hubs (Foxconn, Delta) operate in India alongside semiconductor fab licensing and STEM talent exchange"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "排燈節（Diwali）、灑紅節（Holi）與國際瑜伽日（6 月 21 日）",
+          "en": "Diwali (Festival of Lights), Holi (Festival of Colors) & International Yoga Day"
+        },
+        "cuisine": {
+          "zh": "各式瑪莎拉香料咖哩、坦都里烤餅（Naan）、印度香飯（Biryani）與香料奶茶（Masala Chai）",
+          "en": "Spiced curries, Tandoori Naan, fragrant Biryani, Masala Dosa, and Masala Chai"
+        },
+        "worldHeritage": {
+          "zh": "泰姬瑪哈陵、阿姜陀石窟、紅堡與齋浦爾粉紅城等 43 處世界遺產",
+          "en": "43 UNESCO World Heritage Sites including the Taj Mahal, Ajanta Caves & Jaipur City"
+        },
+        "funFact": {
+          "zh": "古印度數學家發明了「零（0）」的概念與十進位系統；印度太空組織（ISRO）亦成為首個成功登陸月球南極的國家機構",
+          "en": "Ancient India gifted mathematics the concept of zero and decimal system; modern India became the first nation to land near the lunar south pole"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "印度台北協會會長", "en": "Director General, India-Taipei Association" },
+      "name": { "zh": "德寧瀚", "en": "Ninad Satishchandra Deshpande" },
+      "initials": "ND",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 1 月 2 日就任印度台北協會會長（資深印度外務服務處外交官）",
+        "en": "Assumed office as Director General of ITA on Jan 2, 2026 (2005-batch IFS diplomat)"
+      },
+      "education": {
+        "zh": "國際政治研究學位（早年曾歷練汽車工業界、大學兼任講師及國際事務記者）",
+        "en": "Research Degree in International Politics (former automotive professional, lecturer & journalist)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2005–2010s",
+          "role": {
+            "zh": "2005 年加入印度外務服務處（IFS），曾派駐北京大使館三等秘書及駐上海副總領事",
+            "en": "Joined Indian Foreign Service (2005); posted to Beijing (3rd Secretary) & Shanghai (Deputy Consul General)"
+          }
+        },
+        {
+          "period": "部會與南亞",
+          "role": {
+            "zh": "歷任印度外交部東亞司（中國事務組）、多邊經貿司聯合秘書及駐孟加拉與駐新加坡副高級專員",
+            "en": "Served in MEA East Asia & MER Divisions, Dhaka (Political) and Singapore (Deputy High Commissioner)"
+          }
+        },
+        {
+          "period": "2023–2025",
+          "role": {
+            "zh": "出任印度駐世界貿易組織（WTO）大使暨副常任代表及駐日內瓦聯合國代表團要職",
+            "en": "Ambassador & Deputy Permanent Representative of India to the WTO & UN Geneva"
+          }
+        },
+        {
+          "period": "2026.01–現今",
+          "role": {
+            "zh": "就任印度台北協會（ITA）會長，持續推展臺印半導體、電子製造及教育人才合作",
+            "en": "Director General of India-Taipei Association, driving semiconductor, tech & talent ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "indonesia",
+    "isoCode": "ID",
+    "name": { "zh": "印尼", "en": "Indonesia" },
+    "officialName": { "zh": "印度尼西亞共和國", "en": "Republic of Indonesia" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#FF0000", "#FFFFFF", "#121212"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1971,
+      "establishedDate": "1971-06-01",
+      "missionName": {
+        "zh": "駐台北印尼經濟貿易代表處",
+        "en": "Indonesian Economic and Trade Office to Taipei (KDEI)"
+      },
+      "address": {
+        "zh": "臺北市內湖區瑞光路 550 號 6 樓（倫飛大樓）",
+        "en": "6F, No. 550, Ruiguang Rd., Neihu Dist., Taipei"
+      },
+      "phone": "(02) 8752-6170",
+      "website": "https://www.kdei-taipei.org",
+      "services": [
+        { "zh": "印尼護照與領務服務", "en": "Passports & Consular Affairs" },
+        { "zh": "移工福祉與技能培訓", "en": "Migrant Welfare & Entrepreneurship" },
+        { "zh": "能源煤炭與清真商品貿易", "en": "Energy, Coal & Halal Trade" },
+        { "zh": "留臺印尼學生與僑務", "en": "Indonesian Students in Taiwan" }
+      ]
+    },
+    "tagline": {
+      "zh": "全球最大群島國家與東協最大經濟體，在臺擁有超過三十萬名印尼鄉親與龐大農業能源經貿往來。",
+      "en": "World's largest archipelago and ASEAN's biggest economy—deeply interwoven with Taiwan's society, energy, and workforce."
+    },
+    "summary": {
+      "zh": "駐台北印尼經濟貿易代表處（KDEI Taipei）為東南亞最早在臺設處之一（源自 1971 年）。印尼不僅是臺灣最重要的煤炭、天然氣供應國與新南向投資重鎮，更有逾 30 萬名印尼看護工、漁工及學生在臺灣生活工作。",
+      "en": "Tracing its Taipei roots to 1971, KDEI Taipei oversees vital energy and halal trade alongside close societal ties—Taiwan hosts over 300,000 Indonesian workers, caregivers, and university students across the island."
+    },
+    "tags": [
+      { "zh": "東協最大經濟體", "en": "ASEAN Giant" },
+      { "zh": "萬島之國文化", "en": "17,000 Islands" },
+      { "zh": "在臺社群紐帶", "en": "Diaspora & Labor Ties" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1780748711983-75cb96f1bf76?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "爪哇中部的世界遺產婆羅浮屠大佛塔黎明雲海",
+          "en": "Ancient Borobudur Temple Complex at Dawn in Central Java"
+        },
+        "location": { "zh": "日惹婆羅浮屠", "en": "Borobudur, Java" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "峇里島布拉坦湖水神廟（Pura Ulun Danu Bratan）倒影",
+          "en": "Pura Ulun Danu Bratan Water Temple in Bali"
+        },
+        "location": { "zh": "峇里島水神廟", "en": "Bali, Indonesia" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "烏布德格拉朗層巒翠綠的熱帶梯田風景",
+          "en": "Tegallalang Emerald Rice Terraces in Ubud, Bali"
+        },
+        "location": { "zh": "峇里島烏布", "en": "Ubud, Bali" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "橫跨東南亞赤道海域，由超過 17,000 座島嶼組成（蘇門答臘、爪哇、加里曼丹、峇里島等）",
+          "en": "Equatorial archipelago straddling the Indian and Pacific oceans across 17,000+ islands"
+        },
+        "area": { "zh": "1,904,569 平方公里（全球最大群島國家）", "en": "1,904,569 km² (World's largest archipelagic state)" },
+        "climate": {
+          "zh": "熱帶雨林氣候，終年炎熱濕潤，分乾濕兩季",
+          "en": "Tropical equatorial climate with distinct dry and monsoon seasons"
+        },
+        "capital": { "zh": "雅加達（並規劃遷都東加里曼丹新首都努山塔拉）", "en": "Jakarta (Planned new capital: Nusantara)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 2 億 8,200 萬人（全球第四人口大國）", "en": "Approx. 282 Million (4th most populous nation)" },
+        "ethnicGroups": {
+          "zh": "爪哇族（約 40%）、巽他族（約 15.5%）及超過 1,300 個多元民族（國家格言：存異求同 Bhinneka Tunggal Ika）",
+          "en": "Javanese (~40%), Sundanese (~15.5%), and 1,300+ ethnic groups ('Unity in Diversity')"
+        },
+        "officialLanguages": {
+          "zh": "印尼語（Bahasa Indonesia），各地並通用爪哇語等逾 700 種地方語言",
+          "en": "Indonesian (Bahasa Indonesia) alongside 700+ regional languages"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 1.4 兆美元（東南亞最大經濟體，G20 成員）", "en": "Approx. US$1.4 Trillion (Largest economy in ASEAN)" },
+        "mainIndustries": {
+          "zh": "鎳礦與電動車電池供應鏈、煤炭天然氣、棕櫚油與咖啡農業、紡織製造與數位電商",
+          "en": "Nickel & EV battery supply chain, coal/LNG, palm oil & coffee, textiles & digital economy"
+        },
+        "currency": { "zh": "印尼盾 (IDR)", "en": "Indonesian Rupiah (IDR)" },
+        "taiwanTradeHighlight": {
+          "zh": "印尼為臺灣最主要的動力煤進口來源與東南亞農業合作夥伴，臺北車站周邊亦形成全臺最熱鬧的印尼假日文化圈",
+          "en": "Major coal and agri-commodity supplier to Taiwan, with vibrant Taiwanese agro-tech missions and a thriving Indonesian community in Taiwan"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "開齋節（Idul Fitri / Lebaran）返鄉團圓與峇里島寧靜日（Nyepi）",
+          "en": "Idul Fitri (Eid al-Fitr) Mudik homecoming & Balinese Nyepi Day of Silence"
+        },
+        "cuisine": {
+          "zh": "巴東牛肉（Rendang）、印尼沙嗲（Satay）、印尼炒飯（Nasi Goreng）與天貝（Tempeh）",
+          "en": "Spiced Beef Rendang, Satay skewers, Nasi Goreng fried rice & fermented Tempeh"
+        },
+        "worldHeritage": {
+          "zh": "婆羅浮屠寺廟群、普蘭巴南印度教神廟、科莫多國家公園及峇里島蘇巴克水利系統等 10 處遺產",
+          "en": "10 UNESCO Sites including Borobudur, Prambanan, Komodo National Park & Bali Subak Irrigation"
+        },
+        "funFact": {
+          "zh": "印尼蠟染布（Batik）入列聯合國無形文化遺產，全國每週五定為「蠟染服飾日」；同時也是全球僅見的野生科莫多巨蜥棲息地",
+          "en": "Indonesian Batik is a UNESCO Intangible Heritage celebrated weekly with 'Batik Fridays'; home to the prehistoric Komodo dragon"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "駐台北印尼經濟貿易代表處代表", "en": "Head of Office, KDEI Taipei" },
+      "name": { "zh": "艾吏福", "en": "Arif Sulistiyo" },
+      "initials": "AS",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arif_Sulistiyo_(cropped).jpeg?width=500",
+      "arrivalYear": 2024,
+      "arrivalDetail": {
+        "zh": "2024 年 10 月就任 KDEI 代表（曾任 KDEI 貿易組組長與印尼貿易部進口司司長）",
+        "en": "Assumed office in Oct 2024 (previously served as Head of Trade Division at KDEI Taipei)"
+      },
+      "education": {
+        "zh": "資訊科學學士（S.Kom.）暨資訊科學碩士（M.Kom.）",
+        "en": "Bachelor (S.Kom.) & Master (M.Kom.) of Computer Science"
+      },
+      "careerTimeline": [
+        {
+          "period": "早期公職",
+          "role": {
+            "zh": "長期服務於印尼貿易部（Kementerian Perdagangan），累積跨國貿易政策與數位治理經驗",
+            "en": "Senior career official at Indonesia's Ministry of Trade specializing in trade policy"
+          }
+        },
+        {
+          "period": "2020–2022",
+          "role": {
+            "zh": "首度派駐臺北擔任 KDEI 貿易組組長，開創協助在臺移工返鄉創業的培力計畫",
+            "en": "Head of Trade Division at KDEI Taipei, pioneering migrant entrepreneurship programs"
+          }
+        },
+        {
+          "period": "2022–2024",
+          "role": {
+            "zh": "返印尼擔任貿易部進口司司長（Director of Imports），統籌全國進口貿易規範",
+            "en": "Director of Imports at the Ministry of Trade of Indonesia"
+          }
+        },
+        {
+          "period": "2024.10–現今",
+          "role": {
+            "zh": "重返臺灣出任 KDEI 代表，強化臺印雙邊經貿媒合、清真商機與在臺移工權益",
+            "en": "Head of KDEI Taipei, strengthening trade, halal markets & Indonesian worker welfare in Taiwan"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "malaysia",
+    "isoCode": "MY",
+    "name": { "zh": "馬來西亞", "en": "Malaysia" },
+    "officialName": { "zh": "馬來西亞", "en": "Malaysia" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#010066", "#CC0001", "#FFCC00"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1983,
+      "establishedDate": "1983-01-01",
+      "missionName": {
+        "zh": "馬來西亞友誼及貿易中心",
+        "en": "Malaysian Friendship and Trade Centre, Taipei (MFTC)"
+      },
+      "address": {
+        "zh": "臺北市松山區敦化北路 102 號 8 樓（三和塑膠大樓）",
+        "en": "8F, No. 102, Dunhua N. Rd., Songshan Dist., Taipei"
+      },
+      "phone": "(02) 2713-2626",
+      "website": "https://www.kln.gov.my/web/twn_taipei",
+      "services": [
+        { "zh": "馬國護照簽證與領務", "en": "Passports, Visas & Consular Care" },
+        { "zh": "半導體封測與電子製造對接", "en": "OSAT & Electronics Supply Chain" },
+        { "zh": "清真食品與棕櫚油經貿推廣", "en": "Halal Food & Trade Promotion" },
+        { "zh": "馬來西亞留臺生及校友服務", "en": "Malaysian Students & Alumni" }
+      ]
+    },
+    "tagline": {
+      "zh": "多元族群文化交匯的東南亞電子封測重鎮，在臺留學生人數與雙邊晶片產業合作極為緊密。",
+      "en": "Multicultural ASEAN electronics and semiconductor packaging hub with massive Malaysian student and diaspora ties in Taiwan."
+    },
+    "summary": {
+      "zh": "馬來西亞友誼及貿易中心（MFTC）成立於 1983 年，與臺灣維繫跨越經貿、教育與觀光的多元連結。馬國檳城與居林是全球半導體封測重鎮，與臺灣電子廠互動密切；同時大馬更是臺灣最主要的僑外生來源國之一。",
+      "en": "Operating since 1983, MFTC Taipei oversees thriving ties between Malaysia and Taiwan across semiconductor packaging in Penang, halal trade, tourism, and higher education—Malaysia is consistently among Taiwan's top sources of international university students."
+    },
+    "tags": [
+      { "zh": "檳城晶片封測", "en": "Semiconductor OSAT" },
+      { "zh": "留臺校友逾十萬", "en": "Education Ties" },
+      { "zh": "多元南洋美食", "en": "Multicultural Food" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1774804755222-4ec52b31d8dd?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "吉隆坡暮色下閃耀的國油雙峰塔（Petronas Twin Towers）",
+          "en": "Petronas Twin Towers Illuminated at Dusk in Kuala Lumpur"
+        },
+        "location": { "zh": "吉隆坡雙峰塔", "en": "Kuala Lumpur, Malaysia" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1578564780301-bf5c828b6d69?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "雪蘭莪黑風洞（Batu Caves）壯麗石灰岩洞穴與興都教聖地",
+          "en": "Batu Caves Limestone Cliffs and Temple Complex"
+        },
+        "location": { "zh": "雪蘭莪黑風洞", "en": "Batu Caves, Selangor" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1641305012733-6ec9dc01918a?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "從升旗山俯瞰「東方矽谷」檳城喬治市港灣全景",
+          "en": "George Town and Penang Skyline Viewed from Penang Hill"
+        },
+        "location": { "zh": "檳城喬治市", "en": "George Town, Penang" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "東南亞核心地帶，分為馬來半島（西馬）與婆羅洲沙巴、砂拉越（東馬）兩大區域",
+          "en": "Divided by the South China Sea into Peninsular Malaysia and East Malaysia on Borneo"
+        },
+        "area": { "zh": "330,803 平方公里（約臺灣 9.2 倍大）", "en": "330,803 km² (~9.2x size of Taiwan)" },
+        "climate": {
+          "zh": "熱帶雨林氣候，終年溫暖濕潤，擁有地球最古老的熱帶雨林生態系",
+          "en": "Equatorial tropical rainforest climate with ancient biodiversity"
+        },
+        "capital": { "zh": "吉隆坡（聯邦行政中心位於布城 Putrajaya）", "en": "Kuala Lumpur (Administrative capital: Putrajaya)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 3,410 萬人", "en": "Approx. 34.1 Million" },
+        "ethnicGroups": {
+          "zh": "馬來裔及原住民（Bumiputera 約 70%）、華裔（約 22.6%）及印度裔（約 6.6%）多元共融",
+          "en": "Bumiputera / Malay & Indigenous (~70%), Chinese (~22.6%), and Indian (~6.6%) communities"
+        },
+        "officialLanguages": {
+          "zh": "馬來語（國語），英語、華語（含閩南、粵、客語）與淡米爾語亦極普及",
+          "en": "Malay (national), alongside widely spoken English, Mandarin/Chinese dialects & Tamil"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 4,450 億美元", "en": "Approx. US$445 Billion" },
+        "mainIndustries": {
+          "zh": "半導體封裝測試與電子製造、石油天然氣化工、棕櫚油與橡膠、清真認證產業及醫療觀光",
+          "en": "Semiconductor OSAT & electronics, oil & gas, palm oil & rubber, global Halal hub & tourism"
+        },
+        "currency": { "zh": "馬來西亞令吉 (MYR)", "en": "Malaysian Ringgit (MYR)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣長期為馬國前八大外資來源地，群聯、日月光等臺商深耕大馬，且超過十萬名馬國留臺校友構成緊密社會網絡",
+          "en": "Taiwan is a leading investor in Malaysia's electronics sector, supported by over 100,000 Malaysian alumni of Taiwanese universities"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "開齋節（Hari Raya Aidilfitri）、農曆新年、大寶森節（Thaipusam）與豐收節（Gawai / Kaamatan）",
+          "en": "Hari Raya Aidilfitri, Lunar New Year, Thaipusam & Borneo Harvest Festivals"
+        },
+        "cuisine": {
+          "zh": "椰漿飯（Nasi Lemak）、叻沙（Laksa）、沙嗲、肉骨茶、炒粿條與貓山王榴槤",
+          "en": "Nasi Lemak, Penang Laksa, Char Kway Teow, Bak Kut Teh & Musang King durian"
+        },
+        "worldHeritage": {
+          "zh": "馬六甲與喬治市海峽歷史城市、京那巴魯公園（神山）、姆魯山國家公園與尼亞洞（5 處遺產）",
+          "en": "5 UNESCO Sites including Historic Melaka & George Town, Kinabalu Park & Gunung Mulu"
+        },
+        "funFact": {
+          "zh": "馬來西亞留臺同學會是全球最具規模的臺灣校友組織之一，大馬歌手、導演與作家在臺灣華語藝文界屢創經典",
+          "en": "Home to one of the world's largest networks of Taiwanese university alumni, with Malaysian creators deeply shaping Sinophone music and cinema"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "馬來西亞友誼及貿易中心首席代表", "en": "President, Malaysian Friendship and Trade Centre" },
+      "name": { "zh": "黃奕瑞", "en": "Bong Yik Jui" },
+      "initials": "BY",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 8 月就任 MFTC 首席代表（曾任駐南寧首任總領事與駐曼谷公使）",
+        "en": "Assumed office as President of MFTC Taipei in Aug 2026 (Wisma Putra career diplomat)"
+      },
+      "education": {
+        "zh": "馬來西亞外交部（Wisma Putra）資深職業外交官（官方名錄未另公開大學學歷細節）",
+        "en": "Senior Career Diplomat, Ministry of Foreign Affairs of Malaysia (Wisma Putra)"
+      },
+      "careerTimeline": [
+        {
+          "period": "早期外派",
+          "role": {
+            "zh": "任職馬來西亞外交部（Wisma Putra），累積雙邊外交與區域事務經歷",
+            "en": "Career diplomatic officer at Wisma Putra across bilateral and Asian regional affairs"
+          }
+        },
+        {
+          "period": "2015–2010s",
+          "role": {
+            "zh": "出任馬來西亞駐南寧總領事館首任總領事，推動東協—大西南經貿連結",
+            "en": "Served as inaugural Consul General of Malaysia in Nanning, China"
+          }
+        },
+        {
+          "period": "2020s",
+          "role": {
+            "zh": "擔任馬來西亞駐泰國大使館公使兼副館長及駐聯合國亞太經社委員會（UNESCAP）代表",
+            "en": "Minister / Deputy Chief of Mission in Bangkok & Permanent Representative to UNESCAP"
+          }
+        },
+        {
+          "period": "2026.08–現今",
+          "role": {
+            "zh": "履新馬來西亞友誼及貿易中心（MFTC）首席代表，深化臺馬半導體、清真與教育合作",
+            "en": "President of MFTC Taipei, advancing semiconductor OSAT, halal & higher-education links"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "philippines",
+    "isoCode": "PH",
+    "name": { "zh": "菲律賓", "en": "Philippines" },
+    "officialName": { "zh": "菲律賓共和國", "en": "Republic of the Philippines" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#0038A8", "#CE1126", "#FCD116"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1975,
+      "establishedDate": "1975-01-01",
+      "missionName": {
+        "zh": "馬尼拉經濟文化辦事處",
+        "en": "Manila Economic and Cultural Office (MECO)"
+      },
+      "address": {
+        "zh": "臺北市內湖區洲子街 55 號及 57 號 2 樓（昌鴻新世紀大樓）",
+        "en": "2F, No. 55 & 57, Zhouzi St., Neihu Dist., Taipei"
+      },
+      "phone": "(02) 2658-8825",
+      "website": "https://www.meco.org.tw",
+      "services": [
+        { "zh": "簽證領務與公證業務", "en": "Visas, Passports & Notarization" },
+        { "zh": "臺菲經貿與呂宋經濟走廊合作", "en": "Trade & Luzon Corridor Investment" },
+        { "zh": "在臺菲籍人才與移工服務", "en": "OFW Welfare & Talent Services" },
+        { "zh": "觀光與南島文化交流", "en": "Tourism & Austronesian Ties" }
+      ]
+    },
+    "tagline": {
+      "zh": "與臺灣僅隔巴士海峽相望的七千島嶼南島鄰邦，除臺北總部外亦在臺中、高雄設有分處。",
+      "en": "Taiwan's closest ASEAN maritime neighbor across the Bashi Channel—maintaining offices in Taipei, Taichung, and Kaohsiung."
+    },
+    "summary": {
+      "zh": "馬尼拉經濟文化辦事處（MECO）自 1975 年成立前身機構並於 1989 年正名至今，負責臺菲之間領務、投資、農業與勞務合作。超過十五萬名菲律賓工程師、廠務與照護夥伴在臺灣科技產業扮演重要角色。",
+      "en": "With roots tracing to 1975 and formalized as MECO in 1989, the Manila Economic and Cultural Office operates branches in Taipei, Taichung, and Kaohsiung—serving bilateral tech manufacturing, tourism, and over 150,000 Filipino professionals in Taiwan."
+    },
+    "tags": [
+      { "zh": "巴士海峽近鄰", "en": "Bashi Channel Neighbor" },
+      { "zh": "北中南三處服務", "en": "3 Taiwan Offices" },
+      { "zh": "巴拉望海洋秘境", "en": "Palawan & Rice Terraces" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1771533680002-5210c217a16f?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "巴拉望愛妮島（El Nido）純白沙灘與石灰岩島礁空拍景致",
+          "en": "Aerial View of White Sand Cove in El Nido, Palawan"
+        },
+        "location": { "zh": "巴拉望愛妮島", "en": "El Nido, Palawan" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1558206648-2af255207f73?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "科迪勒拉山系巴拿威千年高山水稻梯田（世界遺產）",
+          "en": "Banaue Rice Terraces Carved into the Cordillera Mountains"
+        },
+        "location": { "zh": "伊富高巴拿威", "en": "Banaue, Ifugao" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1598258710957-db8614c2881e?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "馬尼拉灣都會天際線與熱帶港城風貌",
+          "en": "Urban Skyline and Waterfront of Metro Manila"
+        },
+        "location": { "zh": "大馬尼拉地區", "en": "Metro Manila" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "西太平洋群島國家，由 7,641 座島嶼組成（主要為呂宋、維薩亞斯、民答那峨），北隔巴士海峽緊鄰臺灣",
+          "en": "Western Pacific archipelago of 7,641 islands just south of Taiwan across the Bashi Channel"
+        },
+        "area": { "zh": "300,000 平方公里（約臺灣 8.3 倍大）", "en": "300,000 km² (~8.3x size of Taiwan)" },
+        "climate": {
+          "zh": "熱帶海洋性氣候，分為涼乾季（11–2 月）、熱乾季與西南季風雨季",
+          "en": "Tropical maritime climate with cool-dry, hot-dry, and monsoon seasons"
+        },
+        "capital": { "zh": "馬尼拉", "en": "Manila" }
+      },
+      "demographics": {
+        "population": { "zh": "約 1 億 1,500 萬人", "en": "Approx. 115 Million" },
+        "ethnicGroups": {
+          "zh": "南島語族（達加洛、宿霧、伊洛卡諾等族群）與華裔菲人（Tsinoy）及西班牙裔文化交融",
+          "en": "Austronesian Filipino majority (Tagalog, Cebuano, Ilocano) with Chinese-Filipino & Spanish heritage"
+        },
+        "officialLanguages": {
+          "zh": "菲律賓語（Filipino）與英語（英語普及率高居亞洲前段）",
+          "en": "Filipino & English (one of Asia's largest English-speaking populations)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 4,700 億美元（東協成長最迅速經濟體之一）", "en": "Approx. US$470 Billion" },
+        "mainIndustries": {
+          "zh": "電子元件組裝、商業流程委外（BPO）、海外匯款經濟、農漁業與潛水觀光",
+          "en": "Electronics manufacturing, global BPO/IT services, remittances, agri-fisheries & island tourism"
+        },
+        "currency": { "zh": "菲律賓披索 (PHP)", "en": "Philippine Peso (PHP)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺北飛馬尼拉僅兩小時，臺灣積極參與「呂宋經濟走廊」基礎建設對話，且金車、康舒與諸多電子廠於蘇比克灣投資設廠",
+          "en": "Just 2 hours from Taipei; Taiwanese firms operate major hubs in Subic Bay & Clark alongside growing Luzon Economic Corridor cooperation"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "宿霧聖嬰節（Sinulog）、阿提阿提漢節（Ati-Atihan）與全球最長的聖誕慶典季（9 月即起跑）",
+          "en": "Sinulog Festival (Cebu), Ati-Atihan, and the world's longest Christmas season (starting in Sept)"
+        },
+        "cuisine": {
+          "zh": "燉醋醬肉（Adobo）、酸湯（Sinigang）、烤乳豬（Lechon）與紫薯冰品（Halo-Halo）",
+          "en": "Chicken/Pork Adobo, Sinigang tamarind soup, crispy Lechon, and Halo-Halo shaved ice"
+        },
+        "worldHeritage": {
+          "zh": "科迪勒拉水稻梯田、維甘歷史古城、圖巴塔哈珊瑚礁自然公園與巴洛克教堂群（6 處遺產）",
+          "en": "6 UNESCO Sites including Rice Terraces of the Cordilleras, Historic Vigan & Tubbataha Reefs"
+        },
+        "funFact": {
+          "zh": "菲律賓塔巴斯科與巴丹群島原住民（Ivatan）使用的雅美／達悟系語言，與臺灣蘭嶼達悟族語言高度互通，展現跨海峽親緣",
+          "en": "The Ivatan language of the northern Batanes islands is closely related to the Tao (Yami) language of Taiwan's Orchid Island"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "馬尼拉經濟文化辦事處主席暨駐臺代表", "en": "Chairperson and Resident Representative, MECO" },
+      "name": { "zh": "彭科蓉", "en": "Corazon Avecilla-Padiernos" },
+      "initials": "CP",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 9 月接任 MECO 主席暨駐臺代表（曾任 MECO 董事與代理主席）",
+        "en": "Assumed office as Chairperson & Resident Representative of MECO in Sep 2025"
+      },
+      "education": {
+        "zh": "大學畢後投身民間企業與公益服務（官方新聞資料未另列明大學校系）",
+        "en": "University graduate with private-sector leadership & civic advocacy background"
+      },
+      "careerTimeline": [
+        {
+          "period": "早期歷練",
+          "role": {
+            "zh": "早年於航空（空服領域）、餐飲及保險等民間服務產業累積跨界管理經驗",
+            "en": "Built early career across Philippine aviation, food & beverage, and insurance industries"
+          }
+        },
+        {
+          "period": "公益領導",
+          "role": {
+            "zh": "長期投入婦女賦權運動，擔任菲律賓崇她社（Zonta International）要職",
+            "en": "Longtime women's empowerment advocate holding leadership posts in Zonta International Philippines"
+          }
+        },
+        {
+          "period": "MECO 董事",
+          "role": {
+            "zh": "出任馬尼拉經濟文化辦事處（MECO）董事，督導觀光推廣、社區聯繫與經貿合作",
+            "en": "Served as MECO Board Director overseeing tourism promotion and economic cooperation"
+          }
+        },
+        {
+          "period": "2025.09–現今",
+          "role": {
+            "zh": "正式接任 MECO 主席暨駐臺代表，推動臺菲投資、旅遊、漁業與移工福祉升級",
+            "en": "Chairperson & Resident Representative of MECO, expanding bilateral trade, tourism & OFW care"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "thailand",
+    "isoCode": "TH",
+    "name": { "zh": "泰國", "en": "Thailand" },
+    "officialName": { "zh": "泰王國", "en": "Kingdom of Thailand" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#A51931", "#F4F5F8", "#2D2A4A"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1993,
+      "establishedDate": "1993-09-10",
+      "missionName": {
+        "zh": "泰國貿易經濟辦事處",
+        "en": "Thailand Trade and Economic Office (TTEO)"
+      },
+      "address": {
+        "zh": "臺北市大安區市民大道三段 206 號 1 樓",
+        "en": "1F, No. 206, Sec. 3, Civic Blvd., Da'an Dist., Taipei"
+      },
+      "phone": "(02) 2775-2211",
+      "website": "https://tteo.thaiembassy.org",
+      "services": [
+        { "zh": "赴泰簽證與領事文件", "en": "Visas & Consular Document Services" },
+        { "zh": "臺泰 PCB 印刷電路板產業合作", "en": "PCB & Electronics Supply Chain" },
+        { "zh": "泰籍移工與僑務服務", "en": "Thai Workforce & Community Care" },
+        { "zh": "泰國美食觀光與文創推廣", "en": "Thai Cuisine, Tourism & Arts" }
+      ]
+    },
+    "tagline": {
+      "zh": "東南亞觀光與文創微笑國度，近年更躍升為臺灣 PCB 印刷電路板產業赴東協設廠最大聚落。",
+      "en": "The Land of Smiles—Taiwan's #1 ASEAN destination for PCB manufacturing investment and a beloved tourism partner."
+    },
+    "summary": {
+      "zh": "泰國貿易經濟辦事處（TTEO）於 1993 年改組納編泰外交部運作，與臺灣在「新南向政策」下互動倍增。除相互免簽帶來觀光熱潮外，近兩年已有數十家臺灣 PCB 電路板與電子大廠赴泰國巴真府及大城府建立東南亞核心產線。",
+      "en": "Reorganized under Thailand's MFA in 1993, TTEO Taipei coordinates surging bilateral commerce and mutual visa-free tourism—highlighted by a historic wave of Taiwanese PCB and AI server manufacturers expanding production across Thailand."
+    },
+    "tags": [
+      { "zh": "臺商 PCB 新聚落", "en": "PCB Supply Chain" },
+      { "zh": "觀光與美食王國", "en": "Tourism & Gastronomy" },
+      { "zh": "臺泰互惠免簽", "en": "Visa-Free Travel" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1788458677472-f1c7c3ffc89d?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "昭披耶河畔夜色中金碧輝煌的曼谷鄭王廟（黎明寺）",
+          "en": "Wat Arun Illuminated Along the Chao Phraya River, Bangkok"
+        },
+        "location": { "zh": "曼谷鄭王廟", "en": "Wat Arun, Bangkok" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1769850069487-494e221ce015?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "白晝晴空下鄭王廟精緻陶瓷鑲嵌高塔群",
+          "en": "Porcelain-Encrusted Prangs of Wat Arun in Daylight"
+        },
+        "location": { "zh": "曼谷吞武里", "en": "Bangkok, Thailand" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1795442025806-22fd2940abe7?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "傳統長尾船穿梭於曼谷暮色河道與古寺倒影之間",
+          "en": "Long-Tail Boat Passing Wat Arun at Dusk"
+        },
+        "location": { "zh": "昭披耶河", "en": "Chao Phraya River" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "東南亞中南半島心臟位置，北鄰緬甸寮國、東接柬埔寨、南延馬來半島臨泰國灣與安達曼海",
+          "en": "Heart of mainland Southeast Asia bordering Myanmar, Laos, Cambodia, and Malaysia"
+        },
+        "area": { "zh": "513,120 平方公里（約臺灣 14 倍大）", "en": "513,120 km² (~14x size of Taiwan)" },
+        "climate": {
+          "zh": "熱帶季風氣候，分熱季、雨季與涼季（11–2 月最宜旅遊）",
+          "en": "Tropical monsoon climate with cool, hot, and rainy seasons"
+        },
+        "capital": { "zh": "曼谷", "en": "Bangkok" }
+      },
+      "demographics": {
+        "population": { "zh": "約 7,170 萬人", "en": "Approx. 71.7 Million" },
+        "ethnicGroups": {
+          "zh": "泰族為主體（含深厚融入的泰籍華人社群，潮州裔比例高），另有馬來裔與北部山地少數民族",
+          "en": "Thai majority (including deeply integrated Thai-Chinese heritage), Malay & highland peoples"
+        },
+        "officialLanguages": {
+          "zh": "泰語（採用具歷史淵源之泰文輔音系統）",
+          "en": "Thai"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 5,260 億美元（東協第二大經濟體）", "en": "Approx. US$526 Billion (2nd largest in ASEAN)" },
+        "mainIndustries": {
+          "zh": "汽車製造（「亞洲底特律」）、印刷電路板與電子組裝、農業食品出口（泰國香米與水果）及國際觀光",
+          "en": "Automotive hub, PCB & electronics assembly, agro-food exports (Jasmine rice, fruit) & tourism"
+        },
+        "currency": { "zh": "泰銖 (THB)", "en": "Thai Baht (THB)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺泰已簽署投資保障更新協定；欣興、華通、台光電等數十家臺灣 PCB 領導廠近兩年大舉赴泰投資，帶動雙邊貿易再創新高",
+          "en": "Renewed investment protection pact fuels a wave of Taiwanese PCB & electronics factories alongside booming mutual visa-free tourism"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "潑水節／宋干節（Songkran，入列 UNESCO 無形文化遺產）與水燈節（Loy Krathong）",
+          "en": "Songkran Water Festival (UNESCO Intangible Heritage) & Loy Krathong Lantern Festival"
+        },
+        "cuisine": {
+          "zh": "冬蔭功酸辣蝦湯（Tom Yum Goong，2024 年入列 UNESCO 遺產）、泰式炒河粉、青木瓜沙拉與芒果糯米飯",
+          "en": "Tom Yum Goong (UNESCO Heritage), Pad Thai, Som Tum papaya salad & Mango Sticky Rice"
+        },
+        "worldHeritage": {
+          "zh": "大城歷史古城、素可泰古城、班清考古遺址與普帕巴歷史公園等 8 處遺產",
+          "en": "8 UNESCO Sites including Historic City of Ayutthaya, Sukhothai & Phu Phrabat"
+        },
+        "funFact": {
+          "zh": "曼谷的泰文正式全名長達 168 個字母，是金氏世界紀錄認證的「全球最長首都地名」；且泰國是東南亞近代史上唯一未曾被歐洲列強殖民的國家",
+          "en": "Bangkok's ceremonial Thai name holds the Guinness record as the world's longest city name, and Thailand was never colonized by a European power"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "泰國貿易經濟辦事處代表", "en": "Executive Director, Thailand Trade and Economic Office" },
+      "name": { "zh": "文那隆", "en": "Narong Boonsatheanwong" },
+      "initials": "NB",
+      "photoUrl": null,
+      "arrivalYear": 2024,
+      "arrivalDetail": {
+        "zh": "2024 年 2 月就任泰國駐臺代表（外交資歷逾 30 年之泰外交部資深官員）",
+        "en": "Assumed office in Taipei in Feb 2024 (30+ year veteran of Thailand's MFA)"
+      },
+      "education": {
+        "zh": "泰國外交部 Devawongse Varopakarn 外交學院高階外交官培訓體系結業",
+        "en": "Diplomatic Executive Program, Devawongse Varopakarn Institute of Foreign Affairs (Thai MFA)"
+      },
+      "careerTimeline": [
+        {
+          "period": "1993–2005",
+          "role": {
+            "zh": "1993 年進入泰國外交部，歷練新聞司、南亞中東非洲司、東亞司及駐孟加拉一等秘書",
+            "en": "Joined Thai MFA (1993); served in Information, East Asia & South Asia bureaus and Dhaka Embassy"
+          }
+        },
+        {
+          "period": "2012–2019",
+          "role": {
+            "zh": "先後外派駐加拿大公使銜參事（2012–2015）及駐緬甸大使館公使（2017–2019）",
+            "en": "Minister-Counsellor in Canada (2012–2015) and Minister at the Thai Embassy in Myanmar (2017–2019)"
+          }
+        },
+        {
+          "period": "2020–2023",
+          "role": {
+            "zh": "返部出任泰國外交部領務司副司長（Deputy Director-General, Dept. of Consular Affairs）",
+            "en": "Deputy Director-General of the Department of Consular Affairs, Ministry of Foreign Affairs"
+          }
+        },
+        {
+          "period": "2024.02–現今",
+          "role": {
+            "zh": "就任泰國貿易經濟辦事處代表，推動投資協定、智慧醫療及臺灣 PCB 產業赴泰投資交流",
+            "en": "Executive Director of TTEO Taipei, advancing investment pacts, smart healthcare & PCB supply-chain ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "vietnam",
+    "isoCode": "VN",
+    "name": { "zh": "越南", "en": "Vietnam" },
+    "officialName": { "zh": "越南社會主義共和國", "en": "Socialist Republic of Vietnam" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#DA251D", "#FFFF00", "#121212"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1993,
+      "establishedDate": "1993-01-01",
+      "missionName": {
+        "zh": "駐台北越南經濟文化辦事處",
+        "en": "Vietnam Economic and Cultural Office in Taipei (VECO)"
+      },
+      "address": {
+        "zh": "臺北市中山區松江路 65 號 2–3 樓",
+        "en": "2–3F, No. 65, Songjiang Rd., Zhongshan Dist., Taipei"
+      },
+      "phone": "(02) 2516-6626",
+      "website": "https://vnoffice-taipei.mofa.gov.vn",
+      "services": [
+        { "zh": "赴越簽證與領務認證", "en": "Visas & Document Legalization" },
+        { "zh": "臺商投資與供應鏈轉移協助", "en": "Manufacturing & Supply Chain Support" },
+        { "zh": "越籍配偶學生與勞工服務", "en": "Community, Student & Worker Care" },
+        { "zh": "越臺文化教育交流", "en": "Cultural & Educational Exchange" }
+      ]
+    },
+    "tagline": {
+      "zh": "東協製造與新創成長引擎，臺灣前四大投資目的地之一，更有逾十萬越裔新住民與家庭深耕臺灣。",
+      "en": "Dynamic ASEAN manufacturing engine and top Taiwanese investment destination—linked by deep family and student bonds."
+    },
+    "summary": {
+      "zh": "駐台北越南經濟文化辦事處（VECO）成立於 1993 年，處理雙邊經貿、領務及龐大人員交流。臺灣長年名列越南前四大外資國，近年更由傳統製鞋紡織擴展至電子筆電與電動車零件，而在臺越籍新住民、移工與留學生人數居東南亞前列。",
+      "en": "Established in 1993, VECO Taipei bridges one of Taiwan's largest ASEAN economic and societal partnerships: Taiwan is consistently a top-4 foreign investor in Vietnam, while hundreds of thousands of Vietnamese residents, workers, and students enrich Taiwanese society."
+    },
+    "tags": [
+      { "zh": "臺商製造重鎮", "en": "Top FDI Destination" },
+      { "zh": "下龍灣自然遺產", "en": "Ha Long Bay" },
+      { "zh": "新住民與留學生", "en": "Family & Student Ties" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1669819894338-53ab7afc6958?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "世界自然遺產下龍灣翡翠海面與壯麗喀斯特石灰岩島群",
+          "en": "Limestone Karsts Rising from Emerald Waters in Ha Long Bay"
+        },
+        "location": { "zh": "廣寧省下龍灣", "en": "Ha Long Bay, Vietnam" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1668000018482-a02acf02b22a?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "夕陽餘暉下穿梭於下龍灣群峰間的傳統木造遊船",
+          "en": "Traditional Boats Cruising Ha Long Bay at Sunset"
+        },
+        "location": { "zh": "下龍灣暮色", "en": "Ha Long Bay Sunset" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "宛如水墨山水畫般的越南北部海上石林奇景",
+          "en": "Panoramic Seascape of Northern Vietnam's Karst Islands"
+        },
+        "location": { "zh": "北越海上奇景", "en": "Northern Vietnam Coast" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "東南亞中南半島東岸，呈狹長 S 形臨南海與北部灣，北接中國、西鄰寮國與柬埔寨",
+          "en": "S-shaped eastern coast of mainland Southeast Asia bordering the South China Sea, Laos, and Cambodia"
+        },
+        "area": { "zh": "331,212 平方公里（約臺灣 9.2 倍大）", "en": "331,212 km² (~9.2x size of Taiwan)" },
+        "climate": {
+          "zh": "南部屬熱帶季風終年溫暖，北部紅河三角洲四季分明、冬季涼爽",
+          "en": "Tropical south and four-season humid subtropical north around Hanoi"
+        },
+        "capital": { "zh": "河內（最大工商都會為胡志明市）", "en": "Hanoi (Commercial hub: Ho Chi Minh City)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 1 億 100 萬人（破億級東協大國）", "en": "Approx. 101 Million" },
+        "ethnicGroups": {
+          "zh": "京族（越族）約佔 85%，官方認定共 54 個多元民族（含泰族、苗族及華人社群）",
+          "en": "Kinh (Viet) ~85% alongside 53 recognized ethnic minority groups"
+        },
+        "officialLanguages": {
+          "zh": "越南語（以拉丁字母加聲調符號拼音）",
+          "en": "Vietnamese (Latin-based alphabet)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 4,760 億美元（東協製造業與出口成長最快的明星）", "en": "Approx. US$476 Billion (Fastest-growing ASEAN exporter)" },
+        "mainIndustries": {
+          "zh": "電子電腦與手機組裝、紡織鞋業、機械加工、咖啡（全球第二大產國）與海鮮出口",
+          "en": "Electronics & laptop assembly, footwear & textiles, machinery, coffee (world's #2 producer) & seafood"
+        },
+        "currency": { "zh": "越南盾 (VND)", "en": "Vietnamese Dong (VND)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣累計對越投資居外資前四名，富邦金、國泰金、鴻海、仁寶與寶成深耕越南；且越南學生已躍居臺灣外國留學生最大來源國",
+          "en": "Taiwan is a top-4 foreign investor in Vietnam across finance and electronics, and Vietnam is now Taiwan's #1 source of international university students"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "越南農曆春節（Tết Nguyên Đán）、雄王祭祖日與會安中秋燈籠節",
+          "en": "Tết (Lunar New Year), Hung Kings' Commemoration & Hoi An Lantern Festival"
+        },
+        "cuisine": {
+          "zh": "河粉（Phở）、越式法國麵包（Bánh mì）、生春捲（Gỏi cuốn）與濃郁滴漏煉乳冰咖啡（Cà phê sữa đá）",
+          "en": "Beef Phở, crispy Bánh mì baguettes, fresh spring rolls & Ca Phe Sua Da iced coffee"
+        },
+        "worldHeritage": {
+          "zh": "下龍灣—吉婆群島、會安古鎮、順化古都、美山聖地與峰牙—己榜國家公園等 8 處遺產",
+          "en": "8 UNESCO Sites including Ha Long Bay, Hoi An Ancient Town, Huế Imperial City & Phong Nha-Kẻ Bàng"
+        },
+        "funFact": {
+          "zh": "全球第二大咖啡出口國（僅次於巴西），街頭隨處可見精緻咖啡館與獨創的「雞蛋咖啡（Cà phê trứng）」",
+          "en": "World's 2nd largest coffee exporter and home to iconic Hanoi Egg Coffee (Cà phê trứng)"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "駐台北越南經濟文化辦事處代表", "en": "Representative, Vietnam Economic and Cultural Office in Taipei" },
+      "name": { "zh": "潘喬鍾", "en": "Phan Kiều Chung" },
+      "initials": "PC",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 4 月就任 VECO 駐臺代表（外語師範出身，通曉中文）",
+        "en": "Assumed office as Representative of VECO Taipei in Apr 2025 (fluent in Mandarin)"
+      },
+      "education": {
+        "zh": "外國語文師範大學畢業（具備深厚中文外交溝通能力）",
+        "en": "Graduate of Foreign Language Normal University; fluent Mandarin Chinese"
+      },
+      "careerTimeline": [
+        {
+          "period": "1996–2014",
+          "role": {
+            "zh": "1996 年進入越南外交部，四度派駐駐北京大使館及駐廣州、駐上海總領事館",
+            "en": "Joined Vietnam MFA (1996); served four diplomatic tours across Beijing, Guangzhou & Shanghai"
+          }
+        },
+        {
+          "period": "2014–2024",
+          "role": {
+            "zh": "歷任越南外交部國家邊界委員會中國司副司長與司長",
+            "en": "Deputy Director-General and Director-General of the China Department, National Border Committee"
+          }
+        },
+        {
+          "period": "2024–2025",
+          "role": {
+            "zh": "擔任越南陸地邊界司司長暨越南工商總會（VCCI）資深顧問",
+            "en": "Director-General of Land Border Department & Senior Advisor at VCCI"
+          }
+        },
+        {
+          "period": "2025.04–現今",
+          "role": {
+            "zh": "履新駐台北越南經濟文化辦事處代表，推動臺越投資貿易、高教留學與新住民服務",
+            "en": "Representative of VECO Taipei, fostering bilateral investment, student exchanges & community care"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "brunei",
+    "isoCode": "BN",
+    "name": { "zh": "汶萊", "en": "Brunei" },
+    "officialName": { "zh": "汶萊達魯薩蘭國", "en": "Nation of Brunei, the Abode of Peace" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#F7E017", "#FFFFFF", "#CF1126"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 2002,
+      "establishedDate": "2002-10-08",
+      "missionName": {
+        "zh": "駐台汶萊貿易旅遊代表處",
+        "en": "Brunei Darussalam Trade and Tourism Office in Taipei"
+      },
+      "address": {
+        "zh": "臺北市松山區民生東路三段 129 號 11 樓 1102 室（環球商業大樓）",
+        "en": "Suite 1102, 11F, No. 129, Sec. 3, Minsheng E. Rd., Songshan Dist., Taipei"
+      },
+      "phone": "(02) 2712-3767",
+      "website": "https://www.mfa.gov.bn/taipei",
+      "services": [
+        { "zh": "赴汶簽證與文件驗證", "en": "Visas & Consular Legalization" },
+        { "zh": "能源石化與清真商機媒合", "en": "Energy, Petrochemical & Halal Trade" },
+        { "zh": "皇室直航觀光與生態旅遊", "en": "Royal Brunei Tourism Promotion" },
+        { "zh": "留臺僑生與高教聯繫", "en": "Student & Academic Links" }
+      ]
+    },
+    "tagline": {
+      "zh": "婆羅洲北岸富饒的「和平之邦」，以原油天然氣財富、金頂清真寺及水產養殖合作連結臺灣。",
+      "en": "Borneo's serene 'Abode of Peace'—linked with Taiwan via energy, aquaculture tech, and Royal Brunei air connectivity."
+    },
+    "summary": {
+      "zh": "駐台汶萊貿易旅遊代表處自 2002 年在臺開館，協助推動臺汶能源石化、清真食品、水產養殖與生態觀光往來。皇家汶萊航空亦提供臺北直飛斯里巴加灣市航班，便利雙邊商旅探索婆羅洲原始雨林。",
+      "en": "Opened in 2002, the Brunei Darussalam Trade and Tourism Office in Taipei facilitates energy trade, Taiwanese-supported aquaculture, halal commerce, and direct Royal Brunei flights connecting Taipei with Borneo's pristine rainforests."
+    },
+    "tags": [
+      { "zh": "和平之邦婆羅洲", "en": "Borneo Rainforest" },
+      { "zh": "石油與清真經濟", "en": "Energy & Halal" },
+      { "zh": "水村甘榜阿逸", "en": "Kampong Ayer" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1705583855040-3c25b4a9eab9?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "汶萊經典金頂白牆伊斯蘭清真寺建築美學",
+          "en": "Iconic Golden-Domed Mosque Architecture in Brunei"
+        },
+        "location": { "zh": "斯里巴加灣市", "en": "Bandar Seri Begawan" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1536657640475-49372be50bc9?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "首都斯里巴加灣市寧靜有序的都市街景",
+          "en": "Serene Urban Scenery of Bandar Seri Begawan"
+        },
+        "location": { "zh": "汶萊首都街區", "en": "Bandar Seri Begawan City" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1536658749030-b1f4228566d2?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "斯里巴加灣市生態公園綠意盎然的河岸步道",
+          "en": "Lush Waterfront Eco Park in Bandar Seri Begawan"
+        },
+        "location": { "zh": "首都生態公園", "en": "Eco-Corridor Park, Brunei" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "東南亞婆羅洲北岸，陸地三面為馬來西亞砂拉越州環繞，北臨南海",
+          "en": "Northern coast of Borneo in Southeast Asia, facing the South China Sea and bordered by Sarawak, Malaysia"
+        },
+        "area": { "zh": "5,765 平方公里（全國分東西兩塊領土，森林覆蓋率超過 70%）", "en": "5,765 km² (>70% pristine rainforest cover)" },
+        "climate": {
+          "zh": "赤道熱帶雨林氣候，終年溫暖濕潤",
+          "en": "Equatorial tropical climate warm and humid year-round"
+        },
+        "capital": { "zh": "斯里巴加灣市", "en": "Bandar Seri Begawan" }
+      },
+      "demographics": {
+        "population": { "zh": "約 46 萬人", "en": "Approx. 460,000" },
+        "ethnicGroups": {
+          "zh": "馬來裔（約 67%）、華裔（約 10%，部分擁有深厚閩南與金門淵源）及原住民族",
+          "en": "Malay (~67%), Chinese-Bruneians (~10%, many with Kinmen roots) & indigenous groups"
+        },
+        "officialLanguages": {
+          "zh": "馬來語（官方語言），英語與華語在商務及民間廣泛流通",
+          "en": "Malay (official), with English and Mandarin/Hokkien widely spoken"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 155 億美元（人均 GDP 位居東協前二名）", "en": "Approx. US$15.5 Billion (Top-2 GDP per capita in ASEAN)" },
+        "mainIndustries": {
+          "zh": "原油開採、液化天然氣（LNG）、石化下游、清真食品與水產養殖",
+          "en": "Crude oil, LNG, petrochemicals, Halal products & aquaculture"
+        },
+        "currency": { "zh": "汶萊元 (BND，與新加坡元等值互通)", "en": "Brunei Dollar (BND, at par with SGD)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣企業協助汶萊發展藍蝦水產養殖基地，雙邊亦持續進口天然氣原油及推動直飛生態觀光；許多金門裔華商連結臺汶兩地",
+          "en": "Taiwanese firms partner on Brunei blue-shrimp aquaculture, energy imports & eco-tourism, bolstered by strong Kinmen-Bruneian diaspora ties"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "蘇丹華誕慶典（7 月 15 日）、開齋節王宮開放日（Istana Nurul Iman）與國慶日",
+          "en": "Sultan's Birthday (Jul 15), Hari Raya Royal Palace Open House & National Day"
+        },
+        "cuisine": {
+          "zh": "傳統西米糊主食 Ambuyat（以雙叉竹筷捲食配酸辣醬）、烤雞翅與南洋沙嗲",
+          "en": "Ambuyat (national sago starch dish dipped in savory sauces), Nasi Katok & grilled satay"
+        },
+        "worldHeritage": {
+          "zh": "甘榜阿逸水上村（Kampong Ayer，世界上規模最大的千年傳統高腳木屋水村）與烏魯淡布蓉雨林公園",
+          "en": "Kampong Ayer (world's largest historic stilt water village) & Ulu Temburong Rainforest"
+        },
+        "funFact": {
+          "zh": "國民享有免所得稅、免費醫療與免費教育福利；汶萊約 10% 的華裔族群中，極高比例祖籍來自臺灣金門，烈嶼與斯里巴加灣市情誼深厚",
+          "en": "Citizens enjoy zero personal income tax, free healthcare & education; a large share of Brunei's Chinese community traces ancestral roots to Taiwan's Kinmen Island"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "駐台汶萊貿易旅遊代表處代表", "en": "Representative, Brunei Darussalam Trade and Tourism Office" },
+      "name": { "zh": "謝愛清", "en": "Sia Ai Ching" },
+      "initials": "SA",
+      "photoUrl": null,
+      "arrivalYear": 2024,
+      "arrivalDetail": {
+        "zh": "2024 年 6 月 4 日就任駐台汶萊貿易旅遊代表處代表",
+        "en": "Assumed office as Representative in Taipei on Jun 4, 2024"
+      },
+      "education": {
+        "zh": "汶萊外交部資深職業外交官（官方外交名錄未另公開大學學位細節）",
+        "en": "Career Diplomat, Ministry of Foreign Affairs of Brunei Darussalam"
+      },
+      "careerTimeline": [
+        {
+          "period": "外交歷練",
+          "role": {
+            "zh": "任職汶萊外交部，參與雙邊外交關係與區域跨國合作事務",
+            "en": "Career foreign service officer at Brunei's Ministry of Foreign Affairs"
+          }
+        },
+        {
+          "period": "國際組織",
+          "role": {
+            "zh": "派駐海外使館擔任一等秘書，並參與亞歐基金會（ASEF）等跨區域組織工作",
+            "en": "Served as First Secretary abroad and engaged in Asia-Europe Foundation (ASEF) multilateral work"
+          }
+        },
+        {
+          "period": "2024.06–現今",
+          "role": {
+            "zh": "就任駐台汶萊貿易旅遊代表處代表，推動臺汶直航旅遊、經貿展覽及海洋科技交流",
+            "en": "Representative in Taipei, advancing bilateral trade expos, ocean tech & tourism links"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "mongolia",
+    "isoCode": "MN",
+    "name": { "zh": "蒙古", "en": "Mongolia" },
+    "officialName": { "zh": "蒙古國", "en": "Mongolia" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#DA2032", "#0066B3", "#FFD900"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 2003,
+      "establishedDate": "2003-02-14",
+      "missionName": {
+        "zh": "駐台北烏蘭巴托貿易經濟代表處",
+        "en": "Ulaanbaatar Trade and Economic Representative Office in Taipei"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 11 樓 1112 室（國貿大樓）",
+        "en": "Suite 1112, 11F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2722-9740",
+      "website": "https://www.mofa.gov.tw",
+      "services": [
+        { "zh": "赴蒙簽證與領務文件", "en": "Mongolia Visas & Consular Services" },
+        { "zh": "臺蒙醫療義診與專科訓練", "en": "Medical Training & Hospital Links" },
+        { "zh": "礦產農牧羊絨貿易媒合", "en": "Mining, Cashmere & Trade Promotion" },
+        { "zh": "蒙古留臺學生與學術交流", "en": "Student & Academia Sinica Ties" }
+      ]
+    },
+    "tagline": {
+      "zh": "遼闊的「藍天之國」草原民主國家，與臺灣在醫療培訓、高教獎學金及城市交流互動深厚。",
+      "en": "Land of the Eternal Blue Sky—maintaining warm medical training, academic, and municipal ties with Taiwan."
+    },
+    "summary": {
+      "zh": "駐台北烏蘭巴托貿易經濟代表處於 2003 年開館，為臺蒙經貿、醫療與文教交流之核心橋樑。臺灣馬偕、台北榮總與慈濟等醫學中心長期為蒙古培訓數百位醫護人才，亦有眾多蒙古青年赴臺攻讀資訊與管理學位。",
+      "en": "Opened in 2003, the Ulaanbaatar Trade and Economic Representative Office fosters warm ties between Mongolia and Taiwan—anchored by Taiwanese hospital training for hundreds of Mongolian physicians, municipal links, and university scholarships."
+    },
+    "tags": [
+      { "zh": "藍天草原之國", "en": "Eternal Blue Sky" },
+      { "zh": "臺蒙醫療交流", "en": "Medical Training" },
+      { "zh": "那達慕大會", "en": "Naadam Festival" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1647070996362-7b1fbd735e39?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "蒙古無垠碧綠草原與起伏柔和的遊牧山巒",
+          "en": "Rolling Emerald Steppe and Pastoral Valleys of Mongolia"
+        },
+        "location": { "zh": "蒙古中央草原", "en": "Mongolian Steppe" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1550176533-e3dbbf33aba4?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "戈壁沙漠壯觀的金色沙丘弧線與大漠晴空",
+          "en": "Sweeping Golden Sand Dunes of the Gobi Desert"
+        },
+        "location": { "zh": "南戈壁沙漠", "en": "Gobi Desert, Mongolia" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1593420865444-c0ad814a4b01?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "夜幕降臨下的首都烏蘭巴托現代都會天際線",
+          "en": "Illuminated Night Skyline of Ulaanbaatar"
+        },
+        "location": { "zh": "首都烏蘭巴托", "en": "Ulaanbaatar, Mongolia" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "東亞與中亞交會的內陸高原型國家，北鄰俄羅斯、南接中國大陸",
+          "en": "Landlocked highland nation in East/Central Asia bordered by Russia and China"
+        },
+        "area": { "zh": "1,564,116 平方公里（全球第 18 大國，亦為全球人口密度最低之主權國家）", "en": "1,564,116 km² (World's most sparsely populated sovereign state)" },
+        "climate": {
+          "zh": "極端大陸性氣候，全年晴朗日數逾 250 天（號稱「藍天之國」），冬季寒冷乾燥、夏季涼爽",
+          "en": "Continental steppe climate with 250+ sunny days per year ('Land of the Eternal Blue Sky')"
+        },
+        "capital": { "zh": "烏蘭巴托（臺北市之姊妹市，全球緯度最高且冬季最冷的首都之一）", "en": "Ulaanbaatar (Sister city of Taipei)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 350 萬人（全國牲畜總頭數為人口的二十餘倍）", "en": "Approx. 3.5 Million (Livestock outnumber people ~20:1)" },
+        "ethnicGroups": {
+          "zh": "喀爾喀蒙古人為主體（約 84%），另有西部哈薩克族與布里亞特等少數民族",
+          "en": "Khalkha Mongol majority (~84%), alongside Kazakh, Buryat & Tuvan communities"
+        },
+        "officialLanguages": {
+          "zh": "蒙古語（現行西里爾蒙文與傳統回鶻式直書蒙文並行復興）",
+          "en": "Mongolian (Cyrillic script alongside reviving traditional vertical script)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 235 億美元", "en": "Approx. US$23.5 Billion" },
+        "mainIndustries": {
+          "zh": "銅金煤礦產開採（奧尤陶勒蓋大礦）、頂級喀什米爾羊絨（Cashmere）、畜牧肉乳業及草原觀光",
+          "en": "Copper, gold & coal mining, fine Cashmere wool, livestock pastoralism & eco-tourism"
+        },
+        "currency": { "zh": "蒙古圖格里克 (MNT)", "en": "Mongolian Tögrög (MNT)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣醫學中心長期培訓蒙古醫師與捐贈醫療設備，雙方並推動蒙古頂級羊絨服飾、蜂蜜輸臺與臺北市政府城市外交",
+          "en": "Taiwanese hospitals train hundreds of Mongolian medical staff alongside cashmere/honey trade and Taipei–Ulaanbaatar sister-city exchanges"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "那達慕大會（Naadam — 7 月舉行的賽馬、射箭、摔跤「男兒三藝」盛典）與白月節（Tsagaan Sar）",
+          "en": "Naadam Festival (July: wrestling, horse racing & archery) and Tsagaan Sar Lunar New Year"
+        },
+        "cuisine": {
+          "zh": "石頭悶烤羊肉（Khorkhog）、蒙古蒸餃（Buuz）、油炸餡餅（Khuushuur）與鹹奶茶（Süütei Tsai）",
+          "en": "Khorkhog stone-roasted mutton, Buuz steamed dumplings, Khuushuur & salty Süütei Tsai milk tea"
+        },
+        "worldHeritage": {
+          "zh": "鄂爾渾峽谷文化景觀、烏布蘇盆地及鹿石紀念碑等 6 處遺產；呼麥喉音與馬頭琴列入無形遺產",
+          "en": "6 UNESCO Sites (Orkhon Valley, Deer Stone Monuments) plus Khoomei throat singing & Morin Khuur"
+        },
+        "funFact": {
+          "zh": "烏蘭巴托與臺北市自 1997 年起締結為姊妹市；此外世界著名的恐龍化石寶庫「火焰崖（Flaming Cliffs）」即位於蒙古戈壁",
+          "en": "Ulaanbaatar has been Taipei's sister city since 1997, and Mongolia's Gobi Desert 'Flaming Cliffs' is one of Earth's richest dinosaur fossil sites"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "駐台北烏蘭巴托貿易經濟代表處代表", "en": "Representative, Ulaanbaatar Trade and Economic Representative Office" },
+      "name": { "zh": "特木爾", "en": "Tumurbaatar Gankhuyag" },
+      "initials": "TG",
+      "photoUrl": null,
+      "arrivalYear": 2023,
+      "arrivalDetail": {
+        "zh": "2023 年 11 月就任駐臺北代表",
+        "en": "Assumed office as Representative in Taipei on Nov 20, 2023"
+      },
+      "education": {
+        "zh": "蒙古國外交部資深職業外交官（官方外交名錄未另公開大學學歷細節）",
+        "en": "Career Diplomat, Ministry of Foreign Affairs of Mongolia"
+      },
+      "careerTimeline": [
+        {
+          "period": "早期歷練",
+          "role": {
+            "zh": "進入蒙古國外交部體系，從事區域外交與領務行政工作",
+            "en": "Joined the Ministry of Foreign Affairs of Mongolia in regional & consular affairs"
+          }
+        },
+        {
+          "period": "駐外職務",
+          "role": {
+            "zh": "曾派駐蒙古國駐二連浩特領事館擔任副領事，熟悉邊境經貿與商務往來",
+            "en": "Served as Vice Consul at the Consulate of Mongolia in Erenhot"
+          }
+        },
+        {
+          "period": "2023.11–現今",
+          "role": {
+            "zh": "出任駐台北烏蘭巴托貿易經濟代表處代表，積極推動臺蒙醫療、中研院學術與商會合作",
+            "en": "Representative in Taipei, advancing medical training, Academia Sinica exchanges & city diplomacy"
+          }
+        }
+      ]
+    }
+  }
+]

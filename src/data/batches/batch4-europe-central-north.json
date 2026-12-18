@@ -1,0 +1,1529 @@
+[
+  {
+    "id": "czechia",
+    "isoCode": "CZ",
+    "name": { "zh": "捷克", "en": "Czechia" },
+    "officialName": { "zh": "捷克共和國", "en": "Czech Republic" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#11457E", "#FFFFFF", "#D7141A"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1993,
+      "establishedDate": "1993-11-18",
+      "missionName": {
+        "zh": "捷克經濟文化辦事處",
+        "en": "Czech Economic and Cultural Office Taipei (CECO)"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 200 號 7 樓 B 室（遠雄國際中心）",
+        "en": "Suite B, 7F, No. 200, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2722-5100",
+      "website": "https://www.mzv.cz/taipei",
+      "services": [
+        { "zh": "赴捷申根簽證與領務", "en": "Schengen Visas & Consular Care" },
+        { "zh": "臺捷半導體與供應鏈中心", "en": "Semiconductor & Supply Chain Hub" },
+        { "zh": "直飛布拉格航線與觀光推廣", "en": "Direct Prague Flights & Tourism" },
+        { "zh": "捷克藝文音樂與學術交流", "en": "Cultural & Academic Exchanges" }
+      ]
+    },
+    "tagline": {
+      "zh": "中歐民主與文化燈塔「百塔之城」布拉格所在，近年與臺灣開啟直航、半導體及跨國政治互信新紀元。",
+      "en": "Central European democratic beacon—connected with Taiwan via direct Prague flights, semiconductor R&D, and deep solidarity."
+    },
+    "summary": {
+      "zh": "捷克經濟文化辦事處自 1993 年開館，見證臺捷關係躍升為中東歐最緊密夥伴之一。從臺北直飛布拉格航線開通、故宮文物赴捷克國家博物館展出，到先進晶片研發中心落地捷克，雙邊互動既溫暖又具戰略深度。",
+      "en": "Opened in 1993, CECO Taipei anchors one of Taiwan's closest Central European partnerships—spanning direct Taipei–Prague flights, landmark National Palace Museum exhibitions in Prague, and joint semiconductor talent centers."
+    },
+    "tags": [
+      { "zh": "臺捷直飛布拉格", "en": "Direct Prague Flights" },
+      { "zh": "中歐科技與文化", "en": "Chips & Culture" },
+      { "zh": "波希米亞水晶", "en": "Bohemian Crystal" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1600623471616-8c1966c91ff6?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "金光映照伏爾塔瓦河畔的布拉格查理大橋與布拉格城堡",
+          "en": "Charles Bridge and Prague Castle at Golden Hour Over the Vltava"
+        },
+        "location": { "zh": "捷克布拉格", "en": "Prague, Czechia" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1747466402735-862de669e6c3?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "中世紀石造查理大橋與兩岸哥德巴洛克建築天際線",
+          "en": "Historic Architecture Framing Prague's Charles Bridge"
+        },
+        "location": { "zh": "布拉格老城", "en": "Old Town, Prague" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758966610109-17af7ecf5c93?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "俯瞰布拉格紅瓦屋頂海與古橋交織的城市詩篇",
+          "en": "Red-Roofed Skyline and Historic Bridges of Prague"
+        },
+        "location": { "zh": "小城區視野", "en": "Malá Strana, Prague" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "中歐波希米亞與摩拉維亞盆地內陸國，與德、波、奧、斯洛伐克四國接壤",
+          "en": "Landlocked nation in Central Europe bordered by Germany, Poland, Austria, and Slovakia"
+        },
+        "area": { "zh": "78,871 平方公里（約臺灣 2.2 倍大）", "en": "78,871 km² (~2.2x size of Taiwan)" },
+        "climate": {
+          "zh": "溫帶大陸性過渡氣候，四季分明，春季花開、冬雪如畫",
+          "en": "Temperate seasonal climate with mild summers and picturesque snowy winters"
+        },
+        "capital": { "zh": "布拉格（臺北市姊妹市）", "en": "Prague (Sister city of Taipei)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 1,090 萬人", "en": "Approx. 10.9 Million" },
+        "ethnicGroups": {
+          "zh": "捷克人（含波希米亞與摩拉維亞人）為主體，另有斯洛伐克、烏克蘭及在捷越裔等社群",
+          "en": "Czech majority alongside Slovak, Ukrainian, and Vietnamese communities"
+        },
+        "officialLanguages": {
+          "zh": "捷克語（西斯拉夫語支）",
+          "en": "Czech"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 3,450 億美元（中歐工業基礎最深厚之國家）", "en": "Approx. US$345 Billion (Industrial core of Central Europe)" },
+        "mainIndustries": {
+          "zh": "汽車製造（Škoda）、電子與光學儀器（電子顯微鏡全球樞紐）、機械、波希米亞水晶及精釀啤酒",
+          "en": "Automotive (Škoda), electron microscopes & optics, machinery, Bohemian glass & brewing"
+        },
+        "currency": { "zh": "捷克克朗 (CZK)", "en": "Czech Koruna (CZK)" },
+        "taiwanTradeHighlight": {
+          "zh": "華航開闢臺北—布拉格直飛航線後旅運與商貿倍增；臺灣政府亦支援捷克成立先進晶片設計中心並推動故宮赴布拉格特展",
+          "en": "Direct Taipei–Prague flights boost commerce and tourism alongside joint IC design centers and historic museum exchanges"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "布拉格之春國際音樂節（Prague Spring）與庫倫洛夫五瓣玫瑰節",
+          "en": "Prague Spring International Music Festival & Five-Petalled Rose Festival"
+        },
+        "cuisine": {
+          "zh": "奶油燉牛肉配麵團（Svíčková）、烤豬膝、捷克燉肉配麵包餃（Goulash）與皮爾森拉格啤酒",
+          "en": "Svíčková beef sirloin with dumplings, roast pork knuckle & world-famous Pilsner beer"
+        },
+        "worldHeritage": {
+          "zh": "布拉格歷史中心、庫倫洛夫（Český Krumlov）、庫特納霍拉與木偶戲藝術等 17 處遺產",
+          "en": "17 UNESCO Sites including Historic Prague, Český Krumlov & Puppetry Traditions"
+        },
+        "funFact": {
+          "zh": "「機器人（Robot）」一詞即源自捷克作家卡雷爾·恰佩克 1920 年的劇作；捷克更以人均啤酒消耗量長年穩居全球第一聞名",
+          "en": "Czech writer Karel Čapek coined the word 'Robot' in 1920, and Czechia leads the world in beer consumption per capita"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "捷克經濟文化辦事處代表", "en": "Representative, Czech Economic and Cultural Office Taipei" },
+      "name": { "zh": "雅庫利許", "en": "David Jarkulisch" },
+      "initials": "DJ",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 10 月就任捷克經濟文化辦事處代表（亞太經貿外交資歷深厚）",
+        "en": "Assumed office as Representative in Taipei in Oct 2026 (veteran Asia-Pacific diplomat)"
+      },
+      "education": {
+        "zh": "布拉格經濟大學（VŠE）國際貿易碩士（1998）、捷克外交部外交學院畢業（1999）",
+        "en": "Master's in International Trade (Prague Univ. of Economics, VŠE); Czech Diplomatic Academy (1999)"
+      },
+      "careerTimeline": [
+        {
+          "period": "1999–2006",
+          "role": {
+            "zh": "1999 年加入捷克外交部，外派擔任捷克駐泰國曼谷大使館商務參事（2002–2006）",
+            "en": "Joined Czech MFA (1999); served as Commercial Counselor at Czech Embassy in Bangkok (2002–2006)"
+          }
+        },
+        {
+          "period": "2012–2016",
+          "role": {
+            "zh": "歷任捷克外交部國務秘書辦公室要職及駐馬來西亞吉隆坡大使館副館長",
+            "en": "Office of the State Secretary (Czech MFA) & Deputy Head of Mission in Kuala Lumpur, Malaysia"
+          }
+        },
+        {
+          "period": "2016–2026",
+          "role": {
+            "zh": "擔任捷克駐越南河內大使館經濟商務參事（2016–2022）及部內亞太司資深官員",
+            "en": "Economic Diplomat in Hanoi, Vietnam (2016–2022) & Asia-Pacific Department at MFA Prague"
+          }
+        },
+        {
+          "period": "2026.10–現今",
+          "role": {
+            "zh": "接任捷克經濟文化辦事處代表，推動臺捷晶片供應鏈、航空直飛、文化與投資合作",
+            "en": "Representative of CECO Taipei, expanding semiconductor, aviation, investment & cultural ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "poland",
+    "isoCode": "PL",
+    "name": { "zh": "波蘭", "en": "Poland" },
+    "officialName": { "zh": "波蘭共和國", "en": "Republic of Poland" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#FFFFFF", "#DC143C", "#121212"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1995,
+      "establishedDate": "1995-09-01",
+      "missionName": {
+        "zh": "波蘭台北辦事處",
+        "en": "Polish Office in Taipei"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 16 樓 1601 室（國貿大樓）",
+        "en": "Suite 1601, 16F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 7729-9320",
+      "website": "https://poland.tw",
+      "services": [
+        { "zh": "赴波申根簽證與領務", "en": "Schengen Visas & Consular Services" },
+        { "zh": "中東歐物流半導體與 AI 合作", "en": "Logistics, Chips & AI Cooperation" },
+        { "zh": "刑事司法互助與免稅協定落實", "en": "Legal & Double-Taxation Treaties" },
+        { "zh": "蕭邦音樂文化與高教獎學金", "en": "Chopin Culture & Academic Exchange" }
+      ]
+    },
+    "tagline": {
+      "zh": "中東歐最大經濟體與歐盟製造交通十字路口，與臺灣簽署司法互助及避免雙重課稅協定。",
+      "en": "Central-Eastern Europe's largest economy—partnering with Taiwan in EV/AI supply chains, legal treaties, and culture."
+    },
+    "summary": {
+      "zh": "波蘭台北辦事處自 1995 年設立（2018 年正式正名），推進臺波全方面合作。波蘭為臺灣在中東歐最大貿易與投資夥伴國之一，雙邊已簽署刑事司法互助與避免雙重課稅協定，並在電動車電池、半導體及烏克蘭人道救援密切協作。",
+      "en": "Established in 1995 and renamed Polish Office in Taipei in 2018, the mission oversees Taiwan's largest Central-Eastern European economic partnership—supported by tax and judicial treaties, electronics assembly, and humanitarian solidarity."
+    },
+    "tags": [
+      { "zh": "中東歐最大經濟體", "en": "CEE Powerhouse" },
+      { "zh": "蕭邦與哥白尼故鄉", "en": "Chopin & Copernicus" },
+      { "zh": "司法互助與免稅協定", "en": "Legal & Tax Treaties" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1617096259934-a44d708d975c?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "夜色中閃耀的華沙現代摩天大樓群與文化科學宮",
+          "en": "Warsaw Night Skyline Featuring the Palace of Culture and Science"
+        },
+        "location": { "zh": "波蘭華沙", "en": "Warsaw, Poland" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1786783053120-7d28939f012a?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "維斯瓦河畔金黃暮色中的克拉科夫瓦維爾皇家城堡",
+          "en": "Wawel Royal Castle Silhouette Over the Vistula River, Kraków"
+        },
+        "location": { "zh": "古都克拉科夫", "en": "Kraków, Poland" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1707187556993-52a0078c3a50?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "波羅的海港城格但斯克色彩典雅的歷史建築與運河",
+          "en": "Historic Waterfront Buildings and Canal in Gdańsk"
+        },
+        "location": { "zh": "波羅的海港城格但斯克", "en": "Gdańsk, Poland" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "中歐平原東部，北臨波羅的海、西接德國、南鄰捷克與斯洛伐克、東界烏克蘭與立陶宛",
+          "en": "Central Europe on the Baltic Sea, bordered by Germany, Czechia, Slovakia, Ukraine & Lithuania"
+        },
+        "area": { "zh": "312,696 平方公里（約臺灣 8.7 倍大）", "en": "312,696 km² (~8.7x size of Taiwan)" },
+        "climate": {
+          "zh": "溫帶過渡性氣候，春夏翠綠宜人，南部塔特拉山區冬季覆雪",
+          "en": "Temperate climate with mild summers and snowy Tatra Mountains in the south"
+        },
+        "capital": { "zh": "華沙（歷史文化古都為克拉科夫）", "en": "Warsaw (Historic royal capital: Kraków)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 3,760 萬人（中東歐人口最多國家）", "en": "Approx. 37.6 Million" },
+        "ethnicGroups": {
+          "zh": "波蘭族為主體，近年亦接納大量烏克蘭社群及國際專業人士",
+          "en": "Predominantly Polish alongside significant Ukrainian and international communities"
+        },
+        "officialLanguages": {
+          "zh": "波蘭語",
+          "en": "Polish"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 9,150 億美元（歐盟第六大且三十餘年持續成長的經濟體）", "en": "Approx. US$915 Billion (6th largest EU economy)" },
+        "mainIndustries": {
+          "zh": "電子伺服器與家電製造、電動車電池、IT 軟體工程、家具、農業蘋果乳製品及遊戲產業（巫師系列）",
+          "en": "Electronics/servers, EV batteries, IT & game dev (CD Projekt), furniture, agri-food & machinery"
+        },
+        "currency": { "zh": "波蘭茲羅提 (PLN)", "en": "Polish Złoty (PLN)" },
+        "taiwanTradeHighlight": {
+          "zh": "多家臺灣電子大廠於波蘭弗羅茨瓦夫與華沙設立歐洲發貨及製造據點；臺波並已簽署航空服務、免雙重課稅與司法互助協定",
+          "en": "Major Taiwanese tech logistics & manufacturing hubs operate in Poland, backed by tax, aviation, and judicial cooperation pacts"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "國際蕭邦鋼琴大賽（五年一度於華沙舉行）與克拉科夫猶太文化節",
+          "en": "International Chopin Piano Competition (Warsaw) & Kraków Festivals"
+        },
+        "cuisine": {
+          "zh": "波蘭餃子（Pierogi）、酸裸麥湯（Żurek）、燉酸菜獵人肉（Bigos）與波蘭甜甜圈（Pączki）",
+          "en": "Pierogi dumplings, Żurek sour rye soup, Bigos hunter's stew & Pączki pastries"
+        },
+        "worldHeritage": {
+          "zh": "克拉科夫老城、維利奇卡鹽礦、華沙歷史中心（戰後原貌重建奇蹟）與馬爾堡城堡等 17 處遺產",
+          "en": "17 UNESCO Sites including Kraków, Wieliczka Salt Mine, Rebuilt Warsaw Old Town & Malbork Castle"
+        },
+        "funFact": {
+          "zh": "波蘭孕育出音樂詩人蕭邦、現代天文學鼻祖哥白尼，以及兩度榮獲諾貝爾獎（物理與化學）的居禮夫人（瑪麗·居禮）",
+          "en": "Birthplace of Frédéric Chopin, Nicolaus Copernicus, and two-time Nobel laureate Marie Skłodowska-Curie"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "波蘭台北辦事處處長", "en": "Director / Representative, Polish Office in Taipei" },
+      "name": { "zh": "雅努什·畢爾斯基", "en": "Janusz Henryk Bilski" },
+      "initials": "JB",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Janusz_Bilski.jpg?width=500",
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 8 月就任波蘭台北辦事處處長（漢學碩士背景，具全權公使銜外交官職等）",
+        "en": "Assumed office as Director in Taipei in Aug 2025 (Sinology M.A., Minister Plenipotentiary)"
+      },
+      "education": {
+        "zh": "波蘭華沙大學東方語文學院漢學碩士（2002，曾赴北京大學進修）、波蘭外交部外交領事學院結業",
+        "en": "M.A. in Sinology (University of Warsaw, 2002; studied at Peking Univ.); Polish MFA Diplomatic Academy"
+      },
+      "careerTimeline": [
+        {
+          "period": "2003–2015",
+          "role": {
+            "zh": "2003 年加入波蘭外交部，歷任領務司副司長及外交總司長辦公室主任，並曾派駐華府、紐約與河內",
+            "en": "Joined Polish MFA (2003); Deputy Director of Consular Dept. and postings in Washington, NY & Hanoi"
+          }
+        },
+        {
+          "period": "2015–2019",
+          "role": {
+            "zh": "出任波蘭駐捷克奧斯特拉瓦總領事館總領事",
+            "en": "Consul General of the Republic of Poland in Ostrava, Czechia"
+          }
+        },
+        {
+          "period": "2021–2025",
+          "role": {
+            "zh": "擔任波蘭駐馬來西亞吉隆坡大使館領務組長",
+            "en": "Head of Consular Section, Embassy of Poland in Kuala Lumpur, Malaysia"
+          }
+        },
+        {
+          "period": "2025.08–現今",
+          "role": {
+            "zh": "就任波蘭台北辦事處處長，推動臺波半導體 AI 供應鏈、司法互助與高教文化交流",
+            "en": "Director of Polish Office in Taipei, advancing semiconductor/AI supply chains & academic ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "hungary",
+    "isoCode": "HU",
+    "name": { "zh": "匈牙利", "en": "Hungary" },
+    "officialName": { "zh": "匈牙利", "en": "Hungary" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#CD2A3E", "#FFFFFF", "#436F4D"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1998,
+      "establishedDate": "1998-07-01",
+      "missionName": {
+        "zh": "匈牙利貿易辦事處",
+        "en": "Hungarian Trade Office, Taipei"
+      },
+      "address": {
+        "zh": "臺北市中山區敬業一路 97 號 3 樓（美孚大灣科技中心）",
+        "en": "3F, No. 97, Jingye 1st Rd., Zhongshan Dist., Taipei"
+      },
+      "phone": "(02) 8501-1200",
+      "website": "https://tajpej.mfa.gov.hu",
+      "services": [
+        { "zh": "赴匈申根簽證與領務", "en": "Schengen Visas & Consular Affairs" },
+        { "zh": "臺匈工業商會與電動車供應鏈", "en": "Trade Chambers & EV Supply Chain" },
+        { "zh": "臺匈科技研究與高教交流", "en": "University & Science Cooperation" },
+        { "zh": "李斯特音樂與布達佩斯觀光", "en": "Music, Culture & Spa Tourism" }
+      ]
+    },
+    "tagline": {
+      "zh": "「多瑙河明珠」布達佩斯與百年溫泉文化之邦，亦是中歐汽車電子與臺灣科技投資重要據點。",
+      "en": "Pearl of the Danube famed for thermal spas and Budapest's architecture—linked with Taiwan in automotive electronics and universities."
+    },
+    "summary": {
+      "zh": "匈牙利貿易辦事處於 1998 年設立，連結臺灣與這座中歐歷史文化與製造重鎮。除布達佩斯極具魅力的溫泉、音樂與紅椒美食文化外，臺灣科技業者亦於匈牙利投資電子製造基地，並推動臺大等頂大與匈牙利名校深度結盟。",
+      "en": "Operating since 1998, the Hungarian Trade Office fosters bilateral commerce, Taiwanese electronics operations in Central Europe, and thriving university partnerships alongside Budapest's music and thermal bath culture."
+    },
+    "tags": [
+      { "zh": "多瑙河布達佩斯", "en": "Budapest & Danube" },
+      { "zh": "百年溫泉之都", "en": "Thermal Spas" },
+      { "zh": "魔術方塊發明國", "en": "Rubik's Cube Home" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1787579784849-a79976703a00?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "夕陽餘暉映照多瑙河畔壯麗的匈牙利國會大廈新哥德建築",
+          "en": "Hungarian Parliament Building Glowing at Sunset Along the Danube"
+        },
+        "location": { "zh": "布達佩斯多瑙河", "en": "Budapest, Hungary" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1794597432306-d759994459c0?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "從布達城堡山漁人堡石造拱門遠眺佩斯國會大廈",
+          "en": "Parliament Framed by Fisherman's Bastion Archway, Budapest"
+        },
+        "location": { "zh": "布達佩斯漁人堡", "en": "Fisherman's Bastion, Budapest" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1634245173386-484970a9e969?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "白晝晴空下的匈牙利國會大廈正面廣場與雕像",
+          "en": "Hungarian Parliament Building Facade in Daytime"
+        },
+        "location": { "zh": "科蘇特廣場", "en": "Kossuth Square, Budapest" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "中歐喀爾巴阡盆地內陸國，由多瑙河自北向南縱貫分割出「布達」與「佩斯」",
+          "en": "Landlocked nation in Central Europe's Carpathian Basin bisected by the Danube River"
+        },
+        "area": { "zh": "93,030 平方公里（約臺灣 2.6 倍大）", "en": "93,030 km² (~2.6x size of Taiwan)" },
+        "climate": {
+          "zh": "溫帶大陸性氣候，夏季晴朗溫暖、冬季微寒，地熱溫泉資源居歐洲之冠",
+          "en": "Temperate continental climate atop Europe's richest geothermal hot-spring reserves"
+        },
+        "capital": { "zh": "布達佩斯", "en": "Budapest" }
+      },
+      "demographics": {
+        "population": { "zh": "約 958 萬人", "en": "Approx. 9.58 Million" },
+        "ethnicGroups": {
+          "zh": "馬札爾人（匈牙利人）為主體，另有羅姆裔、德裔與中歐少數民族",
+          "en": "Hungarian (Magyar) majority alongside Roma, German & regional minorities"
+        },
+        "officialLanguages": {
+          "zh": "匈牙利語（非印歐語系，屬獨特的烏拉爾語系芬蘭-烏戈爾語支）",
+          "en": "Hungarian (unique Uralic language unrelated to neighboring Slavic/Germanic tongues)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 2,250 億美元", "en": "Approx. US$225 Billion" },
+        "mainIndustries": {
+          "zh": "汽車與電動車動力電池製造、資通訊電子組裝、製藥、農業紅椒葡萄酒與溫泉觀光",
+          "en": "Automotive & EV battery manufacturing, electronics assembly, pharma, Tokaj wine & spa tourism"
+        },
+        "currency": { "zh": "匈牙利福林 (HUF)", "en": "Hungarian Forint (HUF)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣多家電子與伺服器大廠於匈牙利科馬羅姆等地投資設廠，雙邊商會並持續媒合電動車零件、教育科技及經貿論壇合作",
+          "en": "Taiwanese electronics/server factories operate in Hungary alongside active CIECA business forums and university exchanges"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "塞格德音樂節（Sziget Festival，歐洲最大型音樂節之一）與布達佩斯春季藝術節",
+          "en": "Sziget Music Festival & Budapest Spring Arts Festival"
+        },
+        "cuisine": {
+          "zh": "匈牙利紅椒燉牛肉湯（Gulyás）、鵝肝料理、煙囪捲（Kürtőskalács）與托卡伊貴腐甜白酒（Tokaji）",
+          "en": "Paprika Gulyás beef stew, Kürtőskalács chimney cake & royal Tokaji sweet wine"
+        },
+        "worldHeritage": {
+          "zh": "布達佩斯多瑙河兩岸及布達城堡區、托卡伊葡萄酒產區與霍洛克古村等 8 處遺產",
+          "en": "8 UNESCO Sites including Budapest Banks of the Danube, Tokaj Wine Region & Hollókő"
+        },
+        "funFact": {
+          "zh": "魔術方塊（Rubik's Cube，1974 年）、原子筆（Biro）與維他命 C 的發現均出自匈牙利科學與設計天才；且布達佩斯地鐵為歐陸第一條地下鐵（1896 年）",
+          "en": "Hungarians invented the Rubik's Cube, ballpoint pen, and vitamin C isolation—and built mainland Europe's first metro in 1896"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "匈牙利貿易辦事處代表", "en": "Representative, Hungarian Trade Office, Taipei" },
+      "name": { "zh": "于靜", "en": "Tamara Vér" },
+      "initials": "TV",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 11 月晉升就任代表（先前已於臺北辦事處深耕投資貿易及副代表職務多年）",
+        "en": "Promoted to Representative in Nov 2025 (previously served in Taipei as Deputy Representative)"
+      },
+      "education": {
+        "zh": "匈牙利布達佩斯商學院國際商務與外貿學院（BGE / Külkereskedelmi Kar）國際商務專業",
+        "en": "International Business & Foreign Trade Studies (Budapest Business University)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2022–2023",
+          "role": {
+            "zh": "派駐匈牙利貿易辦事處擔任投資暨貿易事務官，協助臺匈企業雙向投資媒合",
+            "en": "Served at Hungarian Trade Office Taipei as Investment & Trade Officer"
+          }
+        },
+        {
+          "period": "2023–2025",
+          "role": {
+            "zh": "升任匈牙利貿易辦事處副代表，推動臺大與奧布達大學等跨國高教合作與科技交流",
+            "en": "Advanced to Deputy Representative in Taipei, overseeing trade & university partnerships"
+          }
+        },
+        {
+          "period": "2025.11–現今",
+          "role": {
+            "zh": "正式接任匈牙利貿易辦事處代表，深化臺匈商會經貿論壇、電動車供應鏈及校園文化推廣",
+            "en": "Representative / Head of Mission in Taipei, leading CIECA/Budapest chamber trade & campus outreach"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "slovakia",
+    "isoCode": "SK",
+    "name": { "zh": "斯洛伐克", "en": "Slovakia" },
+    "officialName": { "zh": "斯洛伐克共和國", "en": "Slovak Republic" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#FFFFFF", "#0B4EA2", "#EE1C25"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 2003,
+      "establishedDate": "2003-09-01",
+      "missionName": {
+        "zh": "斯洛伐克經濟文化辦事處",
+        "en": "Slovak Economic and Cultural Office Taipei (SECO)"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 12 樓 1203 室（國貿大樓）",
+        "en": "Suite 1203, 12F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 8780-3231",
+      "website": "https://www.mzv.sk/web/taipei-en",
+      "services": [
+        { "zh": "赴斯申根簽證與領務", "en": "Schengen Visas & Consular Care" },
+        { "zh": "臺斯部會級經貿諮商與投資", "en": "Bilateral Economic Consultations" },
+        { "zh": "汽車電子新能源與 AI 交流", "en": "Automotive, Clean Tech & AI" },
+        { "zh": "高教獎學金與城堡文化觀光", "en": "Scholarships & Heritage Tourism" }
+      ]
+    },
+    "tagline": {
+      "zh": "人均汽車產量世界第一的中歐城堡王國，與臺灣建立緊密部會級經貿諮商與司法互助夥伴關係。",
+      "en": "World #1 per-capita car producer and castle-dotted nation—forging deep Taiwan economic, legal, and tech ties."
+    },
+    "summary": {
+      "zh": "斯洛伐克經濟文化辦事處（SECO）於 2003 年成立，近年臺斯雙邊互動大幅躍進：雙方簽署刑事司法互助協定與跨部會經貿合作成果文件，並在 COVID-19 疫情期間展現互相捐贈口罩與疫苗的溫暖情誼。",
+      "en": "Opened in 2003, SECO Taipei oversees fast-growing Slovakia–Taiwan cooperation—anchored by mutual pandemic aid, judicial assistance treaties, annual ministerial economic consultations, and growing automotive-electronics and green tech collaboration."
+    },
+    "tags": [
+      { "zh": "人均汽車產量第一", "en": "#1 Cars per Capita" },
+      { "zh": "城堡與喀斯特溶洞", "en": "Castles & Tatras" },
+      { "zh": "臺斯部會合作", "en": "High-Level Economic Ties" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1790615740185-8cceb8d951e7?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "多瑙河畔首都布拉提斯拉瓦城堡與老城夕照風貌",
+          "en": "Bratislava Castle Overlooking the Danube River"
+        },
+        "location": { "zh": "布拉提斯拉瓦", "en": "Bratislava, Slovakia" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1739308331909-804b88bad29d?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "高塔特拉山脈（High Tatras）花崗岩高山與冰斗湖健行路線",
+          "en": "Alpine Trails and Rugged Peaks of the High Tatras"
+        },
+        "location": { "zh": "高塔特拉山脈", "en": "High Tatras, Slovakia" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1727307921080-e6ea98e19289?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "中歐最浪漫的波伊尼切童話城堡（Bojnice Castle）尖塔與護城河",
+          "en": "Fairytale Turrets of Bojnice Castle in Central Slovakia"
+        },
+        "location": { "zh": "波伊尼切城堡", "en": "Bojnice Castle" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "中歐內陸國，北接波蘭、東鄰烏克蘭、南接匈牙利、西接奧地利與捷克",
+          "en": "Landlocked Central European state bordered by Poland, Ukraine, Hungary, Austria & Czechia"
+        },
+        "area": { "zh": "49,035 平方公里（約臺灣 1.36 倍大，境內山脈與溶洞密集）", "en": "49,035 km² (~1.36x size of Taiwan)" },
+        "climate": {
+          "zh": "溫帶大陸性氣候，夏季溫暖宜人，高塔特拉山區冬季積雪適合滑雪",
+          "en": "Temperate continental climate with scenic alpine winters in the Tatras"
+        },
+        "capital": { "zh": "布拉提斯拉瓦（與維也納相距僅約一小時車程，為全球距離最近的兩國首都之一）", "en": "Bratislava (Just 1 hour from Vienna)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 542 萬人", "en": "Approx. 5.42 Million" },
+        "ethnicGroups": {
+          "zh": "斯洛伐克人為主體（約 84%），另有匈牙利裔（約 8%）及羅姆、捷克裔社群",
+          "en": "Slovak majority (~84%), alongside Hungarian (~8%), Roma, and Czech communities"
+        },
+        "officialLanguages": {
+          "zh": "斯洛伐克語（與捷克語高度互通）",
+          "en": "Slovak"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 1,420 億美元（歐元區製造業高度出口導向成員）", "en": "Approx. US$142 Billion (Eurozone manufacturing hub)" },
+        "mainIndustries": {
+          "zh": "汽車組裝製造（福斯、Kia、Volvo、JLR 皆設廠）、精密電子、機械、核能與再生電力",
+          "en": "Automotive assembly (VW, Kia, JLR, Volvo), electronics, machinery & clean electricity"
+        },
+        "currency": { "zh": "歐元 (EUR)", "en": "Euro (EUR)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺斯簽署多項經貿、科研與半導體人才合作備忘錄；友訊、鴻海、台達電等臺灣電子企業均曾於斯國建置歐洲製造與營運基地",
+          "en": "Taiwanese electronics leaders (Foxconn, Delta) operate European facilities in Slovakia alongside active ministerial trade & AI tech dialogues"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "維霍德納民俗音樂舞蹈節（Východná）、波霍達音樂節與中世紀城堡節",
+          "en": "Východná Folklore Festival, Pohoda Festival & Castle Heritage Days"
+        },
+        "cuisine": {
+          "zh": "國菜羊奶起司培根馬鈴薯麵疙瘩（Bryndzové Halušky）、酸菜香腸湯與蜂蜜酒（Medovina）",
+          "en": "Bryndzové Halušky (potato dumplings with sheep cheese & bacon), Kapustnica & Medovina mead"
+        },
+        "worldHeritage": {
+          "zh": "斯皮什城堡群、弗爾科利涅茨木屋村、喀爾巴阡山原始山毛櫸林與多布希納冰洞（8 處遺產）",
+          "en": "8 UNESCO Sites including Spiš Castle, Vlkolínec Folk Village & Slovak Karst Caves"
+        },
+        "funFact": {
+          "zh": "斯洛伐克擁有超過 6,000 座天然洞穴與逾百座中世紀城堡，人均城堡與人均汽車產量皆位居世界之冠",
+          "en": "Boasts over 6,000 caves, 100+ medieval castles, and the world's highest per-capita car production"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "斯洛伐克經濟文化辦事處代表", "en": "Representative, Slovak Economic and Cultural Office Taipei" },
+      "name": { "zh": "蘭若馨", "en": "Lucia Langer" },
+      "initials": "LL",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 11 月就任斯洛伐克駐臺代表（具歐盟外交、國防產業與 AI 數位轉型專長）",
+        "en": "Assumed office as Representative in Taipei in Nov 2025"
+      },
+      "education": {
+        "zh": "斯洛伐克布拉提斯拉瓦誇美紐斯大學（Comenius University）國際關係暨歐洲研究學位，並曾赴葡萄牙科英布拉與比利時布魯塞爾研習",
+        "en": "International Relations & European Studies (Comenius University, Bratislava), with studies in Coimbra & Brussels"
+      },
+      "careerTimeline": [
+        {
+          "period": "歐盟外交",
+          "role": {
+            "zh": "任職斯洛伐克外交暨歐洲事務部逾 12 年，專精歐盟政策、公眾外交與多邊事務",
+            "en": "12+ years at Slovak MFA specializing in European Union diplomacy & public affairs"
+          }
+        },
+        {
+          "period": "駐外與經貿",
+          "role": {
+            "zh": "派駐海外擔任副館長暨經濟參事，主導中東、非洲與亞洲經貿、農業與國防產業交流",
+            "en": "Served abroad as Deputy Head of Mission & Economic Counselor covering trade and industry"
+          }
+        },
+        {
+          "period": "數位創新",
+          "role": {
+            "zh": "擔任斯洛伐克外交部數位轉型與人工智慧（AI）政策工作小組成員",
+            "en": "Member of the Slovak MFA Working Group on Digital Transformation and Artificial Intelligence"
+          }
+        },
+        {
+          "period": "2025.11–現今",
+          "role": {
+            "zh": "履新斯洛伐克經濟文化辦事處代表，推動臺斯高科技供應鏈、綠能與青年獎學金交流",
+            "en": "Representative of SECO Taipei, advancing high-tech supply chains, green energy & scholarships"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "lithuania",
+    "isoCode": "LT",
+    "name": { "zh": "立陶宛", "en": "Lithuania" },
+    "officialName": { "zh": "立陶宛共和國", "en": "Republic of Lithuania" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#FDB913", "#006A44", "#C1272D"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 2022,
+      "establishedDate": "2022-11-07",
+      "missionName": {
+        "zh": "立陶宛貿易代表處",
+        "en": "Lithuanian Trade Representative Office in Taipei"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 12 樓 1207-A 室（國貿大樓）",
+        "en": "Suite 1207-A, 12F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2729-0079",
+      "website": "https://eimin.lrv.lt",
+      "services": [
+        { "zh": "臺立雷射生技與半導體合作", "en": "Laser Tech, Biotech & Chips" },
+        { "zh": "立陶宛食品巧克力與啤酒推廣", "en": "Agri-Food & Craft Beverages" },
+        { "zh": "雙邊投資與新創對接", "en": "FDI & Startup Acceleration" },
+        { "zh": "波羅的海文化與旅遊交流", "en": "Baltic Culture & Tourism" }
+      ]
+    },
+    "tagline": {
+      "zh": "波羅的海雷射光電與金融科技強國，近年與臺灣互相設立代表處，在半導體與生醫開創新局。",
+      "en": "Baltic laser-optics and fintech pioneer—linked with Taiwan via reciprocal offices, semiconductors, and deep solidarity."
+    },
+    "summary": {
+      "zh": "立陶宛貿易代表處於 2022 年 11 月在臺揭牌運作，繼 2021 年「駐立陶宛台灣代表處」成立後完成雙向設處里程碑。臺立共同投資工研院協助立國建置半導體人才與封測技術，同時立國超快雷射、生技與食品在臺灣市場大放異彩。",
+      "en": "Opened in November 2022 following Taiwan's historic 2021 mission in Vilnius, the Lithuanian Trade Representative Office champions bilateral cooperation in ultrafast lasers, semiconductor workforce training, biotech, and popular Lithuanian food exports."
+    },
+    "tags": [
+      { "zh": "雷射光電全球領先", "en": "Ultrafast Lasers" },
+      { "zh": "臺立雙向設處", "en": "Reciprocal Offices" },
+      { "zh": "特拉凱湖中城堡", "en": "Trakai Castle" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1560940981-c867cc7b8b75?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "矗立於加爾韋湖中央小島的紅磚特拉凱水中古堡（Trakai Castle）",
+          "en": "Red-Brick Trakai Island Castle Surrounded by Lake Galvė"
+        },
+        "location": { "zh": "立陶宛特拉凱", "en": "Trakai, Lithuania" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1748886729560-bb47dc9f4078?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "維爾紐斯老城區紅瓦屋頂與典雅教堂鐘樓天際線",
+          "en": "Historic Church Spires and Rooftops of Vilnius Old Town"
+        },
+        "location": { "zh": "首都維爾紐斯", "en": "Vilnius, Lithuania" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1684095856357-4eec53d5caaf?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "巴洛克與哥德建築交織的世界遺產維爾紐斯城市景致",
+          "en": "Baroque and Gothic Skyline of Vilnius"
+        },
+        "location": { "zh": "維爾紐斯古城", "en": "Vilnius Cityscape" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "北歐波羅的海東岸三國最南端，北鄰拉脫維亞、東與南接白俄羅斯及波蘭",
+          "en": "Southernmost of the three Baltic states in Northern Europe, facing the Baltic Sea"
+        },
+        "area": { "zh": "65,300 平方公里（約臺灣 1.8 倍大）", "en": "65,300 km² (~1.8x size of Taiwan)" },
+        "climate": {
+          "zh": "沿海海洋性與內陸大陸性氣候，森林與數千座冰河湖泊遍布國境",
+          "en": "Temperate maritime-continental climate dotted with 6,000+ glacial lakes and dense forests"
+        },
+        "capital": { "zh": "維爾紐斯", "en": "Vilnius" }
+      },
+      "demographics": {
+        "population": { "zh": "約 289 萬人", "en": "Approx. 2.89 Million" },
+        "ethnicGroups": {
+          "zh": "立陶宛人為主體（約 84.6%），另有波蘭裔、烏克蘭裔等社群",
+          "en": "Lithuanian majority (~84.6%) alongside Polish and Ukrainian minorities"
+        },
+        "officialLanguages": {
+          "zh": "立陶宛語（現存最古老、保留最多原始印歐語特徵之波羅的語言）",
+          "en": "Lithuanian (most archaic living Indo-European language)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 830 億美元（歐盟金融科技牌照最集中國家之一）", "en": "Approx. US$83 Billion (EU FinTech Hub)" },
+        "mainIndustries": {
+          "zh": "科學級超快雷射光電（佔全球科研雷射市場逾半壁江山）、生技製藥、金融科技、食品與家具製造",
+          "en": "Scientific ultrafast lasers (>50% global research share), biotech, fintech, ICT & agri-food"
+        },
+        "currency": { "zh": "歐元 (EUR)", "en": "Euro (EUR)" },
+        "taiwanTradeHighlight": {
+          "zh": "工研院與立國企業合作建置「臺立半導體技術合作計畫」，立國超快雷射（如 Ekspla、Light Conversion）與黑麥麵包／精品巧克力在臺灣廣受歡迎",
+          "en": "ITRI partners on Lithuania's semiconductor capability while Lithuanian lasers, fintech, and chocolates thrive in Taiwan"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "四年一度萬人「立陶宛歌詠節」（Song Celebration，UNESCO 遺產）與聖卡西米爾市集",
+          "en": "Baltic Song & Dance Celebration (UNESCO Intangible Heritage) and Kaziukas Fair"
+        },
+        "cuisine": {
+          "zh": "粉紅冷甜菜湯（Šaltibarščiai）、馬鈴薯肉餃子（Cepelinai）與傳統層層旋轉燒烤的「樹蛋糕」（Šakotis）",
+          "en": "Bright pink Šaltibarščiai cold beet soup, Cepelinai potato dumplings & Šakotis tree cake"
+        },
+        "worldHeritage": {
+          "zh": "維爾紐斯歷史中心、庫羅尼亞沙嘴（Curonian Spit）、考納斯現代主義建築與十字架山聖地（5 處遺產）",
+          "en": "5 UNESCO Sites including Vilnius Old Town, Curonian Spit & Modernist Kaunas"
+        },
+        "funFact": {
+          "zh": "籃球在立陶宛有「第二宗教」之稱，屢屢在奧運奪牌；此外首都維爾紐斯城內還設有幽默自封為獨立共和國的藝術家特區「對岸共和國」（Užupis）",
+          "en": "Basketball is practically a national religion, and Vilnius features the whimsical artist micro-republic of Užupis with its own quirky constitution"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "立陶宛貿易代表處代表", "en": "Representative, Lithuanian Trade Representative Office in Taipei" },
+      "name": { "zh": "裴凱倫", "en": "Karolis Pilipauskas" },
+      "initials": "KP",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 2 月就任立陶宛駐臺貿易代表（前立陶宛投資署及克萊佩達自由經濟區高階主管）",
+        "en": "Assumed office as Representative in Taipei in Feb 2026"
+      },
+      "education": {
+        "zh": "立陶宛維爾紐斯大學管理與企業行政學士、拉脫維亞大學波羅的海區域研究碩士",
+        "en": "B.A. Management & Business Admin (Vilnius Univ.); M.A. Baltic Sea Region Studies (Univ. of Latvia)"
+      },
+      "careerTimeline": [
+        {
+          "period": "投資推廣",
+          "role": {
+            "zh": "擔任立陶宛國家投資促進署（Invest Lithuania）關鍵客戶經理，吸引跨國高階製造外資",
+            "en": "Key Account Manager at Invest Lithuania, attracting foreign direct investment"
+          }
+        },
+        {
+          "period": "經貿園區",
+          "role": {
+            "zh": "出任立陶宛克萊佩達自由經濟區（Klaipėda FEZ）管理公司銷售暨行銷總監",
+            "en": "Sales and Marketing Director at Klaipėda Free Economic Zone Management Company"
+          }
+        },
+        {
+          "period": "2026.02–現今",
+          "role": {
+            "zh": "獲立陶宛經濟暨創新部任命為駐臺貿易代表，深化臺立半導體、雷射光電、生技與國防科技投資合作",
+            "en": "Lithuanian Trade Representative in Taipei, advancing semiconductor, laser, biotech & defense-tech ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "sweden",
+    "isoCode": "SE",
+    "name": { "zh": "瑞典", "en": "Sweden" },
+    "officialName": { "zh": "瑞典王國", "en": "Kingdom of Sweden" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#006AA7", "#FECC02", "#FFFFFF"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1982,
+      "establishedDate": "1982-12-09",
+      "missionName": {
+        "zh": "瑞典貿易暨投資委員會台北辦事處",
+        "en": "Business Sweden in Taipei"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 24 樓 2406 室（國貿大樓）",
+        "en": "Suite 2406, 24F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2757-6573",
+      "website": "https://www.business-sweden.com/expand-globally/markets/asia-pacific/taiwan/",
+      "services": [
+        { "zh": "臺瑞綠色製造與淨零轉型合作", "en": "Green Transition & Clean Tech" },
+        { "zh": "電信通訊智慧醫療與半導體合作", "en": "5G/6G, Smart Healthcare & Chips" },
+        { "zh": "瑞典品牌與投資貿易服務", "en": "Swedish Trade & Investment Support" },
+        { "zh": "領事服務與北歐設計交流", "en": "Consular Care & Nordic Design" }
+      ]
+    },
+    "tagline": {
+      "zh": "北歐最大經濟體與諾貝爾獎故鄉，孕育 IKEA、愛立信與 Spotify，並與臺灣在智慧醫療及綠能減碳深度協力。",
+      "en": "Nordic innovation giant—home of the Nobel Prizes, IKEA, Ericsson & Spotify—driving green tech and smart healthcare with Taiwan."
+    },
+    "summary": {
+      "zh": "瑞典貿易暨投資委員會台北辦事處源自 1982 年設立之瑞典工商代表機構，長期服務臺瑞商貿與領務。包括 IKEA、Volvo、愛立信（Ericsson）、阿斯特捷利康（AZ）等瑞商深耕臺灣，雙方並聚焦綠色製造與智慧醫療夥伴合作。",
+      "en": "Tracing its Taipei presence to 1982, Business Sweden connects Taiwan with the Nordic region's largest economy—home to IKEA, Ericsson, Volvo, and AstraZeneca—with growing collaboration in 5G, green manufacturing, and smart hospitals."
+    },
+    "tags": [
+      { "zh": "諾貝爾獎故鄉", "en": "Nobel Prizes" },
+      { "zh": "北歐永續綠能", "en": "Green Transition" },
+      { "zh": "愛立信與 IKEA", "en": "Ericsson & IKEA" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1794303466198-e6a8125acdac?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "斯德哥爾摩老城區（Gamla Stan）經典紅橘色山形牆歷史街道",
+          "en": "Historic Colorful Gabled Buildings in Gamla Stan, Stockholm"
+        },
+        "location": { "zh": "斯德哥爾摩老城", "en": "Stockholm, Sweden" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1498550744921-75f79806b8a7?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "斯德哥爾摩群島金色黃昏木棧道與平靜波羅的海水色",
+          "en": "Golden Hour Wooden Pier in the Stockholm Archipelago"
+        },
+        "location": { "zh": "斯德哥爾摩群島", "en": "Stockholm Archipelago" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1526644253653-a411eaafdfe6?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "瑞典極北拉普蘭阿比斯庫國家公園湖面上空舞動的綠色極光",
+          "en": "Aurora Borealis Dancing Over Abisko National Park, Swedish Lapland"
+        },
+        "location": { "zh": "拉普蘭阿比斯庫", "en": "Abisko, Swedish Lapland" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "北歐斯堪地那維亞半島東部，西接挪威、東北鄰芬蘭，東臨波羅的海",
+          "en": "Eastern Scandinavia in Northern Europe bordering Norway, Finland, and the Baltic Sea"
+        },
+        "area": { "zh": "450,295 平方公里（北歐面積最大國，含逾 26 萬座島嶼與近 10 萬座湖泊）", "en": "450,295 km² (Largest Nordic country, with 267,000+ islands)" },
+        "climate": {
+          "zh": "南部溫和四季分明，北部深入北極圈冬季可見絢麗極光與夏季「午夜太陽」",
+          "en": "Mild southern seasons and subarctic northern Lapland with Northern Lights and Midnight Sun"
+        },
+        "capital": { "zh": "斯德哥爾摩（橫跨 14 座島嶼、由 57 座橋樑相連的「北方威尼斯」）", "en": "Stockholm (Built across 14 islands)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 1,060 萬人", "en": "Approx. 10.6 Million" },
+        "ethnicGroups": {
+          "zh": "瑞典人為主體，另有北方原住民族薩米人（Sámi）與多元國際移民社群",
+          "en": "Swedish majority alongside indigenous Sámi people in the north and international communities"
+        },
+        "officialLanguages": {
+          "zh": "瑞典語（英語普及率穩居世界最頂尖水準）",
+          "en": "Swedish (with world-leading English proficiency)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 6,250 億美元（北歐最大經濟體）", "en": "Approx. US$625 Billion (Largest Nordic economy)" },
+        "mainIndustries": {
+          "zh": "5G/6G 電信（愛立信）、汽車與商業運輸（Volvo / Scania）、製藥生醫、綠色鋼鐵、家居設計（IKEA）及串流科技（Spotify）",
+          "en": "Telecom (Ericsson), automotive (Volvo), life sciences, fossil-free steel, design (IKEA) & tech (Spotify)"
+        },
+        "currency": { "zh": "瑞典克朗 (SEK)", "en": "Swedish Krona (SEK)" },
+        "taiwanTradeHighlight": {
+          "zh": "愛立信協助臺灣主要電信商建置 5G 網路與 AI 節能基地台，雙方亦積極推動綠色半導體供應鏈與智慧醫院創新交流",
+          "en": "Ericsson powers Taiwan's 5G infrastructure alongside growing bilateral collaborations in fossil-free manufacturing and smart hospitals"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "仲夏節（Midsommar，六月花環歌舞慶典）、聖露西亞節（12 月 13 日）與諾貝爾獎頒獎典禮（12 月 10 日）",
+          "en": "Midsommar (Midsummer), St. Lucia Day & Nobel Prize Ceremonies (Dec 10)"
+        },
+        "cuisine": {
+          "zh": "瑞典肉丸佐越橘果醬、醃漬鯡魚、肉桂捲（Kanelbulle）與國民咖啡點心時光「Fika」",
+          "en": "Swedish meatballs with lingonberry jam, cinnamon buns (Kanelbulle) & cherished 'Fika' coffee break"
+        },
+        "worldHeritage": {
+          "zh": "卓寧霍姆皇宮、拉普蘭薩米人文化自然複合遺產（Laponia）、格里梅頓電台與斯德哥爾摩林地公墓等 15 處遺產",
+          "en": "15 UNESCO Sites including Drottningholm Palace, Laponian Area & Skogskyrkogården"
+        },
+        "funFact": {
+          "zh": "瑞典於 1995 年與「Fika」一同推行全球最慷慨的育嬰假制度；全國垃圾回收與能源再利用高達 99%，僅不到 1% 進入掩埋場",
+          "en": "Recycles or converts ~99% of household waste into energy, and pioneered the global 'Fika' work-life balance culture"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "瑞典貿易暨投資委員會台北辦事處代表", "en": "Representative, Business Sweden in Taipei" },
+      "name": { "zh": "古楷明", "en": "Carl Michael Gräns" },
+      "initials": "CG",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Michael_Gr%C3%A4ns.jpg?width=500",
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年中就任瑞典駐臺代表（前任瑞典駐奈及利亞、迦納暨喀麥隆大使）",
+        "en": "Assumed office as Representative in Taipei in mid-2026 (former Ambassador to Nigeria, Ghana & ECOWAS)"
+      },
+      "education": {
+        "zh": "斯德哥爾摩經濟學院（Stockholm School of Economics）經濟暨商業碩士（1997）、烏普薩拉大學俄語學士（2003）",
+        "en": "M.Sc. Economics & Business (Stockholm School of Economics, 1997); B.A. Russian (Uppsala Univ., 2003)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2000–2019",
+          "role": {
+            "zh": "2000 年加入瑞典外交部，派駐立陶宛維爾紐斯（2000–2003）、法國巴黎（2004–2010）及駐柏林新聞參事",
+            "en": "Joined Swedish MFA (2000); posted to Vilnius, Paris (2004–2010) and as Press Counselor in Berlin"
+          }
+        },
+        {
+          "period": "2019–2022",
+          "role": {
+            "zh": "出任瑞典駐奈及利亞兼駐迦納、喀麥隆特命全權大使暨西非國家經濟共同體（ECOWAS）代表",
+            "en": "Ambassador of Sweden to Nigeria, Ghana, Cameroon, and ECOWAS"
+          }
+        },
+        {
+          "period": "2022–2026",
+          "role": {
+            "zh": "借調瑞典國防研究局（FOI）任資深分析師，並任瑞典外交部歐洲暨北美司副司長",
+            "en": "Senior Analyst at Swedish Defence Research Agency (FOI) & Deputy Head in Dept. for Europe & North America"
+          }
+        },
+        {
+          "period": "2026–現今",
+          "role": {
+            "zh": "就任瑞典貿易暨投資委員會台北辦事處代表，推動臺瑞綠能製造、半導體與智慧醫療合作",
+            "en": "Representative of Business Sweden in Taipei, advancing green manufacturing & smart healthcare"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "denmark",
+    "isoCode": "DK",
+    "name": { "zh": "丹麥", "en": "Denmark" },
+    "officialName": { "zh": "丹麥王國", "en": "Kingdom of Denmark" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#C8102E", "#FFFFFF", "#121212"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1983,
+      "establishedDate": "1983-08-01",
+      "missionName": {
+        "zh": "丹麥商務辦事處",
+        "en": "Trade Council of Denmark, Taipei"
+      },
+      "address": {
+        "zh": "臺北市信義區松高路 1 號 13 樓",
+        "en": "13F, No. 1, Songgao Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2718-2101",
+      "website": "https://taipei.um.dk",
+      "services": [
+        { "zh": "離岸風電開發與海洋技術合作", "en": "Offshore Wind & Maritime Tech" },
+        { "zh": "丹麥生技製藥與量子研發合作", "en": "Pharma, Biotech & Quantum Tech" },
+        { "zh": "赴丹簽證與公民領務", "en": "Consular & Visa Assistance" },
+        { "zh": "丹麥美食設計與 Hygge 推廣", "en": "Danish Design & Food Trade" }
+      ]
+    },
+    "tagline": {
+      "zh": "全球離岸風電領導國度，沃旭能源（Ørsted）與哥本哈根基礎建設基金（CIP）深度參與臺灣離岸風場建置。",
+      "en": "Global offshore wind pioneer—whose leaders Ørsted and CIP play a flagship role in Taiwan's clean energy transition."
+    },
+    "summary": {
+      "zh": "丹麥商務辦事處自 1983 年起在臺運作，見證臺丹在能源轉型領域的典範合作。丹麥風電龍頭沃旭能源（Ørsted）、哥本哈根基礎建設基金（CIP）及風機大廠維斯塔斯（Vestas）在臺灣海峽建置多座大型離岸風場，推動臺灣邁向淨零碳排。",
+      "en": "Operating since 1983, the Trade Council of Denmark, Taipei oversees one of Europe's largest clean-energy investments in Taiwan—led by Ørsted, CIP, and Vestas building gigawatts of offshore wind power in the Taiwan Strait."
+    },
+    "tags": [
+      { "zh": "臺灣離岸風電夥伴", "en": "Offshore Wind Leader" },
+      { "zh": "樂高與安徒生故鄉", "en": "LEGO & Andersen" },
+      { "zh": "幸福 Hygge 生活", "en": "Hygge & Design" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1531041233226-c8a14aea8f71?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "哥本哈根新港（Nyhavn）色彩繽紛的百年運河連棟屋與木船",
+          "en": "Colorful Historic Townhouses and Boats Along Nyhavn, Copenhagen"
+        },
+        "location": { "zh": "哥本哈根新港", "en": "Nyhavn, Copenhagen" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1514030982278-0c4c4617d7ba?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "停泊於哥本哈根運河畔的古典木造帆船與港灣景致",
+          "en": "Traditional Wooden Sailing Vessels Moored in Copenhagen"
+        },
+        "location": { "zh": "哥本哈根港灣", "en": "Copenhagen Harbor" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551651767-d5ffbdd04b83?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "丹麥水都寧靜運河與北歐簡約海岸城市風情",
+          "en": "Serene Danish Canal Waterfront and Boats"
+        },
+        "location": { "zh": "丹麥海岸運河", "en": "Danish Coast" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "北歐日德蘭半島與數百座島嶼（含西蘭島、菲英島），南接德國，另有法羅群島與格陵蘭自治領",
+          "en": "Northern Europe comprising Jutland Peninsula and 400+ islands (plus Greenland & Faroe Islands)"
+        },
+        "area": { "zh": "42,951 平方公里（本土面積，約臺灣 1.2 倍）", "en": "42,951 km² (Denmark proper, ~1.2x size of Taiwan)" },
+        "climate": {
+          "zh": "溫帶海洋性氣候，海風強勁造就世界級風力發電資源",
+          "en": "Breezy temperate maritime climate ideal for wind energy"
+        },
+        "capital": { "zh": "哥本哈根", "en": "Copenhagen" }
+      },
+      "demographics": {
+        "population": { "zh": "約 598 萬人（丹麥本土）", "en": "Approx. 5.98 Million" },
+        "ethnicGroups": {
+          "zh": "丹麥人為主體（約 85%），另有北歐、歐洲及其他國際社群",
+          "en": "Danish majority (~85%) alongside Nordic, European & international residents"
+        },
+        "officialLanguages": {
+          "zh": "丹麥語（極普及流利英語）",
+          "en": "Danish (with near-universal English fluency)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 4,200 億美元（人均所得全球前十名）", "en": "Approx. US$420 Billion" },
+        "mainIndustries": {
+          "zh": "離岸風電工程（Ørsted、Vestas）、減重與糖尿病製藥（諾和諾德 Novo Nordisk）、貨櫃航運（馬士基 Maersk）與精緻乳品",
+          "en": "Offshore wind (Ørsted, Vestas), pharma (Novo Nordisk), shipping (Maersk) & dairy/pork"
+        },
+        "currency": { "zh": "丹麥克朗 (DKK)", "en": "Danish Krone (DKK)" },
+        "taiwanTradeHighlight": {
+          "zh": "丹麥為臺灣離岸風電最大外資與技術來源國之一，沃旭與 CIP 於彰化外海開發之風場為亞太綠能指標；雙方近年亦展開量子科技與生技對話",
+          "en": "Ørsted and CIP lead multibillion-dollar offshore wind farms off Changhua alongside emerging quantum and biotech partnerships"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "羅斯基勒音樂節（Roskilde Festival）、哥本哈根時尚週與仲夏篝火節（Sankt Hans）",
+          "en": "Roskilde Festival, Copenhagen Fashion Week & Sankt Hans Midsummer Eve"
+        },
+        "cuisine": {
+          "zh": "丹麥開放式黑麥三明治（Smørrebrød）、酥脆丹麥肉桂酥皮麵包、新銳北歐料理（Noma）與嘉士伯啤酒",
+          "en": "Smørrebrød open-faced rye sandwiches, Danish pastries, New Nordic cuisine & Carlsberg"
+        },
+        "worldHeritage": {
+          "zh": "克倫堡宮（莎士比亞《哈姆雷特》背景）、羅斯基勒主教座堂、瓦登海與維京環形堡壘（11 處遺產）",
+          "en": "11 UNESCO Sites including Kronborg Castle (Elsinore), Roskilde Cathedral & Viking Ring Fortresses"
+        },
+        "funFact": {
+          "zh": "「丹麥王國旗」（Dannebrog）據載自 1219 年沿用至今，是世界上現存歷史最古老的國旗；丹麥亦是積木王國「樂高（LEGO）」與童話大師安徒生的故鄉",
+          "en": "The Dannebrog (since 1219) is the oldest continuously used national flag on Earth; Denmark is also home to LEGO and Hans Christian Andersen"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "丹麥商務辦事處處長", "en": "Director, Trade Council of Denmark, Taipei" },
+      "name": { "zh": "林齊鳴", "en": "Lasse Vinther-Grønning" },
+      "initials": "LV",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 8 月就任丹麥商務辦事處處長（具深科技、量子與 AI 投資背景）",
+        "en": "Assumed office as Director in Taipei in Aug 2026 (Deep Tech, Quantum & AI specialist)"
+      },
+      "education": {
+        "zh": "丹麥外交部（Udenrigsministeriet）與貿易委員會資深官員（官方簡歷未另揭露大學學位）",
+        "en": "Senior Trade & Foreign Affairs Official, Ministry of Foreign Affairs of Denmark"
+      },
+      "careerTimeline": [
+        {
+          "period": "部會歷練",
+          "role": {
+            "zh": "服務於丹麥外交部暨貿易委員會（The Trade Council），深耕創新與科技外交",
+            "en": "Career official within the Ministry of Foreign Affairs of Denmark and The Trade Council"
+          }
+        },
+        {
+          "period": "駐以色列",
+          "role": {
+            "zh": "擔任丹麥創新中心（ICDK）駐特拉維夫處長，主導深科技、資安、生醫與新創試點合作",
+            "en": "Director at Innovation Centre Denmark (ICDK) in Tel Aviv, leading deep-tech & cyber pilots"
+          }
+        },
+        {
+          "period": "總部要職",
+          "role": {
+            "zh": "出任丹麥投資促進局（Invest in Denmark）深科技、量子運算與人工智慧投資組長",
+            "en": "Team Leader for Deep Tech, Quantum & AI Investments at Invest in Denmark HQ"
+          }
+        },
+        {
+          "period": "2026.08–現今",
+          "role": {
+            "zh": "履新丹麥商務辦事處處長，推動臺丹離岸風電、量子與生技醫療等前瞻合作",
+            "en": "Director of Trade Council of Denmark, Taipei, advancing offshore wind, quantum & biotech ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "finland",
+    "isoCode": "FI",
+    "name": { "zh": "芬蘭", "en": "Finland" },
+    "officialName": { "zh": "芬蘭共和國", "en": "Republic of Finland" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#002F6C", "#FFFFFF", "#121212"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1991,
+      "establishedDate": "1991-02-01",
+      "missionName": {
+        "zh": "芬蘭商務辦事處",
+        "en": "Finland Trade Center in Taiwan"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 22 樓 2205 室（國貿大樓）",
+        "en": "Suite 2205, 22F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2720-5705",
+      "website": "https://finlandabroad.fi/web/twn/mission",
+      "services": [
+        { "zh": "5G/6G 量子運算與科研合作", "en": "5G/6G, Quantum & R&D Ties" },
+        { "zh": "芬蘭教育體系與國際學校交流", "en": "Education & Finnish Pedagogy" },
+        { "zh": "林業紙漿綠能與海洋設備", "en": "Forestry, Green Tech & Marine" },
+        { "zh": "芬蘭領務與拉普蘭觀光推廣", "en": "Consular Care & Lapland Tourism" }
+      ]
+    },
+    "tagline": {
+      "zh": "連續多年蟬聯「全球最幸福國家」，聖誕老人村與創新教育所在，並與臺灣締結 6G 與量子合作及高雄芬蘭學校。",
+      "en": "World's happiest nation and home of Santa Claus Village—partnering with Taiwan in 5G/6G, quantum tech, and education."
+    },
+    "summary": {
+      "zh": "芬蘭商務辦事處自 1991 年開館，目前隸屬芬蘭外交部與 Business Finland 雙軌架構。近年臺芬簽署航空服務協定並推動 5G/6G、量子電腦與全社會防衛韌性交流，更在高雄設立「高雄芬蘭國際實驗教育機構」，將北歐幸福教育引進臺灣。",
+      "en": "Operating since 1991 under Business Finland and the Finnish MFA, the Finland Trade Center in Taiwan champions bilateral aviation agreements, 5G/6G and quantum computing research, and the Kaohsiung Finland International School."
+    },
+    "tags": [
+      { "zh": "全球最幸福國家", "en": "Happiest Country" },
+      { "zh": "5G/6G 與量子科技", "en": "5G/6G & Quantum" },
+      { "zh": "桑拿與極光之國", "en": "Sauna & Aurora" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1538332576228-eb5b4c4de6f5?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "「波羅的海的女兒」赫爾辛基純白大教堂與港灣全景",
+          "en": "White Helsinki Cathedral Rising Above the Baltic Waterfront"
+        },
+        "location": { "zh": "芬蘭赫爾辛基", "en": "Helsinki, Finland" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1771944163157-853c3d7325ae?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "北極圈銀白針葉林道路上空綻放的極光綠色光幕",
+          "en": "Aurora Borealis Glowing Above a Snowy Forest Road in Finland"
+        },
+        "location": { "zh": "芬蘭極圈森林", "en": "Finnish Lapland Forest" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1520681279154-51b3fb4ea0f7?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "芬蘭拉普蘭白雪覆蓋的冬日木屋與極地山林奇景",
+          "en": "Snow-Covered Houses and Winter Forest in Finnish Lapland"
+        },
+        "location": { "zh": "芬蘭拉普蘭", "en": "Lapland, Finland" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "北歐東側，西鄰瑞典與波的尼亞灣、北接挪威、東臨俄羅斯、南隔芬蘭灣望向愛沙尼亞",
+          "en": "Northern Europe between the Gulf of Bothnia and Gulf of Finland, bordering Sweden, Norway & Russia"
+        },
+        "area": { "zh": "338,455 平方公里（約臺灣 9.4 倍大，素有「千湖之國」美譽，實有近 19 萬座湖泊）", "en": "338,455 km² ('Land of a Thousand Lakes'—actually 187,888 lakes)" },
+        "climate": {
+          "zh": "北溫帶至亞極圈氣候，冬季白雪皚皚適宜極光與雪橇體驗，夏季翠綠清爽",
+          "en": "Cool temperate to subarctic climate with long snowy winters and sunlit summers"
+        },
+        "capital": { "zh": "赫爾辛基", "en": "Helsinki" }
+      },
+      "demographics": {
+        "population": { "zh": "約 563 萬人", "en": "Approx. 5.63 Million" },
+        "ethnicGroups": {
+          "zh": "芬蘭人為主體，另有瑞典語裔芬蘭人與北部原住民薩米人",
+          "en": "Finnish majority alongside Swedish-speaking Finns and indigenous Sámi people"
+        },
+        "officialLanguages": {
+          "zh": "芬蘭語與瑞典語（雙官方語言）",
+          "en": "Finnish & Swedish (co-official)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 3,050 億美元（歐元區北歐代表）", "en": "Approx. US$305 Billion" },
+        "mainIndustries": {
+          "zh": "5G/6G 電信（Nokia）、量子運算與遊戲軟體（Supercell）、潔淨能源核能、破冰船造船、林業紙漿及設計（Marimekko）",
+          "en": "5G/6G telecom (Nokia), quantum computing, mobile gaming, icebreakers, forestry & design (Marimekko)"
+        },
+        "currency": { "zh": "歐元 (EUR)", "en": "Euro (EUR)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺芬已簽署航空服務協定，並在 5G/6G、原子層沉積（ALD）半導體設備與教育領域合作；高雄更設有全亞洲罕見的芬蘭實驗教育機構",
+          "en": "Taiwan and Finland share an air services pact, 5G/6G & ALD semiconductor tech exchange, and the Kaohsiung Finland International School"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "五一勞動學生節（Vappu）、仲夏節（Juhannus）與赫爾辛基設計週",
+          "en": "Vappu Spring Festival, Juhannus Midsummer & Helsinki Design Week"
+        },
+        "cuisine": {
+          "zh": "奶油鮭魚濃湯（Lohikeitto）、卡累利阿餡餅（Karjalanpiirakka）、馴鹿肉佐漿果與肉桂捲",
+          "en": "Creamy salmon soup (Lohikeitto), Karelian pies, cloudberries & cinnamon pastries"
+        },
+        "worldHeritage": {
+          "zh": "芬蘭堡海上要塞（Suomenlinna）、勞馬古城、佩泰耶韋西老教堂與桑拿浴文化（UNESCO 無形遺產）",
+          "en": "7 UNESCO Sites (Suomenlinna, Old Rauma) plus Finnish Sauna Culture (UNESCO Intangible Heritage)"
+        },
+        "funFact": {
+          "zh": "全國共有超過 300 萬間桑拿浴室（平均不到兩人就有一間桑拿！）；拉普蘭羅瓦涅米更設有舉世聞名的「聖誕老人村」，且為嚕嚕米（Moomin）的誕生地",
+          "en": "Over 3 million saunas for 5.6 million people; home to the official Santa Claus Village in Rovaniemi and the beloved Moomins"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "芬蘭商務辦事處代表", "en": "Head of Mission / Representative, Finland Trade Center" },
+      "name": { "zh": "羅瑞", "en": "Lauri Matti Raunio" },
+      "initials": "LR",
+      "photoUrl": null,
+      "arrivalYear": 2022,
+      "arrivalDetail": {
+        "zh": "2022 年 9 月就任芬蘭商務辦事處代表（旅居亞太工程商務資歷逾二十年）",
+        "en": "Assumed office as Representative in Taipei in Sep 2022 (20+ years in Asia-Pacific)"
+      },
+      "education": {
+        "zh": "芬蘭大學工程專業畢業，並曾赴新加坡完成大學研究論文",
+        "en": "Engineering Degree in Finland (completed university thesis research in Singapore)"
+      },
+      "careerTimeline": [
+        {
+          "period": "早期亞太",
+          "role": {
+            "zh": "在中國、越南及新加坡等東亞與東南亞市場擔任工程技術與商務開發職務近二十年",
+            "en": "Worked ~20 years in engineering and business roles across China, Vietnam, and Singapore"
+          }
+        },
+        {
+          "period": "Business Finland",
+          "role": {
+            "zh": "任職芬蘭國家商務促進局（Business Finland 及其前身 Finpro）資深顧問暨處長",
+            "en": "Senior Advisor and Director at Business Finland (and predecessor Finpro)"
+          }
+        },
+        {
+          "period": "2022.09–現今",
+          "role": {
+            "zh": "出任芬蘭商務辦事處代表，促成臺芬航空服務協定、5G/6G 量子合作及高雄芬蘭國際學校",
+            "en": "Head of Finland Trade Center in Taiwan, advancing air services pact, 5G/6G, quantum & education"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "russia",
+    "isoCode": "RU",
+    "name": { "zh": "俄羅斯", "en": "Russia" },
+    "officialName": { "zh": "俄羅斯聯邦", "en": "Russian Federation" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#FFFFFF", "#0039A6", "#D52B1E"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1996,
+      "establishedDate": "1996-12-01",
+      "missionName": {
+        "zh": "莫斯科台北經濟文化協調委員會駐台北代表處",
+        "en": "Representative Office in Taipei for the Moscow-Taipei Coordination Commission (MTC)"
+      },
+      "address": {
+        "zh": "臺北市信義區信義路五段 2 號 9 樓",
+        "en": "9F, No. 2, Sec. 5, Xinyi Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 8780-3011",
+      "website": "http://mtc.org.tw/",
+      "services": [
+        { "zh": "簽證領事與公證認證", "en": "Visas & Consular Notarization" },
+        { "zh": "俄僑領務協助", "en": "Consular Care for Nationals" },
+        { "zh": "藝文音樂與學術交流窗口", "en": "Cultural & Academic Liaison" },
+        { "zh": "商務規範資訊諮詢", "en": "Commercial & Regulatory Inquiries" }
+      ]
+    },
+    "tagline": {
+      "zh": "橫跨歐亞大陸十一時區的全球領土第一大國，透過莫斯科台北協調委員會維繫在臺領務與民間窗口。",
+      "en": "World's largest country spanning 11 time zones across Eurasia—maintaining consular and cultural liaison in Taipei via MTC."
+    },
+    "summary": {
+      "zh": "莫斯科台北經濟文化協調委員會駐台北代表處（MTC）於 1996 年在臺設處（協調架構源自 1992 年）。該處主要處理領事文件驗證、簽證及旅臺俄僑與文化學術窗口業務，近年雙邊貿易受國際制裁與地緣政治影響規模大幅縮減。",
+      "en": "Opened in 1996 following the 1992 MTC framework, the Taipei representative office handles consular notarization, visas, and community affairs—while bilateral trade has contracted sharply amid international sanctions since 2022."
+    },
+    "tags": [
+      { "zh": "世界面積最大國", "en": "11 Time Zones" },
+      { "zh": "莫斯科與聖彼得堡", "en": "Moscow & Hermitage" },
+      { "zh": "文學芭蕾遺產", "en": "Literature & Ballet" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1547448415-e9f5b28e570d?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "冬雪中的莫斯科紅場聖瓦西里主教座堂與克里姆林宮救世主塔",
+          "en": "Saint Basil's Cathedral and Spasskaya Tower in Winter, Moscow"
+        },
+        "location": { "zh": "莫斯科紅場", "en": "Red Square, Moscow" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1520106212299-d99c443e4568?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "夜晚華燈映照下色彩絢麗的聖瓦西里大教堂洋蔥圓頂",
+          "en": "Illuminated Onion Domes of Saint Basil's Cathedral at Night"
+        },
+        "location": { "zh": "莫斯科夜景", "en": "Moscow at Night" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1701012290617-3f7629187d69?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "莫斯科河畔克里姆林宮建築群與城市夜間天際線",
+          "en": "Moscow Kremlin and Red Square Night Skyline"
+        },
+        "location": { "zh": "克里姆林宮畔", "en": "Moscow Kremlin" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "橫跨東歐與北亞（西伯利亞），西臨波羅的海、東瀕太平洋、北接北極海，橫跨 11 個時區",
+          "en": "Transcontinental nation spanning Eastern Europe and Northern Asia across 11 time zones"
+        },
+        "area": { "zh": "17,098,246 平方公里（世界面積第一大國，佔地球陸地逾九分之一）", "en": "17,098,246 km² (World's largest country by area)" },
+        "climate": {
+          "zh": "涵蓋歐俄溫帶大陸性氣候、西伯利亞極地針葉林（Taiga）與北極苔原",
+          "en": "Continental climate with vast Siberian taiga and arctic tundra"
+        },
+        "capital": { "zh": "莫斯科（文化藝術重鎮為聖彼得堡）", "en": "Moscow (Cultural capital: St. Petersburg)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 1 億 4,400 萬人", "en": "Approx. 144 Million" },
+        "ethnicGroups": {
+          "zh": "俄羅斯族為主體（約 80%），並含韃靼、巴什基爾、車臣等逾百個民族",
+          "en": "Russian majority (~80%) alongside Tatar, Bashkir, Chechen & 100+ ethnic groups"
+        },
+        "officialLanguages": {
+          "zh": "俄語（聯邦通用語，採用西里爾字母）",
+          "en": "Russian (Cyrillic alphabet)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 2.1 兆美元", "en": "Approx. US$2.1 Trillion" },
+        "mainIndustries": {
+          "zh": "石油天然氣與礦產資源、金屬冶煉、航太火箭、軍工與穀物小麥出口",
+          "en": "Oil & natural gas, metallurgy, aerospace, defense industry & grain exports"
+        },
+        "currency": { "zh": "俄羅斯盧布 (RUB)", "en": "Russian Ruble (RUB)" },
+        "taiwanTradeHighlight": {
+          "zh": "2022 年後因臺灣配合國際對俄高科技出口管制，雙邊工具機與半導體貿易已大幅限縮，代表處主要維持領務及民間窗口功能",
+          "en": "Since 2022 export controls on high-tech goods, bilateral trade has sharply contracted; MTC Taipei primarily handles consular & civic matters"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "聖彼得堡「白夜節」（White Nights，6 月）與送冬謝肉節（Maslenitsa）",
+          "en": "St. Petersburg White Nights Festival & Maslenitsa Spring Week"
+        },
+        "cuisine": {
+          "zh": "羅宋紅菜頭湯（Borscht）、俄式餃子（Pelmeni）、俄式烤肉串（Shashlik）與薄餅配魚子醬",
+          "en": "Borscht, Pelmeni dumplings, Shashlik skewers & Blini pancakes with caviar"
+        },
+        "worldHeritage": {
+          "zh": "莫斯科克里姆林宮與紅場、聖彼得堡歷史中心、貝加爾湖（世界最深淡水湖）與堪察加火山等 32 處遺產",
+          "en": "32 UNESCO Sites including Kremlin & Red Square, St. Petersburg, Lake Baikal & Kamchatka"
+        },
+        "funFact": {
+          "zh": "境內西伯利亞「貝加爾湖」蓄水量佔全球地表未凍淡水約五分之一；亦是柴可夫斯基、托爾斯泰、杜斯妥也夫斯基與世界首顆人造衛星的誕生地",
+          "en": "Lake Baikal holds ~20% of Earth's unfrozen fresh surface water; home to Tchaikovsky, Tolstoy, Dostoevsky & Sputnik"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "莫斯科台北經濟文化協調委員會駐台北代表", "en": "Representative, MTC Taipei Office" },
+      "name": { "zh": "拉賓博士", "en": "Dr. Pavel Andreyevich Lapin" },
+      "initials": "PL",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 6 月就任駐臺北代表（漢學史學者暨通曉中文之職業外交官）",
+        "en": "Assumed office as Representative in Taipei in Jun 2026 (Sinologist & historian)"
+      },
+      "education": {
+        "zh": "俄羅斯莫斯科國立大學（MSU）亞非學院歷史學副博士（相當於 Ph.D.，2011 年取得，專研清代俄漢外交史）",
+        "en": "Candidate of Historical Sciences (Ph.D. equivalent, 2011), Institute of Asian & African Studies, Moscow State Univ."
+      },
+      "careerTimeline": [
+        {
+          "period": "學術研究",
+          "role": {
+            "zh": "任職俄羅斯科學院東方學研究所漢學史學者，著有清代在華俄語學校與理藩院專著",
+            "en": "Historian & Sinologist at the Institute of Oriental Studies, Russian Academy of Sciences"
+          }
+        },
+        {
+          "period": "外交部歷練",
+          "role": {
+            "zh": "進入俄羅斯聯邦外交部，歷任第一亞洲司二等秘書並精通中文",
+            "en": "Served in the Ministry of Foreign Affairs of Russia (Second Secretary, First Asian Dept.)"
+          }
+        },
+        {
+          "period": "駐北京使館",
+          "role": {
+            "zh": "派駐俄羅斯駐北京大使館擔任外交官",
+            "en": "Diplomatic posting at the Embassy of the Russian Federation in Beijing"
+          }
+        },
+        {
+          "period": "2026.06–現今",
+          "role": {
+            "zh": "就任莫斯科台北經濟文化協調委員會駐台北代表處代表，主持領務與在臺協調窗口業務",
+            "en": "Representative of MTC Taipei Office, overseeing consular and civic liaison duties"
+          }
+        }
+      ]
+    }
+  }
+]

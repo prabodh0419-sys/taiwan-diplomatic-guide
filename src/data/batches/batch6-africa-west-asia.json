@@ -1,0 +1,1171 @@
+[
+  {
+    "id": "south-africa",
+    "isoCode": "ZA",
+    "name": { "zh": "南非", "en": "South Africa" },
+    "officialName": { "zh": "南非共和國", "en": "Republic of South Africa" },
+    "region": { "id": "africa", "zh": "非洲", "en": "Africa" },
+    "flagColors": ["#007749", "#FFB81C", "#E03C31"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1998,
+      "establishedDate": "1998-01-01",
+      "missionName": {
+        "zh": "南非聯絡辦事處",
+        "en": "Liaison Office of the Republic of South Africa"
+      },
+      "address": {
+        "zh": "臺北市松山區敦化北路 205 號 10 樓 1002 室",
+        "en": "Room 1002, 10F, No. 205, Dunhua N. Rd., Songshan Dist., Taipei"
+      },
+      "phone": "(02) 2715-2295",
+      "website": "https://www.southafrica.org.tw",
+      "services": [
+        { "zh": "赴南非簽證與領務認證", "en": "Visas & Consular Services" },
+        { "zh": "在臺南非教師暨僑民事務", "en": "South African Community & Teachers" },
+        { "zh": "礦產水果與葡萄酒貿易", "en": "Minerals, Citrus & Wine Trade" },
+        { "zh": "科研與生態旅遊交流", "en": "Science & Eco-Tourism" }
+      ]
+    },
+    "tagline": {
+      "zh": "非洲大陸工業化程度最高之「彩虹國度」，開普敦桌山、克魯格國家公園與南非茶名聞遐邇。",
+      "en": "Africa's 'Rainbow Nation'—linking Table Mountain, Cape wines, and Rooibos tea with a large South African educator community in Taiwan."
+    },
+    "summary": {
+      "zh": "南非聯絡辦事處於 1998 年設立，負責維繫臺非之間的貿易、礦產農食（如南非柳橙、葡萄柚、葡萄酒與博士茶）以及龐大的教育人員交流——臺灣各地雙語學校共有數千名南非籍英語教師深耕教學。",
+      "en": "Established in 1998, the Liaison Office of the Republic of South Africa oversees bilateral trade in minerals, citrus, Rooibos tea, and Cape wines, alongside thousands of South African educators teaching in Taiwanese schools."
+    },
+    "tags": [
+      { "zh": "彩虹國度開普敦", "en": "Rainbow Nation" },
+      { "zh": "克魯格野生動物", "en": "Kruger Safari" },
+      { "zh": "外籍教師社群", "en": "Educator Ties" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "世界新七大自然奇景開普敦桌山（Table Mountain）俯瞰大西洋海灣",
+          "en": "Table Mountain Towering Over Cape Town and the Atlantic Coast"
+        },
+        "location": { "zh": "南非開普敦", "en": "Cape Town, South Africa" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "南非克魯格國家公園（Kruger）原野象群與非洲五霸生態",
+          "en": "African Elephant in South Africa's Savanna Reserve"
+        },
+        "location": { "zh": "克魯格國家公園", "en": "Kruger Region, South Africa" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1544306094-e2dcf9479da3?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "好望角與南非西南海岸壯麗的懸崖海岸公路風光",
+          "en": "Dramatic Coastal Cliffs Along the Cape Peninsula"
+        },
+        "location": { "zh": "開普半島海岸", "en": "Cape Peninsula" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "非洲大陸最南端，西臨大西洋、東與南瀕印度洋，坐擁兩洋交會之好望角戰略航道",
+          "en": "Southernmost tip of Africa where the Atlantic and Indian oceans meet near the Cape of Good Hope"
+        },
+        "area": { "zh": "1,221,037 平方公里（約臺灣 34 倍大）", "en": "1,221,037 km² (~34x size of Taiwan)" },
+        "climate": {
+          "zh": "西南端開普敦為地中海型氣候、內陸草原陽光充沛、東部海岸溫暖濕潤",
+          "en": "Mediterranean southwest cape, sunny central plateau, and subtropical eastern coast"
+        },
+        "capital": { "zh": "普利托利亞（行政）／開普敦（立法）／布隆泉（司法）——世界唯一三首都國家", "en": "Pretoria (Exec.), Cape Town (Legis.) & Bloemfontein (Judic.)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 6,300 萬人", "en": "Approx. 63.0 Million" },
+        "ethnicGroups": {
+          "zh": "多元族群構成「彩虹國度」：非裔（祖魯、科薩等）、白人（阿非利卡與英裔）、有色人種及亞裔（含早期移民的臺僑社群）",
+          "en": "Black African (~81%), Coloured, White (Afrikaner/British), and Indian/Asian (incl. historic Taiwanese diaspora)"
+        },
+        "officialLanguages": {
+          "zh": "共有 12 種官方語言（含祖魯語、科薩語、南非荷蘭語、英語及南非手語，高居全球前茅）",
+          "en": "12 Official Languages (including Zulu, Xhosa, Afrikaans, English & Sign Language)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 4,000 億美元（非洲工業與金融基礎最完整之 G20 經濟體）", "en": "Approx. US$400 Billion (G20 African Hub)" },
+        "mainIndustries": {
+          "zh": "白金黃金與鉻鐵礦業、汽車組裝、金融銀行、柑橘葡萄水果、葡萄酒及野保觀光",
+          "en": "Platinum, gold & mineral mining, automotive, finance, citrus & Cape wine, and safari tourism"
+        },
+        "currency": { "zh": "南非蘭特 (ZAR)", "en": "South African Rand (ZAR)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣進口大量南非柑橘葡萄柚、南非國寶茶（Rooibos）及礦產金屬；數千名南非英語教師及僑胞成為臺南非民間重要橋樑",
+          "en": "Taiwan imports South African citrus, Rooibos tea & minerals, while thousands of South African teachers enrich Taiwanese schools"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "遺產日暨全民烤肉日（Heritage Day / Braai Day，9 月 24 日）與開普敦國際爵士音樂節",
+          "en": "Heritage / National Braai Day (Sep 24) & Cape Town International Jazz Festival"
+        },
+        "cuisine": {
+          "zh": "南非傳統炭火烤肉（Braai）、風乾牛肉條（Biltong）、香料肉派（Bobotie）與無咖啡因博士茶（Rooibos）",
+          "en": "Social Braai barbecue, Biltong cured beef, Bobotie spiced bake & Rooibos red bush tea"
+        },
+        "worldHeritage": {
+          "zh": "人類搖籃遺址（Cradle of Humankind）、羅本島、開普植物區及「曼德拉遺產址」等 12 處遺產",
+          "en": "12 UNESCO Sites including Cradle of Humankind, Robben Island & Cape Floral Region"
+        },
+        "funFact": {
+          "zh": "全球唯一同時擁有 3 座官方首都的國家；也是 1967 年完成人類史上首例成功心臟移植手術的醫學先驅國度",
+          "en": "Only country in the world with three official capitals, and site of the world's first successful human heart transplant (1967)"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "南非聯絡辦事處代表", "en": "Representative, Liaison Office of the Republic of South Africa" },
+      "name": { "zh": "扎克勒·曼尼西", "en": "Zakhele Samson Mnisi" },
+      "initials": "ZM",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 1 月就任南非聯絡辦事處代表",
+        "en": "Assumed office as Representative in Taipei in Jan 2025"
+      },
+      "education": {
+        "zh": "南非國際關係暨合作部（DIRCO）資深職業外交官（官方名錄未另揭露大學學歷細節）",
+        "en": "Senior Career Diplomat, South African Dept. of International Relations and Cooperation (DIRCO)"
+      },
+      "careerTimeline": [
+        {
+          "period": "DIRCO 歷練",
+          "role": {
+            "zh": "服務於南非國際關係暨合作部（DIRCO），累積多邊與雙邊外務經驗",
+            "en": "Career diplomat affiliated with South Africa's Department of International Relations and Cooperation"
+          }
+        },
+        {
+          "period": "2025.01",
+          "role": {
+            "zh": "接替前代表就任南非聯絡辦事處（駐臺北）代表暨館長",
+            "en": "Assumed office as Head of Mission at the Liaison Office of South Africa in Taipei"
+          }
+        },
+        {
+          "period": "2025–2026",
+          "role": {
+            "zh": "負責維繫臺南非雙邊貿易、領務簽證、教育人員互動及高層外交溝通事宜",
+            "en": "Overseeing bilateral trade, consular services, educator links & diplomatic communications in Taipei"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "nigeria",
+    "isoCode": "NG",
+    "name": { "zh": "奈及利亞", "en": "Nigeria" },
+    "officialName": { "zh": "奈及利亞聯邦共和國", "en": "Federal Republic of Nigeria" },
+    "region": { "id": "africa", "zh": "非洲", "en": "Africa" },
+    "flagColors": ["#008751", "#FFFFFF", "#008751"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1992,
+      "establishedDate": "1992-11-11",
+      "missionName": {
+        "zh": "奈及利亞駐臺北商務辦事處",
+        "en": "Nigeria Trade Office in Taipei"
+      },
+      "address": {
+        "zh": "新北市板橋區雙十路二段 48 號 12 樓",
+        "en": "12F, No. 48, Sec. 2, Shuangshi Rd., Banqiao Dist., New Taipei City"
+      },
+      "phone": "(02) 2250-1118",
+      "website": "http://www.nigeriatradeoffice.org.tw",
+      "services": [
+        { "zh": "赴奈商務簽證與文件驗證", "en": "Business Visas & Legalization" },
+        { "zh": "西非能源農產與製造貿易", "en": "Energy, Agri & Trade Promotion" },
+        { "zh": "臺奈中小企業經貿媒合", "en": "SME & Investment Matchmaking" },
+        { "zh": "旅臺奈籍留學生與僑務", "en": "Nigerian Community & Students" }
+      ]
+    },
+    "tagline": {
+      "zh": "非洲人口第一大國（逾兩億三千萬人）與西非門戶，並孕育風靡全球的 Afrobeats 音樂與「奈萊塢」電影工業。",
+      "en": "Africa's most populous nation (230M+) and West African powerhouse—home of Afrobeats, Nollywood, and vibrant trade ties."
+    },
+    "summary": {
+      "zh": "奈及利亞駐臺北商務辦事處於 1992 年設立（現設於新北市板橋），是西非國家在臺灣最重要的商務與領務窗口。臺灣機械、資通訊與塑膠加工設備深受奈國市場歡迎，雙邊亦持續開展能源、農業加工與青年高教連結。",
+      "en": "Established in 1992 and currently located in Banqiao, New Taipei City, the Nigeria Trade Office serves as Taiwan's primary West African commercial gateway—facilitating exports of Taiwanese machinery alongside energy and tech startup ties."
+    },
+    "tags": [
+      { "zh": "非洲第一人口大國", "en": "Africa's #1 Populous" },
+      { "zh": "Afrobeats 與奈萊塢", "en": "Afrobeats & Nollywood" },
+      { "zh": "西非商貿門戶", "en": "West Africa Gateway" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1648023199223-25d3622bcb13?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "西非商業大城拉哥斯島（Lagos Island）充滿活力的都會街景",
+          "en": "Vibrant Urban Streetscape on Lagos Island, Nigeria"
+        },
+        "location": { "zh": "奈及利亞拉哥斯", "en": "Lagos, Nigeria" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1531300185372-b7cbe2eddf0b?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "拉哥斯街頭自信鮮明的當代西非時尚與人文風采",
+          "en": "Contemporary Nigerian Street Culture and Portrait in Lagos"
+        },
+        "location": { "zh": "拉哥斯人文風貌", "en": "Lagos Culture" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1550969026-f069940eedae?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "大西洋岸港灣都會拉哥斯的城市天際線與水域地貌",
+          "en": "Coastal Horizon and Urban Landscape in Lagos, Nigeria"
+        },
+        "location": { "zh": "拉哥斯潟湖", "en": "Lagos Waterfront" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "西非幾內亞灣北岸大國，西鄰貝南、北接尼日、東鄰查德與喀麥隆",
+          "en": "West African giant on the Gulf of Guinea, bordered by Benin, Niger, Chad & Cameroon"
+        },
+        "area": { "zh": "923,768 平方公里（約臺灣 25 倍大）", "en": "923,768 km² (~25x size of Taiwan)" },
+        "climate": {
+          "zh": "南部沿海熱帶雨林氣候、中部熱帶草原、北部薩赫爾地區較乾燥",
+          "en": "Equatorial south, tropical savanna center, and semi-arid Sahel north"
+        },
+        "capital": { "zh": "阿布賈（最大商港與金融娛樂都市為拉哥斯）", "en": "Abuja (Commercial giant: Lagos)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 2 億 3,200 萬人（非洲第一大、全球第六人口大國，平均年齡僅約 18 歲）", "en": "Approx. 232 Million (Africa's #1 most populous; median age ~18)" },
+        "ethnicGroups": {
+          "zh": "涵蓋逾 250 個族群，三大主體為豪薩族（Hausa）、約魯巴族（Yoruba）及伊博族（Igbo）",
+          "en": "250+ ethnic groups led by Hausa-Fulani, Yoruba, and Igbo"
+        },
+        "officialLanguages": {
+          "zh": "英語（官方與商業語言），並行豪薩語、約魯巴語、伊博語及皮欽英語",
+          "en": "English (official), alongside Hausa, Yoruba, Igbo & Nigerian Pidgin"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 2,500 億美元（非洲核心石油、金融與新創科技樞紐）", "en": "Approx. US$250 Billion" },
+        "mainIndustries": {
+          "zh": "石油天然氣開採與煉化、金融科技新創（「非洲矽谷」Yabacon Valley）、電影（奈萊塢）、可可芝麻及電信",
+          "en": "Oil & gas, FinTech startups (Lagos), Nollywood cinema, sesame/cocoa & telecom"
+        },
+        "currency": { "zh": "奈及利亞奈拉 (NGN)", "en": "Nigerian Naira (NGN)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣是奈國重要工業機械、塑膠射出機與汽機車零組件供應國，雙方並持續互動電子組裝與能源商務",
+          "en": "Taiwan supplies industrial machinery, plastics equipment, and electronics to Nigeria alongside energy & agri-trade"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "阿貢古捕魚節（Argungu）、奧孫-奧索博聖林節（Osun-Osogbo）與卡拉巴爾嘉年華",
+          "en": "Argungu Fishing Festival, Osun-Osogbo Festival & Calabar Carnival"
+        },
+        "cuisine": {
+          "zh": "西非番茄香料燉飯（Jollof Rice）、香辣烤肉串（Suya）、秋葵與瓜子燉湯（Egusi Soup）配木薯泥",
+          "en": "Smoky Jollof Rice, spicy Suya skewers, and Egusi melon-seed soup with Pounded Yam"
+        },
+        "worldHeritage": {
+          "zh": "奧孫-奧索博聖林（Osun-Osogbo Sacred Grove）與蘇庫爾文化景觀（Sukur Cultural Landscape）",
+          "en": "Osun-Osogbo Sacred Grove & Sukur Cultural Landscape (UNESCO)"
+        },
+        "funFact": {
+          "zh": "「奈萊塢（Nollywood）」每年製作逾千部電影，產量位居全球第二（僅次於印度寶萊塢）；而源自拉哥斯的 Afrobeats 音樂更橫掃全球葛萊美榜單",
+          "en": "Nollywood is the world's 2nd largest film industry by output, and Nigerian Afrobeats music dominates global pop charts"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "奈及利亞駐臺北商務辦事處處長", "en": "Trade Commissioner, Nigeria Trade Office in Taipei" },
+      "name": { "zh": "維克多·強森·烏多", "en": "Victor Johnson Udoh" },
+      "initials": "VU",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 10 月 1 日就任奈及利亞駐臺北商務辦事處處長",
+        "en": "Assumed office as Trade Commissioner in Taipei on Oct 1, 2026"
+      },
+      "education": {
+        "zh": "奈及利亞聯邦工業、貿易暨投資部資深經貿官員（公開檔案未另揭露大學校系細節）",
+        "en": "Senior Federal Trade Official, Nigerian Ministry of Industry, Trade and Investment"
+      },
+      "careerTimeline": [
+        {
+          "period": "聯邦公職",
+          "role": {
+            "zh": "服務於阿布賈奈及利亞聯邦工業、貿易暨投資部，長期督導進出口貿易政策",
+            "en": "Served in Abuja under Nigeria's Federal Ministry of Industry, Trade and Investment"
+          }
+        },
+        {
+          "period": "部會高層",
+          "role": {
+            "zh": "出任奈及利亞聯邦工業貿易投資部貿易副司長（Deputy Director of Trade）",
+            "en": "Deputy Director of Trade at the Federal Ministry of Industry, Trade and Investment"
+          }
+        },
+        {
+          "period": "多邊談判",
+          "role": {
+            "zh": "代表奈國參與 D-8 經濟合作組織優惠貿易協定（PTA）監督委員會等跨國談判",
+            "en": "Represented Nigeria on international trade delegations including the D-8 PTA Supervisory Committee"
+          }
+        },
+        {
+          "period": "2026.10–現今",
+          "role": {
+            "zh": "履新奈及利亞駐臺北商務辦事處處長，推動臺奈機械出口、投資媒合及領務服務",
+            "en": "Trade Commissioner in Taipei, promoting machinery trade, SME matchmaking & consular care"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "somaliland",
+    "isoCode": "XS",
+    "name": { "zh": "索馬利蘭", "en": "Somaliland" },
+    "officialName": { "zh": "索馬利蘭共和國", "en": "Republic of Somaliland" },
+    "region": { "id": "africa", "zh": "非洲", "en": "Africa" },
+    "flagColors": ["#006D2C", "#FFFFFF", "#D21034"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 2020,
+      "establishedDate": "2020-09-09",
+      "missionName": {
+        "zh": "索馬利蘭共和國駐臺灣代表處",
+        "en": "The Republic of Somaliland Representative Office in Taiwan"
+      },
+      "address": {
+        "zh": "臺北市士林區天母西路 62 巷 9 號 9 樓",
+        "en": "9F, No. 9, Lane 62, Tianmu W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2333-1939",
+      "website": "https://somaliland.tw/",
+      "services": [
+        { "zh": "索馬利蘭入境簽證核發", "en": "Somaliland Visas & Consular" },
+        { "zh": "醫療團農技與數位政府合作", "en": "Medical, Agro & E-Gov Cooperation" },
+        { "zh": "柏培拉港紅海資源貿易", "en": "Berbera Port & Resource Trade" },
+        { "zh": "臺灣獎學金與高教交流", "en": "Scholarships & Academic Links" }
+      ]
+    },
+    "tagline": {
+      "zh": "非洲之角「民主綠洲」與紅海亞丁灣戰略門戶，2020 年起與臺灣互設官方代表處並享實質大使級禮遇。",
+      "en": "Horn of Africa's democratic oasis on the Gulf of Aden—maintaining reciprocal official offices with Taiwan since 2020."
+    },
+    "summary": {
+      "zh": "索馬利蘭共和國駐臺灣代表處於 2020 年 9 月在臺北揭牌（並於 2026 年 6 月進駐天母使館特區），代表團享大使級官方互動禮遇。臺灣於索國首都哈爾格薩設有「台灣駐索馬利蘭共和國代表處」，雙方在醫療衛生、數位政府、能源探勘及海洋安全領域展開全面合作。",
+      "en": "Opened in September 2020 and relocated to Taipei's Tianmu diplomatic quarter in June 2026, Somaliland's Taipei office operates alongside Taiwan's mission in Hargeisa—advancing healthcare, agriculture, e-governance, and Red Sea cooperation."
+    },
+    "tags": [
+      { "zh": "2020 互設代表處", "en": "Reciprocal Offices 2020" },
+      { "zh": "非洲之角民主夥伴", "en": "Horn of Africa Partner" },
+      { "zh": "拉阿斯吉爾岩畫", "en": "Laas Geel Rock Art" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "東非與非洲之角壯闊的金黃草原與野生動物自然地貌（東非草原意象）",
+          "en": "Vast Golden Savanna and Wildlife Terrain of the Horn / East Africa"
+        },
+        "location": { "zh": "東非草原地景", "en": "East African Savanna" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1518978288375-f36cefcc992e?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "非洲之角陽光輝映下的赭紅乾燥高原與大漠地貌（區域高地意象）",
+          "en": "Sun-Drenched Arid Plateaus and Desert Terrain of the Horn of Africa"
+        },
+        "location": { "zh": "非洲之角乾燥高原", "en": "Horn of Africa Highlands" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1687986261123-b17f08f2796c?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "東非高原城市建築群與山坡日照景致（區域都會意象）",
+          "en": "Highland Cityscape and Architecture in East Africa"
+        },
+        "location": { "zh": "東非高原城鎮", "en": "East African Highlands" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "東非「非洲之角」北側，北臨亞丁灣與紅海航道（對望葉門），西接吉布地、南鄰衣索比亞",
+          "en": "Horn of Africa along the Gulf of Aden facing Yemen, bordered by Djibouti, Ethiopia & Somalia"
+        },
+        "area": { "zh": "177,000 平方公里（約臺灣面積近 5 倍）", "en": "177,000 km² (~5x size of Taiwan)" },
+        "climate": {
+          "zh": "乾燥半乾燥熱帶高原與沿海氣候，哈爾格薩高地海拔逾 1,300 公尺氣候宜人",
+          "en": "Arid coastal plains and pleasant semi-arid highlands around Hargeisa (1,330m elevation)"
+        },
+        "capital": { "zh": "哈爾格薩", "en": "Hargeisa" }
+      },
+      "demographics": {
+        "population": { "zh": "約 570 萬人", "en": "Approx. 5.7 Million" },
+        "ethnicGroups": {
+          "zh": "索馬利族為主體，重視傳統長老協調會（Guurti）與和平民主選舉制度",
+          "en": "Predominantly Somali clans governed by a hybrid democratic & elder-council (Guurti) system"
+        },
+        "officialLanguages": {
+          "zh": "索馬利語、阿拉伯語及英語",
+          "en": "Somali, Arabic & English"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 35 億美元（以柏培拉港物流、畜牧與海外匯款為支柱）", "en": "Approx. US$3.5 Billion" },
+        "mainIndustries": {
+          "zh": "牛羊駱駝畜牧出口、柏培拉深水港（Berbera Port）紅海物流、乳香沒藥及石油礦產探勘",
+          "en": "Livestock exports, Berbera Port Red Sea logistics, frankincense/myrrh & energy exploration"
+        },
+        "currency": { "zh": "索馬利蘭先令 (SLSH)", "en": "Somaliland Shilling (SLSH)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣在索國派遣常駐醫療團與農技團協助醫院數位化及蔬果栽培，中油（CPC）亦參與當地礦區合作探勘",
+          "en": "Taiwan operates permanent medical and agro-tech missions in Hargeisa, digitizes hospitals, and explores energy partnerships via CPC"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "索馬利蘭重申獨立日（5 月 18 日）與開齋節慶典",
+          "en": "Somaliland Independence Restoration Day (May 18) & Eid Celebrations"
+        },
+        "cuisine": {
+          "zh": "香料長米配烤羊肉（Bariis Iskukaris）、脆炸肉角（Sambuusa）、甜味烙餅與香料奶茶（Shaah）",
+          "en": "Spiced Bariis rice with roasted lamb, crispy Sambuusa & spiced Shaah tea"
+        },
+        "worldHeritage": {
+          "zh": "拉阿斯吉爾史前岩畫洞穴群（Laas Geel — 距今五千至一萬年的珍貴彩色新石器岩畫）",
+          "en": "Laas Geel Cave Paintings (5,000–10,000-year-old vibrant Neolithic rock art)"
+        },
+        "funFact": {
+          "zh": "索馬利蘭是全球無現金行動支付普及率最高的地區之一（ZAAD 行動貨幣連市場小販都用手機收款），亦因堅持民主選舉被譽為非洲之角的「和平綠洲」",
+          "en": "One of the world's most cashless societies via ZAAD mobile money, and praised as a peaceful democratic oasis in the Horn of Africa"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "索馬利蘭共和國駐臺灣代表（特命全權代表）", "en": "Representative (Ambassador), Somaliland Representative Office" },
+      "name": { "zh": "加拉爾", "en": "Mahmoud Adam Jama Galaal" },
+      "initials": "MG",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 1 月就任駐臺灣代表（前內閣部長暨資深駐外大使）",
+        "en": "Assumed office as Representative to Taiwan in Jan 2025 (former Cabinet Minister & Ambassador)"
+      },
+      "education": {
+        "zh": "索馬利蘭資深政務官與資歷豐富職業外交官（官方介紹著重其部長與大使歷練）",
+        "en": "Senior Somaliland Statesman, Cabinet Minister & Veteran Diplomat"
+      },
+      "careerTimeline": [
+        {
+          "period": "早期駐外",
+          "role": {
+            "zh": "曾任索馬利蘭駐衣索比亞大使／代表，並於 2015 年主導簽署重要《德雷達瓦協議》",
+            "en": "Representative / Ambassador of Somaliland to Ethiopia; led the 2015 Dire Dawa Agreement"
+          }
+        },
+        {
+          "period": "內閣部長",
+          "role": {
+            "zh": "入閣歷任索馬利蘭共和國計畫部長及衛生部長／國務部長等要職",
+            "en": "Held senior cabinet portfolios including Minister of Planning and Minister of Health"
+          }
+        },
+        {
+          "period": "2025.01–現今",
+          "role": {
+            "zh": "獲伊羅總統派任駐臺灣特命全權代表，並於 2026 年主持代表處喬遷天母使館特區揭牌",
+            "en": "Appointed by President Irro as Representative to Taiwan; led 2026 Tianmu diplomatic quarter relocation"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "turkiye",
+    "isoCode": "TR",
+    "name": { "zh": "土耳其", "en": "Türkiye" },
+    "officialName": { "zh": "土耳其共和國", "en": "Republic of Türkiye" },
+    "region": { "id": "west-asia", "zh": "西亞", "en": "West Asia" },
+    "flagColors": ["#E30A17", "#FFFFFF", "#121212"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1993,
+      "establishedDate": "1993-01-01",
+      "missionName": {
+        "zh": "駐台北土耳其貿易辦事處",
+        "en": "Turkish Trade Office in Taipei"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 19 樓 1905 室（國貿大樓）",
+        "en": "Suite 1905, 19F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2757-7318",
+      "website": "https://www.taipei-to.mfa.gov.tr",
+      "services": [
+        { "zh": "赴土電子簽證與領務認證", "en": "Visas & Consular Affairs" },
+        { "zh": "直飛伊斯坦堡航線與觀光", "en": "Istanbul Air Hub & Tourism" },
+        { "zh": "臺土人道救災與防災合作", "en": "Humanitarian & Disaster Aid" },
+        { "zh": "農產榛果紡織與工程媒合", "en": "Hazelnuts, Textiles & Trade" }
+      ]
+    },
+    "tagline": {
+      "zh": "橫跨歐亞兩洲的千年文明橋樑，以伊斯坦堡直飛航線、卡帕多奇亞熱氣球及 2023 年臺土震災互助情誼連結彼此。",
+      "en": "Transcontinental bridge between Europe and Asia—linked with Taiwan via direct Istanbul flights and heartfelt earthquake solidarity."
+    },
+    "summary": {
+      "zh": "駐台北土耳其貿易辦事處自 1993 年起運作，促進臺土經貿、觀光與人道互助。土耳其航空提供臺北直飛伊斯坦堡航班，大幅便利商務與觀光；1999 年 921 與 2023 年土敘強震期間，臺灣與土耳其救援隊跨海互援更寫下感人篇章。",
+      "en": "Operating since 1993, the Turkish Trade Office in Taipei facilitates bilateral commerce, direct Turkish Airlines Istanbul–Taipei connectivity, and deep humanitarian goodwill forged through mutual rescue missions in 1999 and 2023."
+    },
+    "tags": [
+      { "zh": "歐亞十字路口", "en": "Eurasian Bridge" },
+      { "zh": "直飛伊斯坦堡", "en": "Direct Istanbul Flights" },
+      { "zh": "卡帕多奇亞熱氣球", "en": "Cappadocia" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "卡帕多奇亞（Cappadocia）破曉時分飄浮於奇岩峽谷上的熱氣球群",
+          "en": "Hot Air Balloons Rising Over Cappadocia Fairy Chimneys at Dawn"
+        },
+        "location": { "zh": "卡帕多奇亞", "en": "Cappadocia, Türkiye" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "橫跨博斯普魯斯海峽與金角灣的伊斯坦堡加拉達石塔天際線",
+          "en": "Galata Tower and Historic Skyline of Istanbul"
+        },
+        "location": { "zh": "伊斯坦堡加拉達", "en": "Istanbul, Türkiye" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "鄂圖曼帝國建築傑作蘇萊曼尼耶清真寺與伊斯坦堡夕照",
+          "en": "Historic Süleymaniye Mosque Overlooking the Golden Horn"
+        },
+        "location": { "zh": "伊斯坦堡舊城", "en": "Historic Istanbul" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "橫跨西亞安納托利亞半島（97%）與東南歐色雷斯地區（3%），扼黑海通往地中海咽喉",
+          "en": "Transcontinental nation bridging West Asia (Anatolia) and Southeastern Europe across the Bosphorus"
+        },
+        "area": { "zh": "783,562 平方公里（約臺灣 21.8 倍大）", "en": "783,562 km² (~21.8x size of Taiwan)" },
+        "climate": {
+          "zh": "沿海地中海氣候、內陸安納托利亞高原四季分明、黑海沿岸溫潤多雨",
+          "en": "Mediterranean coasts, continental Anatolian plateau, and temperate Black Sea coast"
+        },
+        "capital": { "zh": "安卡拉（最大歷史都會與航空樞紐為伊斯坦堡）", "en": "Ankara (Global metropolis: Istanbul)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 8,550 萬人", "en": "Approx. 85.5 Million" },
+        "ethnicGroups": {
+          "zh": "土耳其族為主體，另有庫德族及高加索、巴爾幹多元文化社群",
+          "en": "Turkish majority alongside Kurdish and diverse Anatolian communities"
+        },
+        "officialLanguages": {
+          "zh": "土耳其語（凱末爾改革後採用拉丁字母書寫）",
+          "en": "Turkish (Latin alphabet)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 1.32 兆美元（G20 核心新興工業國）", "en": "Approx. US$1.32 Trillion (G20 Industrial Economy)" },
+        "mainIndustries": {
+          "zh": "歐洲家電與汽車組裝樞紐、紡織成衣、鋼鐵建材、無人機航太、農業榛果（全球產量七成）及觀光",
+          "en": "Automotive & home appliances, textiles, steel, drones/aerospace, hazelnuts (~70% global share) & tourism"
+        },
+        "currency": { "zh": "土耳其里拉 (TRY)", "en": "Turkish Lira (TRY)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺北直飛伊斯坦堡每日航班串聯臺灣赴歐非商旅；臺灣企業在土投資電腦資訊與精密製造，雙方亦共同建置土國臺灣中心人道設施",
+          "en": "Daily Taipei–Istanbul direct flights connect Asia and Europe; Taiwanese tech firms serve Türkiye alongside joint humanitarian projects"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "伊斯坦堡國際鬱金香節（鬱金香原產於鄂圖曼與中亞！）、共和國日（10 月 29 日）與梅夫拉納旋轉舞節",
+          "en": "Istanbul Tulip Festival, Republic Day (Oct 29) & Whirling Dervishes Commemoration"
+        },
+        "cuisine": {
+          "zh": "並列世界三大菜系之一——旋轉烤肉（Kebab）、果仁蜜餅（Baklava）、土耳其咖啡與紅茶、芝麻圈餅（Simit）",
+          "en": "Doner Kebab, pistachio Baklava, Turkish coffee & tulip-glass tea, and sesame Simit"
+        },
+        "worldHeritage": {
+          "zh": "伊斯坦堡歷史區、卡帕多奇亞、棉花堡（Pamukkale）、哥貝克力石陣（Göbekli Tepe）與特洛伊遺址等 21 處遺產",
+          "en": "21 UNESCO Sites including Istanbul, Cappadocia, Pamukkale, Troy & Göbekli Tepe"
+        },
+        "funFact": {
+          "zh": "伊斯坦堡是全球唯一同時橫跨歐洲與亞洲兩大洲的都會大城；而土耳其國花鬱金香最早是由鄂圖曼帝國傳入歐洲荷蘭的！",
+          "en": "Istanbul is the only major metropolis spanning Europe and Asia—and tulips originally came to Holland from Türkiye"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "駐台北土耳其貿易辦事處代表", "en": "Representative, Turkish Trade Office in Taipei" },
+      "name": { "zh": "柯睿", "en": "Fikret Türkeş" },
+      "initials": "FT",
+      "photoUrl": null,
+      "arrivalYear": 2024,
+      "arrivalDetail": {
+        "zh": "2024 年 9 月就任駐台北土耳其貿易辦事處代表（外交資歷逾 30 年）",
+        "en": "Assumed office as Representative in Taipei in Sep 2024 (30+ years in Turkish MFA)"
+      },
+      "education": {
+        "zh": "土耳其共和國外交部資深職業外交官（官方網頁未另揭露大學校系細節）",
+        "en": "Senior Career Diplomat, Ministry of Foreign Affairs of the Republic of Türkiye"
+      },
+      "careerTimeline": [
+        {
+          "period": "1993–2000s",
+          "role": {
+            "zh": "1993 年加入土耳其外交部，累積超過三十年外交暨領事服務經驗",
+            "en": "Joined the Ministry of Foreign Affairs of Türkiye in 1993"
+          }
+        },
+        {
+          "period": "多洲派駐",
+          "role": {
+            "zh": "先後外派葉門、蘇丹、德國、南非、巴林與墨西哥等國使領館任職",
+            "en": "Served in diplomatic and consular postings across Yemen, Sudan, Germany, South Africa, Bahrain & Mexico"
+          }
+        },
+        {
+          "period": "2024.09–現今",
+          "role": {
+            "zh": "就任駐台北土耳其貿易辦事處代表，推動臺土商貿投資、大學講座、觀光航空與人道交流",
+            "en": "Representative in Taipei, advancing bilateral trade, university outreach, aviation & humanitarian ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "saudi-arabia",
+    "isoCode": "SA",
+    "name": { "zh": "沙烏地阿拉伯", "en": "Saudi Arabia" },
+    "officialName": { "zh": "沙烏地阿拉伯王國", "en": "Kingdom of Saudi Arabia" },
+    "region": { "id": "west-asia", "zh": "西亞", "en": "West Asia" },
+    "flagColors": ["#006C35", "#FFFFFF", "#121212"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1992,
+      "establishedDate": "1992-10-14",
+      "missionName": {
+        "zh": "沙烏地阿拉伯商務辦事處",
+        "en": "Saudi Arabian Trade Office in Taipei"
+      },
+      "address": {
+        "zh": "臺北市士林區天母西路 62 巷 9 號 4 樓",
+        "en": "4F, No. 9, Lane 62, Tianmu W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2876-1444",
+      "website": "https://tw.saudiembassy.sa",
+      "services": [
+        { "zh": "赴沙簽證與文件驗證", "en": "Visas & Document Legalization" },
+        { "zh": "原油石化與「2030 願景」基建合作", "en": "Energy, Petrochemicals & Vision 2030" },
+        { "zh": "朝覲與文化宗教交流", "en": "Hajj Services & Cultural Links" },
+        { "zh": "臺沙科技與再生能源對話", "en": "Clean Energy & Tech Partnership" }
+      ]
+    },
+    "tagline": {
+      "zh": "臺灣最大原油進口來源國與「2030 願景」科技轉型鉅獻，連結傳統麥加聖地與未來新城 NEOM。",
+      "en": "Taiwan's #1 crude oil supplier—transforming under Vision 2030 across clean tech, petrochemicals, and heritage tourism."
+    },
+    "summary": {
+      "zh": "沙烏地阿拉伯商務辦事處於 1992 年設處（依 1991 年雙邊備忘錄），在天母使館區維持完整對臺經貿與領務服務。沙國長年穩居臺灣第一大原油供應國，雙邊亦在台肥朱拜爾肥料廠、石化、智慧城市與半導體投資領域合作深厚。",
+      "en": "Established in 1992 following a 1991 bilateral MOU, the Saudi Arabian Trade Office in Taipei anchors Taiwan's largest crude oil supplier—spanning Taiwan Fertilizer's Al-Jubail joint venture, petrochemicals, and Vision 2030 tech projects."
+    },
+    "tags": [
+      { "zh": "臺灣最大原油來源", "en": "#1 Crude Supplier" },
+      { "zh": "沙國 2030 願景", "en": "Vision 2030" },
+      { "zh": "埃爾奧拉與沙漠", "en": "AlUla & Red Sands" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1645891697649-6548872ce502?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "利雅德近郊壯闊的紅沙沙漠（Red Sand Dunes）起伏沙稜",
+          "en": "Sweeping Red Sand Dunes Near Riyadh, Saudi Arabia"
+        },
+        "location": { "zh": "利雅德紅沙沙漠", "en": "Riyadh Desert, Saudi Arabia" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1592326871020-04f58c1a52f3?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "伊斯蘭教最神聖之地麥加禁寺（Masjid al-Haram）與天房卡巴聖殿",
+          "en": "Masjid al-Haram and the Sacred Kaaba in Makkah"
+        },
+        "location": { "zh": "聖城麥加", "en": "Makkah, Saudi Arabia" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1699954669485-812988f5c2db?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "紅海沿岸門戶城市吉達（Jeddah）現代都會天際線與濱海風情",
+          "en": "Modern Skyline and Red Sea Waterfront of Jeddah"
+        },
+        "location": { "zh": "吉達紅海畔", "en": "Jeddah, Saudi Arabia" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "西亞阿拉伯半島最大主體國，西臨紅海、東瀕波斯灣，坐擁兩大伊斯蘭聖城麥加與麥地那",
+          "en": "Largest country on the Arabian Peninsula between the Red Sea and Persian Gulf"
+        },
+        "area": { "zh": "2,149,690 平方公里（全球第 12 大國、西亞面積最大國）", "en": "2,149,690 km² (Largest country in West Asia)" },
+        "climate": {
+          "zh": "乾燥熱帶沙漠氣候為主，夏季炎熱乾燥，冬季夜涼舒適，西南阿西爾山區較涼爽",
+          "en": "Arid desert climate with intense sunny summers and mild winters"
+        },
+        "capital": { "zh": "利雅德（紅海門戶與外交商港為吉達）", "en": "Riyadh (Red Sea gateway: Jeddah)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 3,530 萬人（逾六成人口在 35 歲以下，青年比例高）", "en": "Approx. 35.3 Million (Youthful population)" },
+        "ethnicGroups": {
+          "zh": "阿拉伯裔沙烏地公民約佔 58%，另有龐大來自南亞、東南亞與歐美的跨國專業與勞務社群",
+          "en": "Saudi Arab citizens (~58%) alongside large international expatriate communities"
+        },
+        "officialLanguages": {
+          "zh": "阿拉伯語（英語於商務、科技與醫療體系廣泛通用）",
+          "en": "Arabic (with English widely spoken in business & tech)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 1.1 兆美元（中東最大經濟體，G20 成員）", "en": "Approx. US$1.1 Trillion (Largest economy in the Middle East)" },
+        "mainIndustries": {
+          "zh": "石油開採與精煉（沙烏地阿美 Aramco）、石化工業、再生能源、主權基金科技投資及文化觀光",
+          "en": "Oil & petrochemicals (Saudi Aramco), PIF tech investments, solar renewables & Vision 2030 tourism"
+        },
+        "currency": { "zh": "沙烏地里亞爾 (SAR)", "en": "Saudi Riyal (SAR)" },
+        "taiwanTradeHighlight": {
+          "zh": "沙烏地阿拉伯長年位居臺灣第一大原油供應國；台肥於沙國朱拜爾合資經營之「朱拜爾肥料廠」更是臺沙工業合作超過四十年的成功典範",
+          "en": "Taiwan's #1 crude oil supplier; Taiwan Fertilizer's 40-year Al-Jubail joint venture stands as a flagship bilateral industrial partnership"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "開齋節（Eid al-Fitr）、忠孝節暨朝覲季（Hajj）及沙國建國日／國慶日（9 月 23 日）",
+          "en": "Eid al-Fitr, Eid al-Adha / Hajj Season & Saudi National Day (Sep 23)"
+        },
+        "cuisine": {
+          "zh": "國民香料抓飯（Kabsa）、紅棗（Dates）配豆蔻阿拉伯咖啡（Gahwa，UNESCO 遺產）與烤羊肉",
+          "en": "Spiced Kabsa rice, premium dates with cardamom Gahwa coffee (UNESCO Heritage) & grilled meats"
+        },
+        "worldHeritage": {
+          "zh": "黑格拉考古遺址（埃爾奧拉 AlUla）、德拉伊耶阿圖賴夫區、吉達歷史老城與法奧遺址等 8 處遺產",
+          "en": "8 UNESCO Sites including Hegra (AlUla), At-Turaif in Diriyah & Historic Jeddah"
+        },
+        "funFact": {
+          "zh": "沙烏地阿拉伯是全球領土面積最大卻「沒有任何一條常年地面河流」的國家；現正全力推動《2030 願景》並取得 2030 利雅德世博與 2034 世界盃主辦權",
+          "en": "Largest country in the world without a single permanent river; selected to host Expo 2030 Riyadh and the 2034 FIFA World Cup"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "沙烏地阿拉伯商務辦事處代表", "en": "Representative, Saudi Arabian Trade Office in Taipei" },
+      "name": { "zh": "穆罕默德·阿爾甘迪", "en": "Mohammed Sadi A. Alghamdi" },
+      "initials": "MA",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 10 月就任沙烏地阿拉伯商務辦事處代表（前沙國外交部禮賓總司長）",
+        "en": "Assumed office in Taipei in Oct 2025 (former Director General of Protocol at Saudi MFA)"
+      },
+      "education": {
+        "zh": "沙烏地阿卜杜勒阿齊茲國王大學政治學學士（1998）、費薩爾親王外交學院外交研究高等文憑（2002）",
+        "en": "B.A. Political Science (King Abdulaziz Univ., 1998); Higher Diploma in Diplomatic Studies (Riyadh, 2002)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2018–2020",
+          "role": {
+            "zh": "出任沙烏地阿拉伯駐俄羅斯莫斯科大使館全權公使暨副館長",
+            "en": "Minister Plenipotentiary and Deputy Head of Mission, Embassy of Saudi Arabia in Moscow"
+          }
+        },
+        {
+          "period": "2020–2021",
+          "role": {
+            "zh": "升任沙烏地阿拉伯駐俄羅斯大使館全權公使暨臨時代辦",
+            "en": "Minister Plenipotentiary and Chargé d'Affaires, Saudi Embassy in Moscow"
+          }
+        },
+        {
+          "period": "2021–2025",
+          "role": {
+            "zh": "返利雅德擔任沙烏地阿拉伯外交部禮賓事務署禮賓總司長",
+            "en": "Director General of the General Department of Protocol, Saudi Ministry of Foreign Affairs"
+          }
+        },
+        {
+          "period": "2025.10–現今",
+          "role": {
+            "zh": "就任沙烏地阿拉伯商務辦事處代表，推動臺沙能源、2030 願景基建及投資經貿交流",
+            "en": "Representative in Taipei, advancing energy, Vision 2030 infrastructure & bilateral trade"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "jordan",
+    "isoCode": "JO",
+    "name": { "zh": "約旦", "en": "Jordan" },
+    "officialName": { "zh": "約旦哈希姆王國", "en": "Hashemite Kingdom of Jordan" },
+    "region": { "id": "west-asia", "zh": "西亞", "en": "West Asia" },
+    "flagColors": ["#121212", "#FFFFFF", "#007A3D"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1977,
+      "establishedDate": "1977-11-25",
+      "missionName": {
+        "zh": "約旦商務辦事處",
+        "en": "The Jordanian Commercial Office"
+      },
+      "address": {
+        "zh": "臺北市士林區忠誠路二段 110 號 1 樓（天母鬱金香大廈）",
+        "en": "1F, No. 110, Sec. 2, Zhongcheng Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2871-7712",
+      "website": "https://www.mofa.gov.tw",
+      "services": [
+        { "zh": "赴約旦商務旅遊簽證諮詢", "en": "Jordan Visas & Jordan Pass Info" },
+        { "zh": "磷酸鹽肥料與紡織貿易媒合", "en": "Phosphates, Textiles & Trade" },
+        { "zh": "中東自由貿易區投資推廣", "en": "Middle East FTA Gateway" },
+        { "zh": "人道教育與觀光文化交流", "en": "Education, Petra & Cultural Links" }
+      ]
+    },
+    "tagline": {
+      "zh": "世界新七大奇景「玫瑰古城」佩特拉與瓦地倫紅色沙漠所在，自 1977 年起即在臺設處維持友好互動。",
+      "en": "Guardian of rose-red Petra and Wadi Rum—maintaining a Taipei commercial office since 1977 with strong textile and mineral ties."
+    },
+    "summary": {
+      "zh": "約旦商務辦事處自 1977 年在臺北天母運作至今，是西亞最早在臺設立代表機構的國家之一。約旦享有中東穩健法治與多國自由貿易協定優勢，多家臺灣紡織成衣業者於當地投資設廠，且佩特拉古城每年吸引大批臺灣旅客探訪。",
+      "en": "Operating in Taipei since 1977, The Jordanian Commercial Office fosters long-standing ties across phosphate minerals, Taiwanese textile factories benefiting from Jordan's U.S./EU FTAs, and vibrant cultural tourism to Petra."
+    },
+    "tags": [
+      { "zh": "玫瑰古城佩特拉", "en": "Rose-Red Petra" },
+      { "zh": "1977 年設處夥伴", "en": "Office Since 1977" },
+      { "zh": "瓦地倫火星沙漠", "en": "Wadi Rum Desert" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1579606032821-4e6161c81bd3?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "通往佩特拉古城的蛇道（The Siq）高聳砂岩峽谷陽光",
+          "en": "Sunlight Streaming Through The Siq Canyon Toward Petra"
+        },
+        "location": { "zh": "佩特拉蛇道峽谷", "en": "Petra, Jordan" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1501232060322-aa87215ab531?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "世界新七大奇景——玫瑰紅岩壁直接鑿刻而成的佩特拉卡茲尼神殿",
+          "en": "Al-Khazneh (The Treasury) Carved Into Rose-Red Cliffs at Petra"
+        },
+        "location": { "zh": "佩特拉卡茲尼神殿", "en": "Al-Khazneh, Petra" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "宛如火星地表般的約旦瓦地倫（Wadi Rum）「月亮谷」紅色沙漠",
+          "en": "Red Sandstone Mountains and Desert Dunes of Wadi Rum"
+        },
+        "location": { "zh": "瓦地倫沙漠保護區", "en": "Wadi Rum, Jordan" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "西亞黎凡特中心地帶，北鄰敘利亞、東接伊拉克與沙烏地阿拉伯、西隔約旦河與死海接以色列",
+          "en": "Heart of the Levant in West Asia, bordered by Syria, Iraq, Saudi Arabia, Israel & the Red Sea at Aqaba"
+        },
+        "area": { "zh": "89,342 平方公里（約臺灣 2.5 倍大）", "en": "89,342 km² (~2.5x size of Taiwan)" },
+        "climate": {
+          "zh": "西北高地地中海型氣候（安曼冬季偶雪），東部與南部為乾燥沙漠氣候",
+          "en": "Mediterranean western highlands and vast arid desert plains in the east and south"
+        },
+        "capital": { "zh": "安曼（Amman，歷史古稱七丘之城「費城 Philadelphia」）", "en": "Amman" }
+      },
+      "demographics": {
+        "population": { "zh": "約 1,150 萬人（亦長期人道收容大量區域難民）", "en": "Approx. 11.5 Million" },
+        "ethnicGroups": {
+          "zh": "阿拉伯人為主體（含約旦原住部族與巴勒斯坦裔），另有切爾克斯與亞美尼亞少數族群",
+          "en": "Predominantly Arab alongside Circassian, Chechen & Armenian communities"
+        },
+        "officialLanguages": {
+          "zh": "阿拉伯語（英語在商務、觀光與高教體系極為通行）",
+          "en": "Arabic (English widely spoken in commerce & tourism)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 530 億美元", "en": "Approx. US$53 Billion" },
+        "mainIndustries": {
+          "zh": "鉀肥與磷酸鹽開採（死海礦產）、成衣紡織（受惠對美免關稅協定）、製藥醫療觀光及軟體外包",
+          "en": "Potash & phosphates (Dead Sea), apparel manufacturing, pharmaceuticals, medical & heritage tourism"
+        },
+        "currency": { "zh": "約旦第納爾 (JOD)", "en": "Jordanian Dinar (JOD)" },
+        "taiwanTradeHighlight": {
+          "zh": "多家臺灣紡織成衣企業利用約旦「合格工業區」對美免關稅優勢設廠；臺灣與約旦並於醫療人道援助及礦產進口密切合作",
+          "en": "Taiwanese textile firms utilize Jordan's U.S. FTA access alongside bilateral cooperation in Dead Sea minerals and humanitarian aid"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "傑拉什文化藝術節（Jerash Festival — 於羅馬古城遺址舉辦）與齋戒月開齋節",
+          "en": "Jerash Festival of Culture and Arts & Eid Celebrations"
+        },
+        "cuisine": {
+          "zh": "國菜羊排酸奶飯（Mansaf，UNESCO 無形遺產）、庫納法起司甜點（Knafeh）與薄荷檸檬汁",
+          "en": "Mansaf (UNESCO Heritage lamb & yogurt rice), warm Knafeh cheese pastry & mint lemonade"
+        },
+        "worldHeritage": {
+          "zh": "佩特拉古城、瓦地倫保護區、阿斯拉克與庫賽爾阿姆拉城堡、受洗地及烏姆埃爾吉馬爾（7 處遺產）",
+          "en": "7 UNESCO Sites including Petra, Wadi Rum, Quseir Amra, Baptism Site & Umm el-Jimal"
+        },
+        "funFact": {
+          "zh": "瓦地倫紅色沙漠因地形極似火星，成為電影《絕地救援》、《沙丘》（Dune）與《星際大戰》的御用「火星外景地」",
+          "en": "Wadi Rum's red desert landscapes served as filming locations for 'The Martian', 'Dune', 'Lawrence of Arabia', and 'Star Wars'"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "約旦商務辦事處處長", "en": "Director, The Jordanian Commercial Office" },
+      "name": { "zh": "伊可琅", "en": "Ekram Hasan Fayyad Alsukkar" },
+      "initials": "EA",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 1 月就任約旦商務辦事處處長（前約旦工貿部中央商業登記司司長）",
+        "en": "Assumed office as Director in Taipei in Jan 2025"
+      },
+      "education": {
+        "zh": "法學專業背景，約旦律師公會（Jordanian Bar Association）註冊執業律師",
+        "en": "Law Degree; Licensed Attorney registered with the Jordanian Bar Association"
+      },
+      "careerTimeline": [
+        {
+          "period": "法律實務",
+          "role": {
+            "zh": "取得約旦執業律師資格，深耕商事法規與企業註冊治理體系",
+            "en": "Practiced as licensed attorney with the Jordanian Bar Association in commercial governance"
+          }
+        },
+        {
+          "period": "部會主管",
+          "role": {
+            "zh": "擔任約旦工業、貿易暨供應部（MITS）中央商業登記司司長",
+            "en": "Director of the Central Commercial Registry Directorate, Ministry of Industry, Trade & Supply"
+          }
+        },
+        {
+          "period": "2025.01–現今",
+          "role": {
+            "zh": "出任約旦商務辦事處處長，積極參與臺灣中東經貿論壇並推廣約旦投資與免稅優勢",
+            "en": "Director in Taipei, promoting Jordan's investment zones, FTA access & bilateral commerce"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "oman",
+    "isoCode": "OM",
+    "name": { "zh": "阿曼", "en": "Oman" },
+    "officialName": { "zh": "阿曼蘇丹國", "en": "Sultanate of Oman" },
+    "region": { "id": "west-asia", "zh": "西亞", "en": "West Asia" },
+    "flagColors": ["#DB161B", "#FFFFFF", "#008000"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1991,
+      "establishedDate": "1991-10-01",
+      "missionName": {
+        "zh": "阿曼王國台北商務辦事處",
+        "en": "Commercial Office of the Sultanate of Oman-Taiwan"
+      },
+      "address": {
+        "zh": "臺北市信義區信義路五段 5 號 7 樓 7G-05 室（世貿一館）",
+        "en": "Suite 7G-05, 7F, No. 5, Sec. 5, Xinyi Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2722-0684",
+      "website": "https://www.omantaipei.org",
+      "services": [
+        { "zh": "投資阿曼（Invest Oman）媒合", "en": "Invest Oman & Vision 2040 Ties" },
+        { "zh": "能源化工綠氫與物流港合作", "en": "Energy, Green Hydrogen & Ports" },
+        { "zh": "阿曼觀光與領事文件諮詢", "en": "Tourism & Commercial Attestation" },
+        { "zh": "臺阿高教與私立大學交流", "en": "Higher Education Partnerships" }
+      ]
+    },
+    "tagline": {
+      "zh": "阿拉伯半島和平中立的「乳香與辛巴達航海古國」，以《2040 願景》綠氫與港口門戶連結臺灣企業。",
+      "en": "Arabia's serene 'Land of Frankincense'—bridging Taiwan to the Middle East & East Africa under Oman Vision 2040."
+    },
+    "summary": {
+      "zh": "阿曼王國台北商務辦事處於 1991 年設於台北世貿中心，長期推動臺阿能源、航運、經貿投資與教育合作。阿曼政局和平穩定，正透過《阿曼 2040 願景》大力發展綠氫能源、杜庫姆自由港及半導體應用，視臺灣為重要科技合作夥伴。",
+      "en": "Operating from Taipei World Trade Center since 1991, the Commercial Office of the Sultanate of Oman promotes energy commerce, higher-education partnerships, and Oman Vision 2040 investments in green hydrogen and Duqm Port logistics."
+    },
+    "tags": [
+      { "zh": "乳香與航海古國", "en": "Frankincense & Sea" },
+      { "zh": "阿曼 2040 願景", "en": "Oman Vision 2040" },
+      { "zh": "中東和平調解者", "en": "Regional Mediator" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "阿拉伯半島金色沙丘綿延起伏的瓦希巴沙海（Wahiba Sands）意象",
+          "en": "Golden Rolling Sand Dunes Representative of Oman's Wahiba Sands"
+        },
+        "location": { "zh": "阿曼沙海沙漠", "en": "Sharqiya Sands, Oman" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "哈傑爾山脈與峽谷綠洲（Wadi）壯闊乾燥山岳地形意象",
+          "en": "Rugged Mountain and Canyon Terrain Representative of Oman's Wadis"
+        },
+        "location": { "zh": "阿曼峽谷山地", "en": "Al Hajar Range, Oman" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "馬斯喀特馬特拉傳統市集（Muttrah Souq）香料與乳香貿易文化意象",
+          "en": "Traditional Spices & Aromatics of Muttrah Souq Heritage"
+        },
+        "location": { "zh": "馬特拉傳統市集", "en": "Muttrah Souq, Muscat" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "阿拉伯半島東南角，瀕臨阿曼灣與阿拉伯海，北端穆桑代姆半島扼守荷姆茲海峽南岸",
+          "en": "Southeastern Arabian Peninsula bordering the Gulf of Oman, Arabian Sea & Strait of Hormuz"
+        },
+        "area": { "zh": "309,500 平方公里（約臺灣 8.6 倍大）", "en": "309,500 km² (~8.6x size of Taiwan)" },
+        "climate": {
+          "zh": "熱帶乾燥沙漠與沿海氣候，唯南部佐法爾省（Salalah）夏季有獨特「卡里夫季風」（Khareef）細雨綠意",
+          "en": "Hot arid climate with a unique lush monsoon mist ('Khareef') in southern Dhofar each summer"
+        },
+        "capital": { "zh": "馬斯喀特", "en": "Muscat" }
+      },
+      "demographics": {
+        "population": { "zh": "約 520 萬人", "en": "Approx. 5.2 Million" },
+        "ethnicGroups": {
+          "zh": "阿曼阿拉伯人為主，因歷史印度洋航海貿易亦融合東非桑給巴爾與南亞文化",
+          "en": "Omani Arabs with historic Indian Ocean & East African maritime heritage, plus expatriates"
+        },
+        "officialLanguages": {
+          "zh": "阿拉伯語（英語在商務、觀光與大學普遍使用）",
+          "en": "Arabic (English widely used in commerce & higher education)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 1,100 億美元", "en": "Approx. US$110 Billion" },
+        "mainIndustries": {
+          "zh": "石油天然氣、全球綠氫能源樞紐、深水轉運港（蘇哈爾／塞拉萊／杜庫姆）、漁業與文化生態旅遊",
+          "en": "Oil & LNG, emerging green hydrogen hub, deepwater ports (Sohar, Salalah, Duqm) & eco-tourism"
+        },
+        "currency": { "zh": "阿曼里亞爾 (OMR，全球匯率面額第三高的貨幣)", "en": "Omani Rial (OMR)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣是阿曼能源與石化產品穩定買家，阿曼亦力邀臺灣半導體、精密製造與大專院校參與《2040 願景》數位與高教合作",
+          "en": "Stable energy trade alongside active Vision 2040 outreach inviting Taiwanese tech firms and universities to Oman"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "阿曼國慶日（11 月 18 日）、塞拉萊卡里夫季風節（Salalah Tourism Festival）與馬斯喀特藝術節",
+          "en": "Oman National Day (Nov 18), Salalah Khareef Monsoon Festival & Muscat Festival"
+        },
+        "cuisine": {
+          "zh": "阿曼地坑烤羊肉（Shuwa）、椰棗配荳蔻咖啡（Kahwa）與阿曼甜糕（Halwa）",
+          "en": "Shuwa slow-roasted underground lamb, Omani Halwa sweet & dates with Kahwa coffee"
+        },
+        "worldHeritage": {
+          "zh": "巴赫拉要塞、乳香之路遺址（Land of Frankincense）與阿夫拉賈古老水利灌溉系統（Aflaj，5 處遺產）",
+          "en": "5 UNESCO Sites including Bahla Fort, Land of Frankincense & Ancient Aflaj Irrigation Systems"
+        },
+        "funFact": {
+          "zh": "阿曼因地理位置優越且奉行溫和中立外交，被譽為「中東的瑞士」；傳統服飾中男性配戴的彎刀「Khanjar」更印於國旗正上方",
+          "en": "Often called the 'Switzerland of the Middle East' for peaceful mediation; its curved Khanjar dagger appears on the national flag"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "阿曼王國台北商務辦事處處長", "en": "Director, Commercial Office of the Sultanate of Oman-Taiwan" },
+      "name": { "zh": "木罕莫德·阿巴拉米", "en": "Mohammed Muslem Said Al-Baraami" },
+      "initials": "MA",
+      "photoUrl": null,
+      "arrivalYear": 2023,
+      "arrivalDetail": {
+        "zh": "2023 年 8–9 月就任阿曼王國台北商務辦事處處長（首度派駐臺灣）",
+        "en": "Assumed office as Director in Taipei in Aug/Sep 2023"
+      },
+      "education": {
+        "zh": "阿曼商業工業暨投資促進部與 Invest Oman 體系資深商務官員",
+        "en": "Senior Trade & Investment Official, Oman Ministry of Commerce, Industry & Investment Promotion"
+      },
+      "careerTimeline": [
+        {
+          "period": "投資推廣",
+          "role": {
+            "zh": "服務於阿曼商業工業暨投資促進部及 Invest Oman 外資招商體系",
+            "en": "Served under Oman's Invest Oman / Ministry of Commerce, Industry & Investment Promotion"
+          }
+        },
+        {
+          "period": "2023.09",
+          "role": {
+            "zh": "首度來臺就任阿曼王國台北商務辦事處處長",
+            "en": "Assumed post as Director of Commercial Office of the Sultanate of Oman-Taiwan in Taipei"
+          }
+        },
+        {
+          "period": "2024–2026",
+          "role": {
+            "zh": "力推《阿曼 2040 願景》招商引資，深化臺阿半導體、綠能及私立大學校際交換合作",
+            "en": "Advancing Oman Vision 2040 FDI outreach, tech partnerships & Taiwan–Oman university links"
+          }
+        }
+      ]
+    }
+  }
+]

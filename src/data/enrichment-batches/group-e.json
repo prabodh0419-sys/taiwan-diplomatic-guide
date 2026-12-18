@@ -1,0 +1,1210 @@
+{
+  "spain": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1583422409516-2895a77efded?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "高第設計的巴塞隆納聖家堂尖塔與城市天際線",
+          "en": "Antoni Gaudí's Sagrada Família Rising Above Barcelona"
+        },
+        "location": {
+          "zh": "巴塞隆納聖家堂",
+          "en": "Sagrada Família, Barcelona"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1664660973710-b6c814edc795?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "西班牙庇里牛斯山脈青翠河谷與山城自然風光",
+          "en": "Scenic River Flowing Through a Lush Town in the Spanish Pyrenees"
+        },
+        "location": {
+          "zh": "庇里牛斯山脈",
+          "en": "Spanish Pyrenees"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1788979383607-e3feb72b37cc?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "身著傳統佛朗明哥鮮豔節慶服飾的西班牙文化慶典",
+          "en": "Traditional Spanish Flamenco Attire During Cultural Festivities"
+        },
+        "location": {
+          "zh": "安達盧西亞",
+          "en": "Andalusia, Spain"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1768988799728-2afe776a42da?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "夜幕下馬德里街頭溫馨咖啡館與城市日常光景",
+          "en": "Evening Street Life Outside a Cozy Café in Madrid"
+        },
+        "location": {
+          "zh": "西班牙馬德里",
+          "en": "Madrid, Spain"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1533403611115-5b62680b6318?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "馬德里主廣場古典紅牆建築前駐足交流的居民與旅人",
+          "en": "People Gathering Near Historic Red Facades at Plaza Mayor, Madrid"
+        },
+        "location": {
+          "zh": "馬德里主廣場",
+          "en": "Plaza Mayor, Madrid"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1533549985351-6c106c453155?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "潘普洛納聖費爾明奔牛節街頭熱烈的人群與傳統節慶氛圍",
+          "en": "Festive Crowds During the San Fermín Festival in Pamplona"
+        },
+        "location": {
+          "zh": "納瓦拉潘普洛納",
+          "en": "Pamplona, Spain"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1630175860333-5131bda75071?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "以番紅花與海鮮現煮而成的正統瓦倫西亞西班牙燉飯",
+          "en": "Traditional Saffron-Infused Spanish Paella Valenciana in Skillet"
+        },
+        "location": {
+          "zh": "瓦倫西亞",
+          "en": "Valencia, Spain"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1774257084415-a3de1879fce2?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "世界遺產哥多華清真寺—主教座堂經典雙色馬蹄拱門與繁複穹頂",
+          "en": "Iconic Arches of the UNESCO-Listed Mosque-Cathedral of Córdoba"
+        },
+        "location": {
+          "zh": "安達盧西亞哥多華",
+          "en": "Córdoba, Spain"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-11-15",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "「動態臺灣」當代錄像藝術展於西班牙 LABoral 藝術中心開幕",
+          "en": "Taiwan video art exhibition opens at Spain's LABoral center"
+        },
+        "summary": {
+          "zh": "駐西班牙代表處文化組與希洪 LABoral 藝術中心合作舉辦「Taiwan in Motion」特展，呈現九位臺灣藝術家的錄像作品與現場視聽演出。",
+          "en": "Organized by TECO Spain's Cultural Division and LABoral Centro de Arte in Gijón, 'Taiwan in Motion' showcased contemporary video art by nine Taiwanese artists."
+        },
+        "url": "https://focustaiwan.tw/culture/202611150005"
+      },
+      {
+        "date": "2026-11-30",
+        "source": "Taiwan News",
+        "title": {
+          "zh": "外交部長林佳龍受訪籲西班牙修正對臺立場並拓展雙邊交流",
+          "en": "Lin Chia-lung urges Spain to 'correct' stance on Taiwan"
+        },
+        "summary": {
+          "zh": "林佳龍部長接受西語媒體專訪，呼籲馬德里勿受限於對「一中」的片面詮釋，並期盼開啟臺西國會、地方政府與智庫間的常態溝通。",
+          "en": "In an interview with Spanish media including EFE, Foreign Minister Lin Chia-lung urged Spain to expand open dialogue and bilateral cooperation with Taiwan."
+        },
+        "url": "https://www.taiwannews.com.tw/news/5982855"
+      }
+    ]
+  },
+  "switzerland": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1789700537294-ddd9766c6aec?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "琉森羅伊斯河畔綻放紅花的百年木造卡貝爾教堂橋",
+          "en": "Historic Flower-Adorned Chapel Bridge (Kapellbrücke) in Lucerne"
+        },
+        "location": {
+          "zh": "瑞士琉森",
+          "en": "Lucerne, Switzerland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1788042396096-d974a0e051d5?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "勞特布魯嫩壯麗峭壁與翠綠阿爾卑斯山谷木屋景致",
+          "en": "Traditional Timber Chalets in the Dramatic Lauterbrunnen Valley"
+        },
+        "location": {
+          "zh": "伯恩高地勞特布魯嫩",
+          "en": "Lauterbrunnen, Switzerland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1788042396139-ac8445f3e627?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "阿爾卑斯山村街道高掛瑞士紅底白十字國旗的文化景觀",
+          "en": "Alpine Village Street Adorned with Swiss National Flags"
+        },
+        "location": {
+          "zh": "瑞士阿爾卑斯山村",
+          "en": "Lauterbrunnen Village, Switzerland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1793648732190-895a615f8f64?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "夕陽餘暉映照蘇黎世都會湖岸與遠方阿爾卑斯群山",
+          "en": "Aerial Sunset View Over Zurich, Lake Zurich, and Distant Alps"
+        },
+        "location": {
+          "zh": "瑞士蘇黎世",
+          "en": "Zurich, Switzerland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653337485887-a4d99f0f1e81?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "晴朗午後蘇黎世街角駐足交談的市民日常風貌",
+          "en": "Locals Gathering on a Sunny Street Corner in Zurich"
+        },
+        "location": {
+          "zh": "蘇黎世街區",
+          "en": "Zurich Street, Switzerland"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1725345651994-4817751f3569?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "琉森音樂節期間劇院與文化廣場夜間人潮與燈光映照",
+          "en": "Festivalgoers Gathering Outside a Music Venue in Lucerne"
+        },
+        "location": {
+          "zh": "瑞士琉森",
+          "en": "Lucerne, Switzerland"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1787941796469-c6b0935841f1?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "以長叉沾取香濃融化乳酪的經典瑞士起司鍋",
+          "en": "Crusty Bread Dipped Into Traditional Melted Swiss Cheese Fondue"
+        },
+        "location": {
+          "zh": "瑞士傳統美食",
+          "en": "Swiss Alps Cuisine"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1463598208575-2fba20d78efe?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "日內瓦湖畔入列世界遺產的拉沃葡萄園梯田山坡",
+          "en": "UNESCO-Listed Lavaux Terraced Vineyards Overlooking Lake Geneva"
+        },
+        "location": {
+          "zh": "沃州拉沃葡萄園",
+          "en": "Lavaux, Switzerland"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-09-21",
+        "source": "經濟部國際貿易署 (TITA)",
+        "title": {
+          "zh": "國貿署劉威廉署長接見瑞士商務辦事處新任處長白瑞琳",
+          "en": "TITA Director General Liu Receives New TOSI Director Caroline Baumann"
+        },
+        "summary": {
+          "zh": "經濟部國際貿易署署長劉威廉於 9 月 21 日接見瑞士商務辦事處新任處長白瑞琳博士（Caroline Baumann），就深化臺瑞雙邊經貿與投資關係交換意見。",
+          "en": "TITA Director General William Liu met with newly appointed Trade Office of Swiss Industries Director Dr. Caroline Baumann to deepen Taiwan–Switzerland trade and investment ties."
+        },
+        "url": "https://www.trade.gov.tw/Pages/Detail.aspx?nodeID=45&pid=820877"
+      },
+      {
+        "date": "2026-05-17",
+        "source": "Ministry of Foreign Affairs, R.O.C. (Taiwan)",
+        "title": {
+          "zh": "外交部長林佳龍首度赴瑞士日內瓦推動 WHA 推案並與友邦及全球衛界交流",
+          "en": "Foreign Minister Lin visits Geneva during WHA, meets with diplomatic allies"
+        },
+        "summary": {
+          "zh": "外交部長林佳龍與衛福部長石崇良於第 79 屆世界衛生大會（WHA）期間赴瑞士日內瓦出席友邦交流並推廣臺灣智慧醫療展，深化臺瑞與國際醫衛實質互動。",
+          "en": "Foreign Minister Lin Chia-lung and Health Minister Shih Chung-liang visited Geneva during the 79th WHA to promote Taiwan's WHO bid and launch the Taiwan Smart Medical and HealthTech Expo."
+        },
+        "url": "https://www.mofa.gov.tw/News_Content.aspx?n=95&s=122323"
+      }
+    ]
+  },
+  "austria": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1589194379031-6b7606daa33d?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "夜色燈火中典雅輝煌的維也納國家歌劇院與電車街景",
+          "en": "Illuminated Vienna State Opera House and Evening Tramway"
+        },
+        "location": {
+          "zh": "維也納國家歌劇院",
+          "en": "Vienna State Opera, Austria"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1598871955824-3db4b5f9494d?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "奧地利阿爾卑斯山區層巒疊翠與壯麗高山自然地形",
+          "en": "Scenic Alpine Peaks and Mountain Landscape in Austria"
+        },
+        "location": {
+          "zh": "奧地利阿爾卑斯山",
+          "en": "Austrian Alps"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1664289497235-e76534cb69c2?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "維也納古典音樂廳水晶吊燈、管風琴與金色古典建築殿堂",
+          "en": "Ornate Classical Concert Hall Interior and Pipe Organ in Vienna"
+        },
+        "location": {
+          "zh": "奧地利維也納",
+          "en": "Vienna, Austria"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1532174261732-58be38b324ba?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "自聖史蒂芬大教堂南塔俯瞰維也納幾何屋頂與現代城區",
+          "en": "Aerial Rooftop View From St. Stephen's Cathedral in Vienna"
+        },
+        "location": {
+          "zh": "維也納市中心",
+          "en": "Vienna, Austria"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1578144749575-844e179921c3?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "漫步在薩爾茲堡老城鵝卵石窄巷與古典街屋間的人潮",
+          "en": "Pedestrians Strolling Along a Historic Cobblestone Lane in Salzburg"
+        },
+        "location": {
+          "zh": "奧地利薩爾茲堡",
+          "en": "Salzburg, Austria"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1795352932181-d4a0edd606c8?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "維也納市政廳廣場前燈火燦爛的傳統冬日聖誕市集慶典",
+          "en": "Vienna Christmas Market Glowing Before the Illuminated Rathaus"
+        },
+        "location": {
+          "zh": "維也納市政廳廣場",
+          "en": "Rathausplatz, Vienna"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1599921841143-819065a55cc6?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "金黃酥脆的奧地利經典國菜維也納炸肉排",
+          "en": "Golden Crispy Traditional Wiener Schnitzel"
+        },
+        "location": {
+          "zh": "奧地利維也納",
+          "en": "Vienna, Austria"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1512850183-6d7990f42385?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "薩爾茨卡默古特世界遺產哈修塔特湖畔燈火與群山倒影",
+          "en": "UNESCO-Listed Hallstatt Village Reflecting in the Alpine Lake"
+        },
+        "location": {
+          "zh": "上奧地利哈修塔特",
+          "en": "Hallstatt, Austria"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-03-10",
+        "source": "Taiwan Today",
+        "title": {
+          "zh": "臺奧擴大青年打工度假計畫名額正式生效 鼓勵雙邊青年深度文化交流",
+          "en": "Expanded Taiwan-Austria working holiday program takes effect"
+        },
+        "summary": {
+          "zh": "臺奧青年打工度假計畫擴大架構持續便利雙方青年赴奧地利及臺灣體驗職場文化與高等教育，促進雙邊民間與青年互動。",
+          "en": "The expanded Taiwan-Austria youth working holiday arrangement continues to foster two-way youth mobility, cultural exchange, and study opportunities."
+        },
+        "url": "https://www.taiwantoday.tw/10/128005"
+      },
+      {
+        "date": "2026-10-29",
+        "source": "Taiwan Today",
+        "title": {
+          "zh": "外交部政次葛葆萱出席奧地利國慶酒會與何士誠處長舉杯同慶",
+          "en": "Toasting friends: Austria National Day Reception in Taipei"
+        },
+        "summary": {
+          "zh": "外交部政務次長葛葆萱應邀出席奧地利台北辦事處國慶酒會，與處長何士誠（Christian Helbig）共同舉杯祝賀，見證臺奧深厚文化與經貿情誼。",
+          "en": "Vice Foreign Minister Ger Bau-shuan joined Austrian Office Taipei Director Christian Helbig at the Austrian National Day reception celebrating bilateral cultural and economic ties."
+        },
+        "url": "https://www.taiwantoday.tw/news.php?unit=2&post=262074"
+      }
+    ]
+  },
+  "luxembourg": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1587657974318-2182f47d9d85?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "矗立於阿登蒼翠森林山丘與古城之上的菲安登城堡",
+          "en": "Vianden Castle Perched Above Forested Hills and Historic Town"
+        },
+        "location": {
+          "zh": "盧森堡菲安登",
+          "en": "Vianden, Luxembourg"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1598909815877-5e2b0cfcd5ec?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "穆勒塔爾森林峽谷中傾瀉而下的歇森圖珀爾瀑布",
+          "en": "Schiessentümpel waterfall cascading over mossy rocks in the Mullerthal forest"
+        },
+        "location": {
+          "zh": "穆勒塔爾地區（盧森堡）",
+          "en": "Mullerthal Region, Luxembourg"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1769876067982-2403d2d358ab?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "盧森堡市中心街頭熱鬧上演的多元文化節慶巨龍遊行",
+          "en": "Vibrant Street Parade and Cultural Celebration in Luxembourg City"
+        },
+        "location": {
+          "zh": "盧森堡市中心",
+          "en": "Luxembourg City"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1735630818649-bf3687d42c7c?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "阿爾澤特河蜿蜒穿流盧森堡市古老的格倫德河谷街區",
+          "en": "Alzette River Winding Through Historic Grund District, Luxembourg City"
+        },
+        "location": {
+          "zh": "盧森堡市格倫德區",
+          "en": "Grund, Luxembourg City"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1788962743361-b0686f046b39?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "陽光灑落盧森堡市歷史石造建築街巷間漫步的市民",
+          "en": "People Walking Along a Sunlit Historic Street in Luxembourg City"
+        },
+        "location": {
+          "zh": "盧森堡市街道",
+          "en": "Luxembourg City"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1769876068052-ca87baf04683?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "盧森堡市公共慶典街頭的繽紛民俗造型與群眾歡呼",
+          "en": "Colorful Parade Costumes and Crowds During Luxembourg City Festivities"
+        },
+        "location": {
+          "zh": "盧森堡市",
+          "en": "Luxembourg City"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1787488329947-f562e32dbb88?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "孕育氣泡酒與白酒佳釀的盧森堡摩澤爾河谷丘陵葡萄園",
+          "en": "Scenic Moselle Valley Hills and Vineyards Supporting Luxembourg Wine Culture"
+        },
+        "location": {
+          "zh": "盧森堡摩澤爾河谷",
+          "en": "Moselle Valley, Luxembourg"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1635267561661-cad1cbc91af8?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "自高地堡壘俯瞰聯合國世界遺產盧森堡市老城區及防禦工事",
+          "en": "UNESCO-Listed Old Quarters and Fortifications Overlooking Luxembourg City"
+        },
+        "location": {
+          "zh": "盧森堡老城區",
+          "en": "Luxembourg City Old Quarters"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-03-16",
+        "source": "Taiwan Today",
+        "title": {
+          "zh": "陳芯宜導演 VR 作品於 2026 盧森堡城市電影節榮獲最佳沉浸式體驗獎",
+          "en": "VR movie shines at Luxembourg City Film Festival"
+        },
+        "summary": {
+          "zh": "改編自吳明益小說、由陳芯宜執導的臺灣 VR 電影《雲在兩千米》於 2026 年盧森堡城市電影節奪得「最佳沉浸式體驗」大獎。",
+          "en": "Taiwanese VR film 'The Clouds Are Two Thousand Meters Up' by Singing Chen won Best Immersive Experience at the 2026 Luxembourg City Film Festival."
+        },
+        "url": "https://www.taiwantoday.tw/news.php?unit=4&post=251640"
+      },
+      {
+        "date": "2026-08-19",
+        "source": "Luxembourg Trade & Investment Office Taipei (LACTO)",
+        "title": {
+          "zh": "盧森堡國會跨黨派通過友臺決議 支持臺灣國際參與及歐臺經貿深化",
+          "en": "MOFA thanks Luxembourg for supporting Taiwan"
+        },
+        "summary": {
+          "zh": "盧森堡國會於 2026 年通過跨黨派支持臺灣參與 WHO 及強化歐臺投資經貿與印太和平穩定之決議，獲我國外交部表達誠摯感謝。",
+          "en": "Luxembourg's Chamber of Deputies passed a cross-party motion backing Taiwan's WHO participation and deeper EU-Taiwan trade ties, welcomed warmly by Taiwan's MOFA."
+        },
+        "url": "https://www.lacto.com.tw/en/news/44160"
+      }
+    ]
+  },
+  "czechia": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1661609304535-0cd501b2495f?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "晴空下雄踞伏爾塔瓦河畔山丘的布拉格城堡全景",
+          "en": "Prague Castle Rising Above the Vltava River Under Clear Skies"
+        },
+        "location": {
+          "zh": "捷克布拉格",
+          "en": "Prague, Czechia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1705932539503-0ee9f5f764a3?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "南波希米亞庫倫洛夫與布傑約維采間的田野與森林地景",
+          "en": "Rolling South Bohemian Countryside and Forest Near Český Krumlov"
+        },
+        "location": {
+          "zh": "南波希米亞",
+          "en": "South Bohemia, Czechia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1779213206152-d563afd07557?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "老城廣場市政廳外牆上擁有六百年歷史的布拉格天文鐘",
+          "en": "Medieval Prague Astronomical Clock on the Old Town Hall Facade"
+        },
+        "location": {
+          "zh": "布拉格老城廣場",
+          "en": "Old Town Square, Prague"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1791395122212-dcab0b9c2703?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "穿梭在布拉格新藝術與巴洛克華麗街屋前的紅白經典電車",
+          "en": "Classic Red-and-Cream Prague Tram Passing Historic Facades"
+        },
+        "location": {
+          "zh": "布拉格市區",
+          "en": "Prague, Czechia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1786211033205-86f0efa15c72?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "陽光普照的布拉格老城廣場胡斯紀念碑旁聚集的人群",
+          "en": "People Gathering in Prague's Sunlit Old Town Square"
+        },
+        "location": {
+          "zh": "布拉格老城廣場",
+          "en": "Old Town Square, Prague"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1766470656446-75a449114927?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "夜色中木屋攤位與璀璨聖誕樹點亮的布拉格節慶市集",
+          "en": "Prague Christmas Market Wooden Stalls and Illuminated Tree at Night"
+        },
+        "location": {
+          "zh": "布拉格老城",
+          "en": "Prague Old Town"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1749456255910-a38c83339190?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "綿密泡沫與金黃酒體展現捷克百年皮爾森釀酒工藝的拉格啤酒",
+          "en": "Golden Czech Pilsner Beer Celebrating Centuries of Bohemian Brewing"
+        },
+        "location": {
+          "zh": "捷克皮爾森／布拉格",
+          "en": "Czechia"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1725818645115-3e96f8dc0469?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "世界遺產庫特納霍拉聖芭芭拉教堂暮色中的哥德式尖頂與飛扶壁",
+          "en": "UNESCO-Listed St. Barbara's Gothic Church at Twilight in Kutná Hora"
+        },
+        "location": {
+          "zh": "中波希米亞庫特納霍拉",
+          "en": "Kutná Hora, Czechia"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-12-07",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "捷克前內政部長訪臺籲擴大臺捷全社會韌性與民防交流",
+          "en": "Czech ex-minister advocates more exchanges with Taiwan on civic resilience"
+        },
+        "summary": {
+          "zh": "捷克前副總理兼內政部長拉庫尚率團訪臺並會晤賴清德總統，分享捷克應變手冊經驗並推動雙邊社會韌性合作。",
+          "en": "Former Czech Interior Minister Vít Rakušan met President Lai Ching-te in Taipei to share civil emergency preparedness experience and strengthen societal resilience ties."
+        },
+        "url": "https://focustaiwan.tw/politics/202612070007"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "Taiwan Today",
+        "title": {
+          "zh": "賴清德總統接見捷克眾議院跨黨派訪問團深化民主夥伴合作",
+          "en": "President Lai received Czech cross-party parliamentary delegation"
+        },
+        "summary": {
+          "zh": "賴清德總統接見捷克國會眾議院跨黨派代表團，強調臺灣與捷克共享民主自由價值，並盼持續擴大經貿、科技與全社會防衛韌性合作。",
+          "en": "President Lai Ching-te welcomed a cross-party delegation from the Czech Chamber of Deputies in Taipei, reaffirming bilateral commitment to democracy, tech, and resilience."
+        },
+        "url": "https://taiwantoday.tw/news.php?unit=2,6&post=266395"
+      }
+    ]
+  },
+  "poland": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1792339976308-6e2394f9f7e7?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "深藍暮色中矗立於克拉科夫中央廣場的百年市政廳鐘樓",
+          "en": "Illuminated Historic Town Hall Tower at Twilight in Kraków"
+        },
+        "location": {
+          "zh": "波蘭克拉科夫",
+          "en": "Kraków, Poland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1760716556450-a6abb39806d4?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "塔特拉國家公園群峰環抱的碧藍冰蝕高山湖「海洋之眼」（Morskie Oko）",
+          "en": "Crystal-Clear Morskie Oko Glacial Lake Framed by the Tatra Mountains"
+        },
+        "location": {
+          "zh": "塔特拉國家公園",
+          "en": "Tatra Mountains, Poland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1647442029233-8150a95033eb?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "夜色燈光點綴下的華沙文化科學宮——城市藝文展演地標",
+          "en": "Palace of Culture and Science Illuminated at Night in Warsaw"
+        },
+        "location": {
+          "zh": "波蘭華沙",
+          "en": "Warsaw, Poland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1687897224639-e5a7950d3d9b?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "波羅的海港城格但斯克長廣場彩繪街屋與市政廳日常景觀",
+          "en": "Cobblestone Long Market Street and Main Town Hall in Gdańsk"
+        },
+        "location": {
+          "zh": "波蘭格但斯克",
+          "en": "Gdańsk, Poland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1788925105630-88593d1df0b8?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "格但斯克歷史老街兩側巴洛克山牆屋舍間悠遊步行的市民人群",
+          "en": "Crowds Walking Along a Historic Building-Lined Street in Gdańsk"
+        },
+        "location": {
+          "zh": "格但斯克老城",
+          "en": "Gdańsk Old Town, Poland"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1672179623825-66a55f7b57bc?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "華沙老城冬季燈海下洋溢節慶氣息的傳統聖誕市集人群",
+          "en": "Festive Crowd at Warsaw's Illuminated Old Town Christmas Market"
+        },
+        "location": {
+          "zh": "華沙老城區",
+          "en": "Warsaw Old Town, Poland"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1788603377885-fdaa9e788707?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "佐以焦糖洋蔥與蝦夷蔥香煎呈盤的道地波蘭國民餃子 Pierogi",
+          "en": "Pan-Fried Polish Pierogi Topped With Caramelized Onions in Kraków"
+        },
+        "location": {
+          "zh": "波蘭克拉科夫",
+          "en": "Kraków, Poland"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1686316592646-4824a8903719?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "世界遺產馬爾堡城堡——全球規模最宏偉的紅磚哥德式要塞建築群",
+          "en": "Massive Brick Gothic Fortifications of UNESCO-Listed Malbork Castle"
+        },
+        "location": {
+          "zh": "波美拉尼亞馬爾堡",
+          "en": "Malbork, Poland"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-06-12",
+        "source": "Taiwan Today",
+        "title": {
+          "zh": "經濟部次長江文若與波蘭代表畢爾斯基共同宣布歐洲臺灣形象展赴華沙登場",
+          "en": "Industrial diplomacy: Taiwan Expo in Europe 2026 announced for Warsaw"
+        },
+        "summary": {
+          "zh": "經濟部政務次長江文若與波蘭台北辦事處處長畢爾斯基（Janusz Bilski）於臺北共同宣布 2026 年歐洲臺灣形象展於 6 月底在華沙盛大舉行。",
+          "en": "Deputy Economic Minister Cynthia Kiang and Polish Office in Taipei Director Janusz Bilski announced the 2026 Taiwan Expo in Europe in Warsaw to boost industrial ties."
+        },
+        "url": "https://taiwantoday.tw/news.php?unit=2,6,10,15,18&post=266497"
+      },
+      {
+        "date": "2026-06-23",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "2026 歐洲臺灣形象展華沙揭幕 深化臺波 AI、電動車與科學園區合作",
+          "en": "Taiwan Expo in Europe opens in Warsaw"
+        },
+        "summary": {
+          "zh": "臺灣形象展正式於波蘭華沙開幕，電電公會並宣布規劃於下西里西亞省明基尼亞（Miękinia）建置臺灣科技園區，拓展臺波在 AI 與智慧製造鏈結。",
+          "en": "Taiwan Expo in Europe opened in Warsaw as TEEMA unveiled plans for a technology park in Miękinia, underscoring Poland's role as Taiwan's strategic EU manufacturing hub."
+        },
+        "url": "https://focustaiwan.tw/business/202606230004"
+      }
+    ]
+  },
+  "hungary": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1756413664903-159797c47477?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "金色夕陽餘暉映照多瑙河上的塞切尼鏈橋與匈牙利國會大廈",
+          "en": "Hungarian Parliament and Széchenyi Chain Bridge at Sunset in Budapest"
+        },
+        "location": {
+          "zh": "布達佩斯多瑙河",
+          "en": "Budapest, Hungary"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1579988936083-16d8215bb12e?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "比克山脈晨霧森林溪谷與湖畔坐落的利拉菲賴德宮殿景觀",
+          "en": "Lillafüred Surrounded by Misty Mountain Forests and Lake in Hungary"
+        },
+        "location": {
+          "zh": "米什科爾茨利拉菲賴德",
+          "en": "Lillafüred, Hungary"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1656488675154-70800e4938ce?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "新巴洛克黃色宮殿環繞的布達佩斯塞切尼百年露天溫泉浴場文化",
+          "en": "Relaxing in the Historic Outdoor Thermal Pools at Széchenyi Baths, Budapest"
+        },
+        "location": {
+          "zh": "塞切尼溫泉浴場",
+          "en": "Széchenyi Thermal Bath, Budapest"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1779615979610-8a0c73dd4f00?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "行駛於布達佩斯古典街區道路上的標誌性黃白路面電車",
+          "en": "Iconic Yellow-and-White Tram Gliding Along a Budapest City Street"
+        },
+        "location": {
+          "zh": "布達佩斯街道",
+          "en": "Budapest, Hungary"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1791163545707-cc66a89c1b7a?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "布達佩斯電車站旁候車通行的市民日常街景",
+          "en": "Commuters Waiting at a Yellow Tram Stop in Budapest"
+        },
+        "location": {
+          "zh": "布達佩斯市區",
+          "en": "Budapest, Hungary"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1602709527403-ff59900e4f45?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "黃昏華燈初上時點亮城市廣場的布達佩斯聖誕市集盛會",
+          "en": "Aerial View of Budapest's Illuminated Christmas Market at Dusk"
+        },
+        "location": {
+          "zh": "布達佩斯廣場",
+          "en": "Budapest, Hungary"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1748309280994-bb23a2f600cc?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "懸掛於柴火上以傳統鑄鐵大鍋慢燉的紅椒匈牙利燉牛肉湯（Gulyás）",
+          "en": "Authentic Hungarian Goulash Soup Simmering Over Open Fire in a Bogrács"
+        },
+        "location": {
+          "zh": "匈牙利傳統料理",
+          "en": "Hungary"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1729531720278-6d43e41126be?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "以貴腐甜白酒聞名於世的聯合國世界遺產托卡伊葡萄酒產區酒莊街景",
+          "en": "Historic Wine Architecture in the UNESCO-Listed Tokaj Wine Region"
+        },
+        "location": {
+          "zh": "包爾紹德州托卡伊",
+          "en": "Tokaj, Hungary"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-01-28",
+        "source": "新北市政府 (New Taipei City Gov)",
+        "title": {
+          "zh": "匈牙利駐臺代表于靜拜會新北市長侯友宜深化音樂文化與觀光合作",
+          "en": "Hungarian Representative Visits Dr. Yu-Ih Hou, Focusing on Cultural Exchange and Tourism Cooperation"
+        },
+        "summary": {
+          "zh": "匈牙利貿易辦事處代表于靜（Tamara Vér）拜會新北市長侯友宜，雙方就城市觀光、音樂藝術與文化推廣等雙邊合作展開交流。",
+          "en": "Hungarian Trade Office Representative Tamara Vér met New Taipei City Mayor Hou Yu-ih to deepen bilateral exchanges in music, culture, and tourism."
+        },
+        "url": "https://www.ntpc.gov.tw/en/page.aspx?id=311542f7c0502283"
+      },
+      {
+        "date": "2026-07-15",
+        "source": "Átlátszó",
+        "title": {
+          "zh": "駐匈牙利代表專訪：匈牙利大選後臺灣投資與產業關注度顯著升溫",
+          "en": "Since the elections, interest in Hungary has noticeably increased in Taiwan"
+        },
+        "summary": {
+          "zh": "匈牙利媒體《Átlátszó》專訪駐匈牙利代表王翼龍，指出 2026 年匈牙利國會大選政局變動後，臺灣企業與投資界對匈牙利關注度明顯提升，探討雙邊 AI、半導體與經貿合作空間。",
+          "en": "In an interview with Átlátszó, Taipei Representative Office in Budapest head Eliott Wang noted renewed Taiwanese business interest in Hungary following its 2026 parliamentary elections."
+        },
+        "url": "https://english.atlatszo.hu/2026/07/15/since-the-elections-interest-in-hungary-has-noticeably-increased-in-taiwan/"
+      }
+    ]
+  },
+  "slovakia": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1668284618978-c8644bbe836f?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "晴空下雄偉潔白的斯洛伐克首都布拉提斯拉瓦城堡建築群",
+          "en": "Historic White Facade and Towers of Bratislava Castle"
+        },
+        "location": {
+          "zh": "布拉提斯拉瓦城堡",
+          "en": "Bratislava Castle, Slovakia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1729066375933-da0c3c4cccba?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "高塔特拉山脈壯闊花崗岩峰巒間的清澈冰斗湖泊與山屋",
+          "en": "Alpine Glacial Lake and Mountain Cabin in the High Tatras"
+        },
+        "location": {
+          "zh": "高塔特拉山脈",
+          "en": "High Tatras, Slovakia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1727307921080-e6ea98e19289?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "如童話宮殿般矗立於斯洛伐克中部的波伊尼切城堡遺產景觀",
+          "en": "Fairytale Turrets of Bojnice Castle in Central Slovakia"
+        },
+        "location": {
+          "zh": "特倫欽州波伊尼切",
+          "en": "Bojnice, Slovakia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1791101802260-bcc73dfd3362?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "展現斯洛伐克現代商業活力的布拉提斯拉瓦玻璃帷幕天際線",
+          "en": "Contemporary Glass Towers Along Bratislava's Modern City Street"
+        },
+        "location": {
+          "zh": "斯洛伐克布拉提斯拉瓦",
+          "en": "Bratislava, Slovakia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1621944860890-ec7d53c45a5f?auto=format&fit=crop&w=1400&q=85",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "白晝陽光下漫步在布拉提斯拉瓦歷史街區的市民生活身影",
+          "en": "Pedestrians Strolling Past Historic Architecture in Bratislava"
+        },
+        "location": {
+          "zh": "布拉提斯拉瓦街頭",
+          "en": "Bratislava, Slovakia"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1638583210092-fd07511677b4?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "冬夜華燈下漫步於布拉提斯拉瓦老城節慶市集的行人剪影",
+          "en": "Evening Visitors Under Festive Winter Lights in Bratislava"
+        },
+        "location": {
+          "zh": "斯洛伐克布拉提斯拉瓦",
+          "en": "Bratislava, Slovakia"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/flagged/photo-1579386471443-9efb1386486c?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "木桌上搭配歐陸酸麵包享用的中歐風味暖心燉湯佳餚",
+          "en": "Hearty Central European Stew Served With Artisan Bread"
+        },
+        "location": {
+          "zh": "斯洛伐克傳統飲食",
+          "en": "Slovakia"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1546978764-d71aa09a9d7f?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "聯合國世界文化遺產班斯卡什佳夫尼察歷史礦業山城夜景",
+          "en": "UNESCO-Listed Historic Mining Town of Banská Štiavnica at Night"
+        },
+        "location": {
+          "zh": "班斯卡什佳夫尼察",
+          "en": "Banská Štiavnica, Slovakia"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-10-10",
+        "source": "中央社 CNA",
+        "title": {
+          "zh": "臺灣斯洛伐克簽半導體合作協議 助強化中東歐供應鏈角色",
+          "en": "Taiwan and Slovakia Sign Semiconductor Cooperation Agreement"
+        },
+        "summary": {
+          "zh": "臺斯於 10 月 7 日簽署半導體合作協議，推動「臺斯關鍵產業發展計畫」最終階段，協助斯洛伐克結合汽車產業厚植晶片封裝測試能量。",
+          "en": "Taiwan and Slovakia signed a semiconductor cooperation pact to advance back-end packaging and testing capabilities linked with Slovakia's automotive sector."
+        },
+        "url": "https://www.cna.com.tw/news/aopl/202610100195.aspx"
+      },
+      {
+        "date": "2026-11-19",
+        "source": "Taiwan Today",
+        "title": {
+          "zh": "外交部政次陳明祺出席斯洛伐克自由民主日酒會 與蘭若馨代表共賀雙邊共享價值",
+          "en": "Shared values: Slovakia's Struggle for Freedom and Democracy Day Reception in Taipei"
+        },
+        "summary": {
+          "zh": "外交部政務次長陳明祺、斯洛伐克駐臺代表蘭若馨（Lucia Langer）與捷克代表雅庫利許於臺北共同慶祝斯洛伐克爭取自由民主日。",
+          "en": "Deputy Foreign Minister Chen Ming-chi joined Slovak Representative Lucia Langer and Czech Representative David Jarkulisch in Taipei to celebrate Slovakia's Struggle for Freedom and Democracy Day."
+        },
+        "url": "https://taiwantoday.tw/news.php?unit=2,6&post=262106"
+      }
+    ]
+  }
+}

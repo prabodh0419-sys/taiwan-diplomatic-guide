@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "guatemala",
+    "isoCode": "GT",
+    "name": {
+      "zh": "瓜地馬拉",
+      "en": "Guatemala"
+    },
+    "officialName": {
+      "zh": "瓜地馬拉共和國",
+      "en": "Republic of Guatemala"
+    },
+    "region": {
+      "id": "americas",
+      "zh": "美洲",
+      "en": "Americas"
+    },
+    "flagColors": [
+      "#4997D0",
+      "#FFFFFF",
+      "#2D7A3E"
+    ],
+    "diplomaticStatus": {
+      "type": "ally",
+      "label": {
+        "zh": "正式邦交國",
+        "en": "Formal Diplomatic Ally"
+      },
+      "establishedYear": 1933,
+      "establishedDate": "1933-06-15",
+      "missionName": {
+        "zh": "瓜地馬拉共和國駐華大使館",
+        "en": "Embassy of the Republic of Guatemala in the R.O.C. (Taiwan)"
+      },
+      "address": {
+        "zh": "臺北市士林區天母西路 62 巷 9-1 號 3 樓",
+        "en": "3F, No. 9-1, Lane 62, Tianmu W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2875-6952",
+      "website": "https://www.minex.gob.gt",
+      "services": [
+        {
+          "zh": "領事與護照業務",
+          "en": "Consular & Passport Services"
+        },
+        {
+          "zh": "雙邊經貿媒合",
+          "en": "Bilateral Trade Promotion"
+        },
+        {
+          "zh": "文化與精品咖啡推廣",
+          "en": "Cultural & Coffee Showcase"
+        },
+        {
+          "zh": "獎學金與學術交流",
+          "en": "Scholarships & Academic Exchange"
+        }
+      ]
+    },
+    "tagline": {
+      "zh": "中美洲馬雅古文明心臟，與中華民國邦誼跨越九十載的堅實盟邦。",
+      "en": "Heart of the ancient Maya civilization and a steadfast Central American ally for over nine decades."
+    },
+    "summary": {
+      "zh": "瓜地馬拉坐擁壯麗的火山群峰、蒂卡爾馬雅古城與享譽全球的高地精品咖啡。自 1933 年正式建交以來，臺瓜兩國在自由貿易、農業技術、公共衛生與高等教育領域持續深化合作，是中華民國在中美洲歷史最悠久的友邦之一。",
+      "en": "Home to dramatic volcanoes, the ancient Maya city of Tikal, and world-renowned highland coffee, Guatemala established formal diplomatic relations with the R.O.C. in 1933. Today, Taiwan and Guatemala maintain vibrant ties across free trade, agricultural tech, public health, and higher education."
+    },
+    "tags": [
+      {
+        "zh": "馬雅古文明",
+        "en": "Maya Heritage"
+      },
+      {
+        "zh": "精品咖啡",
+        "en": "Specialty Coffee"
+      },
+      {
+        "zh": "臺瓜 FTA",
+        "en": "Taiwan-Guatemala FTA"
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1551377047-17defc48e143?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "蒂卡爾國家公園馬雅古城神殿遺跡",
+          "en": "Ancient Mayan Temple Ruins of Tikal National Park"
+        },
+        "location": {
+          "zh": "貝登省蒂卡爾",
+          "en": "Tikal, Petén"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1769565979248-3fd0135049c1?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "晨霧中矗立於熱帶雨林樹冠上的馬雅金字塔",
+          "en": "Mayan Pyramid Rising Above Rainforest Mist at Sunrise"
+        },
+        "location": {
+          "zh": "瓜地馬拉北部雨林",
+          "en": "Northern Rainforest, Guatemala"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1638069829192-4eb5bf7a9e09?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "安地瓜古城彩色殖民建築與壯麗火山背景",
+          "en": "Antigua Guatemala Colonial Architecture & Volcano Backdrop"
+        },
+        "location": {
+          "zh": "安地瓜古城",
+          "en": "Antigua Guatemala"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "中美洲地峽西北部，北鄰墨西哥、東接貝里斯與宏都拉斯，雙臨太平洋與加勒比海",
+          "en": "Northwestern Central America, bordering Mexico, Belize, Honduras, and El Salvador with dual ocean coasts"
+        },
+        "area": {
+          "zh": "108,889 平方公里（約臺灣 3 倍大）",
+          "en": "108,889 km² (~3x size of Taiwan)"
+        },
+        "climate": {
+          "zh": "低地屬熱帶氣候，中部火山高地終年涼爽宜人，素有「永恆之春的國度」美譽",
+          "en": "Tropical lowlands and spring-like central highlands, nicknamed the 'Land of Eternal Spring'"
+        },
+        "capital": {
+          "zh": "瓜地馬拉市",
+          "en": "Guatemala City"
+        }
+      },
+      "demographics": {
+        "population": {
+          "zh": "約 1,800 萬人",
+          "en": "Approx. 18.0 Million"
+        },
+        "ethnicGroups": {
+          "zh": "麥士蒂索人／拉迪諾人（約 56%）、馬雅原住民族群（約 41.7%）、辛卡與加里富納族",
+          "en": "Mestizo / Ladino (~56%), Maya Indigenous Peoples (~41.7%), Xinka & Garifuna"
+        },
+        "officialLanguages": {
+          "zh": "西班牙語（官方語言），並認定 22 種馬雅語及加里富納語、辛卡語為國語",
+          "en": "Spanish (official), alongside 22 recognized Mayan languages, Garifuna & Xinka"
+        }
+      },
+      "economy": {
+        "gdp": {
+          "zh": "約 1,040 億美元（中美洲最大經濟體）",
+          "en": "Approx. US$104 Billion (Largest economy in Central America)"
+        },
+        "mainIndustries": {
+          "zh": "精品咖啡、豆蔻、蔗糖、紡織成衣、食品加工與生態觀光",
+          "en": "Specialty coffee, cardamom, sugar, textiles & apparel, agro-processing, and eco-tourism"
+        },
+        "currency": {
+          "zh": "瓜地馬拉格查爾 (GTQ)",
+          "en": "Guatemalan Quetzal (GTQ)"
+        },
+        "taiwanTradeHighlight": {
+          "zh": "雙方自 2006 年實施臺瓜自由貿易協定（FTA），瓜國高地咖啡、夏威夷豆與白蝦深受臺灣市場青睞，近年更攜手探索半導體人才培訓與供應鏈合作",
+          "en": "Bound by the Taiwan-Guatemala FTA since 2006; Guatemala is a top source of specialty coffee and sugar for Taiwan, while expanding tech and semiconductor training ties"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "安地瓜聖週（Semana Santa）彩色木屑花毯遊行、亡靈節巨型風箏節（Sumpango）",
+          "en": "Antigua Semana Santa (Easter sawdust-carpet processions) & Sumpango Giant Kite Festival"
+        },
+        "cuisine": {
+          "zh": "國菜燉肉 Pepián、玉米粽 Tamales、烤芭蕉與單品火山咖啡",
+          "en": "Pepián (national spiced stew), Tamales, Kak'ik turkey soup, and single-origin highland coffee"
+        },
+        "worldHeritage": {
+          "zh": "蒂卡爾國家公園、安地瓜古城、基里瓜考古公園、塔卡利克阿巴赫遺址（共 4 處）",
+          "en": "4 UNESCO Sites: Tikal National Park, Antigua Guatemala, Quiriguá, and Tak'alik Ab'aj"
+        },
+        "funFact": {
+          "zh": "國鳥「鳳尾綠咬鵑（Quetzal）」象徵自由，貨幣單位亦以之命名；馬雅傳統織布藝術的鮮豔幾何圖紋延續千年",
+          "en": "Its national currency shares its name with the resplendent Quetzal bird—symbol of freedom—and traditional Mayan backstrap-loom textiles carry millennia of coded history"
+        }
+      }
+    },
+    "envoy": {
+      "title": {
+        "zh": "特命全權大使",
+        "en": "Ambassador Extraordinary and Plenipotentiary"
+      },
+      "name": {
+        "zh": "艾斯皮諾薩（路易斯·勞爾·艾斯提維茲）",
+        "en": "H.E. Luis Raúl Estévez López"
+      },
+      "initials": "LE",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 1 月向賴清德總統呈遞到任國書",
+        "en": "Presented credentials to President Lai Ching-te in Jan 2025"
+      },
+      "education": {
+        "zh": "國際關係與法學專業背景（資深職業外交官，逾 32 年外交歷練）",
+        "en": "International Relations & Law Background (Veteran Career Diplomat with 32+ Years of Service)"
+      },
+      "careerTimeline": [
+        {
+          "period": "1992–2010s",
+          "role": {
+            "zh": "瓜地馬拉外交部資深職業外交官，歷練多邊外交與雙邊事務司處",
+            "en": "Senior Career Diplomat at the Ministry of Foreign Affairs of Guatemala"
+          }
+        },
+        {
+          "period": "2010s–2020s",
+          "role": {
+            "zh": "瓜地馬拉駐美洲國家組織（OAS）常任代表",
+            "en": "Permanent Representative of Guatemala to the Organization of American States (OAS)"
+          }
+        },
+        {
+          "period": "2020s",
+          "role": {
+            "zh": "瓜地馬拉駐海牙國際法院（ICJ）常任代表",
+            "en": "Permanent Representative of Guatemala to the International Court of Justice (ICJ)"
+          }
+        },
+        {
+          "period": "2025–現今",
+          "role": {
+            "zh": "獲阿雷瓦洛總統任命為駐中華民國（臺灣）特命全權大使，推動經貿、資安與半導體合作",
+            "en": "Appointed Ambassador to the R.O.C. (Taiwan) under President Arévalo, advancing trade, cybersecurity & tech ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "palau",
+    "isoCode": "PW",
+    "name": {
+      "zh": "帛琉",
+      "en": "Palau"
+    },
+    "officialName": {
+      "zh": "帛琉共和國",
+      "en": "Republic of Palau"
+    },
+    "region": {
+      "id": "asia-pacific",
+      "zh": "亞太",
+      "en": "Asia-Pacific"
+    },
+    "flagColors": [
+      "#0099FF",
+      "#FFE600",
+      "#0284C7"
+    ],
+    "diplomaticStatus": {
+      "type": "ally",
+      "label": {
+        "zh": "正式邦交國",
+        "en": "Formal Diplomatic Ally"
+      },
+      "establishedYear": 1999,
+      "establishedDate": "1999-12-29",
+      "missionName": {
+        "zh": "帛琉共和國駐華大使館",
+        "en": "Embassy of the Republic of Palau in the R.O.C. (Taiwan)"
+      },
+      "address": {
+        "zh": "臺北市士林區天母西路 62 巷 9-1 號 5 樓",
+        "en": "5F, No. 9-1, Lane 62, Tianmu W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2876-5471",
+      "website": "https://www.palaugov.pw",
+      "services": [
+        {
+          "zh": "觀光與入境資訊",
+          "en": "Tourism & Entry Guidance"
+        },
+        {
+          "zh": "海洋保育交流",
+          "en": "Ocean Conservation Exchange"
+        },
+        {
+          "zh": "醫療轉診協調",
+          "en": "Medical Referral Coordination"
+        },
+        {
+          "zh": "留臺學生與僑務",
+          "en": "Student & Diaspora Support"
+        }
+      ]
+    },
+    "tagline": {
+      "zh": "西太平洋上的彩虹海洋國度，與臺灣攜手守護珊瑚礁與永續藍色經濟。",
+      "en": "Rainbow marine nation in the Western Pacific partnering with Taiwan on coral conservation and sustainable tourism."
+    },
+    "summary": {
+      "zh": "帛琉以聯合國世界遺產「洛克群島」及全球首創入境簽署《帛琉誓詞》聞名於世。自 1999 年建交以來，臺灣與帛琉同為南島海洋民主夥伴，在直航觀光、遠距智慧醫療、農業技術團及海洋保護領域情誼深厚。",
+      "en": "Celebrated for the UNESCO-listed Rock Islands and the pioneering Palau Pledge eco-oath, Palau established diplomatic ties with Taiwan in 1999. The two maritime democracies collaborate closely on direct air links, smart healthcare, aquaculture, and ocean stewardship."
+    },
+    "tags": [
+      {
+        "zh": "洛克群島",
+        "en": "Rock Islands"
+      },
+      {
+        "zh": "海洋保育",
+        "en": "Ocean Stewardship"
+      },
+      {
+        "zh": "直航觀光",
+        "en": "Direct Flights"
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1714120726489-e774f8cb02e2?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "帛琉碧藍海域與翡翠礁岩群島景致",
+          "en": "Turquoise Lagoons and Emerald Limestone Islands of Palau"
+        },
+        "location": {
+          "zh": "洛克群島瀉湖",
+          "en": "Rock Islands Lagoon"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1650754621317-2646d1695edb?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "鳥瞰西太平洋珊瑚礁與環礁秘境",
+          "en": "Aerial View of Western Pacific Coral Reefs and Atolls"
+        },
+        "location": {
+          "zh": "帛琉外海環礁",
+          "en": "Palau Barrier Reef"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1541936879-c80db20ab951?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "純淨海洋與世界級潛水珊瑚生態天堂",
+          "en": "Pristine Marine Biodiversity and World-Class Coral Sanctuary"
+        },
+        "location": {
+          "zh": "太平洋潛水保護區",
+          "en": "Palau Marine Sanctuary"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "西太平洋密克羅尼西亞群島最西端，距臺灣東南約 2,300 公里（直飛約 4 小時）",
+          "en": "Westernmost edge of Micronesia in the Western Pacific, ~4 hours direct flight from Taipei"
+        },
+        "area": {
+          "zh": "459 平方公里（由 300 餘座珊瑚礁與火山島組成）",
+          "en": "459 km² (Across 340+ coral & volcanic islands)"
+        },
+        "climate": {
+          "zh": "熱帶海洋性氣候，年均溫約 28°C，全年適合浮潛與生態旅遊",
+          "en": "Tropical maritime climate averaging 28°C year-round with warm turquoise waters"
+        },
+        "capital": {
+          "zh": "恩吉魯穆德（位於巴貝圖阿普島；最大城與門戶為科羅爾）",
+          "en": "Ngerulmud (Gateway & commercial hub: Koror)"
+        }
+      },
+      "demographics": {
+        "population": {
+          "zh": "約 18,000 人",
+          "en": "Approx. 18,000"
+        },
+        "ethnicGroups": {
+          "zh": "帛琉原住民（密克羅尼西亞／南島族群約 73%）、菲律賓裔與其他亞太社群",
+          "en": "Palauan Micronesians (~73%), Filipino & other Asia-Pacific communities"
+        },
+        "officialLanguages": {
+          "zh": "帛琉語、英語（部分州另有日語官方地位歷史淵源）",
+          "en": "Palauan & English (with Japanese also recognized in Angaur State)"
+        }
+      },
+      "economy": {
+        "gdp": {
+          "zh": "約 2.8 億美元",
+          "en": "Approx. US$280 Million"
+        },
+        "mainIndustries": {
+          "zh": "高端生態潛水觀光、永續漁業、水產養殖與小型工藝品",
+          "en": "High-value eco-tourism & diving, sustainable fisheries, aquaculture, and local crafts"
+        },
+        "currency": {
+          "zh": "美元 (USD)",
+          "en": "United States Dollar (USD)"
+        },
+        "taiwanTradeHighlight": {
+          "zh": "臺北至科羅爾直飛航線緊密連結觀光與商務，雙方合作涵蓋臺帛遠距智慧醫療、太陽光電微電網與蔬果漁業技術團",
+          "en": "Direct Taipei–Koror flights anchor tourism and medical referrals; Taiwan also supports solar microgrids, smart healthcare, and agro-aquaculture missions"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "國慶日（10 月 1 日）、傳統木雕故事板藝術節與獨木舟文化慶典",
+          "en": "Palau Independence Day (Oct 1), Traditional Storyboard Carving & Outrigger Canoe Festivals"
+        },
+        "cuisine": {
+          "zh": "芋頭料理（Taro）、炭烤現撈海魚、椰漿海鮮湯與熱帶麵包果",
+          "en": "Steamed taro, freshly grilled reef fish, coconut-milk seafood soup, and breadfruit"
+        },
+        "worldHeritage": {
+          "zh": "洛克群島南部瀉湖（複合世界遺產，涵蓋水母湖與獨特石灰岩蘑菇島群）",
+          "en": "Rock Islands Southern Lagoon (UNESCO Mixed Heritage Site, famed for Jellyfish Lake)"
+        },
+        "funFact": {
+          "zh": "帛琉為傳統母系社會，並於 2009 年設立全球首座全國性鯊魚保護區；每位旅客入境護照皆須蓋章簽署保護海洋的《帛琉誓詞》",
+          "en": "Palau follows a traditional matrilineal society, created the world's first nationwide shark sanctuary (2009), and stamps every visitor's passport with the eco-conservation Palau Pledge"
+        }
+      }
+    },
+    "envoy": {
+      "title": {
+        "zh": "特命全權大使",
+        "en": "Ambassador Extraordinary and Plenipotentiary"
+      },
+      "name": {
+        "zh": "歐儒萬（大衛·亞當斯·歐儒萬）",
+        "en": "H.E. David Adams Orrukem"
+      },
+      "initials": "DO",
+      "photoUrl": null,
+      "arrivalYear": 2022,
+      "arrivalDetail": {
+        "zh": "2022 年 10 月向蔡英文總統呈遞到任國書",
+        "en": "Presented credentials to President Tsai Ing-wen in Oct 2022"
+      },
+      "education": {
+        "zh": "教育與公共行政專業背景，長期深耕永續觀光課程與環境治理",
+        "en": "Education & Public Administration Background, specializing in sustainable tourism & environmental compliance"
+      },
+      "careerTimeline": [
+        {
+          "period": "早期駐外",
+          "role": {
+            "zh": "帛琉駐美國華府大使館一等秘書兼代辦，累積雙邊外交實務經驗",
+            "en": "First Secretary & Chargé d'Affaires, Embassy of Palau in Washington, D.C."
+          }
+        },
+        {
+          "period": "海洋治理",
+          "role": {
+            "zh": "帛琉海洋資源局資深官員，參與海洋保護與漁業資源管理",
+            "en": "Senior Official, Bureau of Marine Resources of the Republic of Palau"
+          }
+        },
+        {
+          "period": "永續觀光",
+          "role": {
+            "zh": "帛琉觀光局資深合規專家，主導「Green Boots」環境永續觀光計畫",
+            "en": "Senior Compliance Specialist, Bureau of Tourism (leading the 'Green Boots' sustainable tourism initiative)"
+          }
+        },
+        {
+          "period": "2022–現今",
+          "role": {
+            "zh": "帛琉共和國第三任駐華特命全權大使，推動臺帛直航觀光、公衛與高教獎學金合作",
+            "en": "3rd Ambassador of Palau to Taiwan, expanding direct tourism, medical cooperation & education exchanges"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "eswatini",
+    "isoCode": "SZ",
+    "name": {
+      "zh": "史瓦帝尼",
+      "en": "Eswatini"
+    },
+    "officialName": {
+      "zh": "史瓦帝尼王國",
+      "en": "Kingdom of Eswatini"
+    },
+    "region": {
+      "id": "africa",
+      "zh": "非洲",
+      "en": "Africa"
+    },
+    "flagColors": [
+      "#3E5EB9",
+      "#FFD900",
+      "#B10C0C"
+    ],
+    "diplomaticStatus": {
+      "type": "ally",
+      "label": {
+        "zh": "正式邦交國",
+        "en": "Formal Diplomatic Ally"
+      },
+      "establishedYear": 1968,
+      "establishedDate": "1968-09-06",
+      "missionName": {
+        "zh": "史瓦帝尼王國駐華大使館",
+        "en": "Embassy of the Kingdom of Eswatini in the R.O.C. (Taiwan)"
+      },
+      "address": {
+        "zh": "臺北市士林區天母西路 62 巷 9-1 號 10 樓",
+        "en": "10F, No. 9-1, Lane 62, Tianmu W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2872-5934",
+      "website": "https://www.gov.sz",
+      "services": [
+        {
+          "zh": "領事與簽證服務",
+          "en": "Consular & Visa Services"
+        },
+        {
+          "zh": "臺史經貿投資推廣",
+          "en": "Taiwan-Eswatini Trade & Investment"
+        },
+        {
+          "zh": "農醫合作協調",
+          "en": "Medical & Agro-Tech Coordination"
+        },
+        {
+          "zh": "留臺學生事務",
+          "en": "Swazi Student Support in Taiwan"
+        }
+      ]
+    },
+    "tagline": {
+      "zh": "自 1968 年獨立日即與我建交的非洲堅實友邦，共享經貿、醫衛與青年培力情誼。",
+      "en": "Taiwan's steadfast African ally since its 1968 Independence Day, bound by trade, healthcare, and youth ties."
+    },
+    "summary": {
+      "zh": "史瓦帝尼王國位於南部非洲高原與草原交會地帶，以壯麗山谷、野生動物保育區及深厚傳統文化著稱。自 1968 年 9 月 6 日建交近一甲子以來，臺史在醫療團、鄉村電氣化、農業技術及《經濟合作協定》成果豐碩。",
+      "en": "Nestled in Southern Africa's scenic highlands and wildlife reserves, the Kingdom of Eswatini established ties with Taiwan on the very day of its independence in 1968. Nearly six decades on, both nations thrive through the Economic Cooperation Agreement, medical missions, rural electrification, and agro-tech."
+    },
+    "tags": [
+      {
+        "zh": "獨立日建交友邦",
+        "en": "1968 Independence Ally"
+      },
+      {
+        "zh": "臺史 ECA",
+        "en": "Taiwan-Eswatini ECA"
+      },
+      {
+        "zh": "野生動物保育",
+        "en": "Wildlife Reserves"
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1759214584320-a8c55999f252?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "南部非洲高地山巒與草原壯闊視野",
+          "en": "Southern African Highveld Mountains and Scenic Valleys"
+        },
+        "location": {
+          "zh": "史瓦帝尼高地",
+          "en": "Eswatini Highveld"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1513699227473-7ae8d4545d4e?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "皇家保護區內白犀牛與非洲象等珍稀野生動物",
+          "en": "Wildlife Sanctuary Featuring Rhinos and Elephants"
+        },
+        "location": {
+          "zh": "皇家野生動物保護區",
+          "en": "Royal Wildlife Reserves"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1780922648882-12bd52022314?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "非洲原野暮色與自然生態保護地風光",
+          "en": "Savanna Horizon and Highland Nature Reserves"
+        },
+        "location": {
+          "zh": "史瓦帝尼低地草原",
+          "en": "Eswatini Lowveld"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "非洲南部內陸王國，西、北、南三面與南非接壤，東鄰莫三比克",
+          "en": "Landlocked kingdom in Southern Africa bordered by South Africa and Mozambique"
+        },
+        "area": {
+          "zh": "17,364 平方公里（約臺灣面積一半）",
+          "en": "17,364 km² (~half the size of Taiwan)"
+        },
+        "climate": {
+          "zh": "隨海拔高度呈多元氣候，西部高地涼爽多霧，東部低地溫暖乾燥",
+          "en": "Varied subtropical climate from cool misty western highlands to warm lowveld savannas"
+        },
+        "capital": {
+          "zh": "墨巴本（行政首都）／洛班巴（王室與立法首都）",
+          "en": "Mbabane (Administrative) / Lobamba (Royal & Legislative)"
+        }
+      },
+      "demographics": {
+        "population": {
+          "zh": "約 122 萬人",
+          "en": "Approx. 1.22 Million"
+        },
+        "ethnicGroups": {
+          "zh": "史瓦濟族為主體（逾 84%），另有祖魯族及少數歐亞裔社群",
+          "en": "Predominantly Swazi (>84%), alongside Zulu and small European/Asian communities"
+        },
+        "officialLanguages": {
+          "zh": "史瓦濟語（siSwati）、英語（政府與商務通用）",
+          "en": "siSwati (Swazi) & English (official in government and business)"
+        }
+      },
+      "economy": {
+        "gdp": {
+          "zh": "約 49 億美元",
+          "en": "Approx. US$4.9 Billion"
+        },
+        "mainIndustries": {
+          "zh": "蔗糖與飲料濃縮液製造、林業木漿、紡織成衣、農業與生態觀光",
+          "en": "Sugar & beverage concentrates, forestry & pulp, textiles, agriculture, and safari tourism"
+        },
+        "currency": {
+          "zh": "史瓦帝尼里蘭吉尼 (SZL，與南非蘭特 1:1 掛鉤)",
+          "en": "Swazi Lilangeni (SZL, pegged 1:1 to South African Rand)"
+        },
+        "taiwanTradeHighlight": {
+          "zh": "臺史簽署《經濟合作協定》（ECA），臺灣長期派遣醫療團與農技團，並協助史國完成超過 80% 鄉村電氣化及推動 AI 與青年職訓計畫",
+          "en": "Guided by the Taiwan-Eswatini ECA, Taiwan operates medical and agro-tech missions, supported >80% rural electrification, and partners on AI and vocational training"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "蘆葦節（Umhlanga Reed Dance）與豐年祭（Incwala）——非洲最具代表性的傳統慶典",
+          "en": "Umhlanga (Annual Reed Dance) & Incwala (First Fruits Royal Ceremony)"
+        },
+        "cuisine": {
+          "zh": "玉米糊主食 Sishwala、慢燉牛肉與南部非洲炭火烤肉（Braai）",
+          "en": "Sishwala (thick maize porridge), slow-cooked beef stew, and Southern African Braai grill"
+        },
+        "worldHeritage": {
+          "zh": "恩格溫亞古礦場（Ngwenya Mine，世界已知最古老赤鐵礦開採遺址）與巨岩西貝貝（Sibebe Rock）",
+          "en": "Ngwenya Mine (world's oldest known iron-ore mine, ~43,000 yrs old) & Sibebe Granite Dome"
+        },
+        "funFact": {
+          "zh": "2018 年國王恩史瓦帝三世宣布將國名由 Swaziland 正式正名為 Eswatini（「史瓦濟人之地」），也是臺灣在非洲唯一的正式邦交國",
+          "en": "Renamed from Swaziland to Eswatini ('Land of the Swazis') in 2018; it has maintained unbroken diplomatic ties with Taiwan since its Independence Day in 1968"
+        }
+      }
+    },
+    "envoy": {
+      "title": {
+        "zh": "特命全權大使",
+        "en": "Ambassador Extraordinary and Plenipotentiary"
+      },
+      "name": {
+        "zh": "庫涅內（偉林·辛菲韋·庫涅內）",
+        "en": "H.E. Vulindlela Simphiwe Kunene"
+      },
+      "initials": "VK",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 10 月向賴清德總統呈遞到任國書",
+        "en": "Presented credentials to President Lai Ching-te in Oct 2026"
+      },
+      "education": {
+        "zh": "法律事務、社會政治分析與國際外交專業背景",
+        "en": "Legal Affairs, Socio-Political Analysis & International Diplomacy"
+      },
+      "careerTimeline": [
+        {
+          "period": "2009",
+          "role": {
+            "zh": "進入史瓦帝尼公務體系，擔任前外交部長參事及助理社會政治分析師",
+            "en": "Entered civil service as Private Secretary to the Foreign Minister & Assistant Socio-Political Analyst"
+          }
+        },
+        {
+          "period": "駐外與多邊",
+          "role": {
+            "zh": "派駐南非普利托利亞並赴紐約參與聯合國大會多邊外交事務",
+            "en": "Posted to Pretoria, South Africa and served as delegate to the UN General Assembly in New York"
+          }
+        },
+        {
+          "period": "聯合國職務",
+          "role": {
+            "zh": "擔任史瓦帝尼常駐聯合國代表團法律事務一等秘書",
+            "en": "First Secretary for Legal Affairs, Permanent Mission of Eswatini to the United Nations"
+          }
+        },
+        {
+          "period": "駐臺前–2026.10",
+          "role": {
+            "zh": "升任史瓦帝尼外交暨國際合作部政治事務次長，2026 年 10 月履新駐華特命全權大使",
+            "en": "Under Secretary for Political Affairs (MFA), before assuming office as Ambassador to Taiwan in Oct 2026"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "holy-see",
+    "isoCode": "VA",
+    "name": {
+      "zh": "教廷（梵蒂岡）",
+      "en": "Holy See (Vatican City)"
+    },
+    "officialName": {
+      "zh": "教廷（梵蒂岡城國）",
+      "en": "The Holy See (Vatican City State)"
+    },
+    "region": {
+      "id": "europe",
+      "zh": "歐洲",
+      "en": "Europe"
+    },
+    "flagColors": [
+      "#FFE000",
+      "#FFFFFF",
+      "#B91C1C"
+    ],
+    "diplomaticStatus": {
+      "type": "ally",
+      "label": {
+        "zh": "正式邦交國",
+        "en": "Formal Diplomatic Ally"
+      },
+      "establishedYear": 1942,
+      "establishedDate": "1942-07-23",
+      "missionName": {
+        "zh": "教廷駐華大使館",
+        "en": "Apostolic Nunciature to China (Taipei)"
+      },
+      "address": {
+        "zh": "臺北市大安區和平東路二段 265 巷 7-1 號",
+        "en": "No. 7-1, Lane 265, Sec. 2, Heping E. Rd., Da'an Dist., Taipei"
+      },
+      "phone": "(02) 2700-6900",
+      "website": "https://www.vatican.va",
+      "services": [
+        {
+          "zh": "臺梵宗教與和平對話",
+          "en": "Interfaith & Peace Dialogue"
+        },
+        {
+          "zh": "人道慈善合作",
+          "en": "Humanitarian & Charity Outreach"
+        },
+        {
+          "zh": "文化藝術展覽交流",
+          "en": "Vatican Art & Cultural Exhibitions"
+        },
+        {
+          "zh": "天主教教育與教務聯繫",
+          "en": "Catholic Education & Church Liaison"
+        }
+      ]
+    },
+    "tagline": {
+      "zh": "中華民國在歐洲的重要精神友邦，與臺灣共享宗教自由、人道關懷與和平價值。",
+      "en": "Taiwan's European diplomatic ally united by religious freedom, humanitarian service, and global peace."
+    },
+    "summary": {
+      "zh": "教廷是全球天主教會的核心領導機構，也是中華民國自 1942 年建交至今在歐洲唯一的正式邦交國。臺梵雙方長期在國際人道救援、跨宗教對話、醫療慈善及故宮與梵蒂岡文物特展等領域展開深度合作。",
+      "en": "As the sovereign central governing body of the Catholic Church and Taiwan's European diplomatic ally since 1942, the Holy See collaborates closely with Taiwan on global humanitarian relief, interfaith dialogue, healthcare charity, and landmark cultural exhibitions."
+    },
+    "tags": [
+      {
+        "zh": "歐洲唯一邦交國",
+        "en": "European Diplomatic Ally"
+      },
+      {
+        "zh": "人道與和平",
+        "en": "Humanitarian Aid"
+      },
+      {
+        "zh": "全境世界遺產",
+        "en": "UNESCO City-State"
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1610655769765-be8a0dd9627a?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "聖伯多祿大殿宏偉圓頂與廣場全景",
+          "en": "Grand Dome and Facade of St. Peter's Basilica"
+        },
+        "location": {
+          "zh": "梵蒂岡聖伯多祿大殿",
+          "en": "St. Peter's Basilica, Vatican City"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1791389493055-e1022c8f3ee0?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "金色晨昏俯瞰聖伯多祿廣場與梵蒂岡城全景",
+          "en": "Golden Hour Aerial View of St. Peter's Square and Vatican City"
+        },
+        "location": {
+          "zh": "聖伯多祿廣場",
+          "en": "St. Peter's Square"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1546530967-21531b891dd4?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "貝尼尼柱廊頂端的聖人雕像群",
+          "en": "Statues Atop Bernini's Colonnade at St. Peter's Square"
+        },
+        "location": {
+          "zh": "梵蒂岡柱廊",
+          "en": "Bernini Colonnade"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "南歐義大利首都羅馬市西北側台伯河右岸的城中國（內陸飛地）",
+          "en": "Independent enclave walled within northwest Rome, Italy, near the Tiber River"
+        },
+        "area": {
+          "zh": "0.44 平方公里（全球領土面積與人口最小的主權國家）",
+          "en": "0.44 km² (World's smallest sovereign state)"
+        },
+        "climate": {
+          "zh": "地中海型氣候，夏季陽光充沛乾燥，冬季溫和濕潤",
+          "en": "Mediterranean climate with warm sunny summers and mild winters"
+        },
+        "capital": {
+          "zh": "梵蒂岡城",
+          "en": "Vatican City"
+        }
+      },
+      "demographics": {
+        "population": {
+          "zh": "常住人口約 800 人",
+          "en": "Approx. 800 Residents"
+        },
+        "ethnicGroups": {
+          "zh": "來自世界各地的神職人員、修女、宗座瑞士近衛隊成員及教廷駐外文職人員",
+          "en": "International clergy, religious orders, Pontifical Swiss Guard & lay Vatican officials"
+        },
+        "officialLanguages": {
+          "zh": "義大利語（日常通用）、拉丁語（教廷正式公文與禮儀）",
+          "en": "Italian (working language) & Latin (official ecclesiastical documents)"
+        }
+      },
+      "economy": {
+        "gdp": {
+          "zh": "非商業導向教會財政體系（年預算約 8–10 億歐元規模）",
+          "en": "Unique non-commercial Holy See economy (~€800M–1B annual budget)"
+        },
+        "mainIndustries": {
+          "zh": "梵蒂岡博物館門票、郵票硬幣發行、宗教出版與全球信眾慈善奉獻",
+          "en": "Vatican Museums, numismatics & philately, publishing, and global charitable contributions"
+        },
+        "currency": {
+          "zh": "歐元 (EUR，亦鑄有梵蒂岡專屬版面硬幣)",
+          "en": "Euro (EUR, including Vatican-minted coins)"
+        },
+        "taiwanTradeHighlight": {
+          "zh": "雖非傳統貿易夥伴，但臺灣與教廷長期在急難人道援助、天主教大學學術合作及故宮與梵蒂岡跨國文物大展保持高度交流",
+          "en": "Cooperation centers on global humanitarian relief, Catholic university exchanges, interfaith peace forums, and joint Vatican–National Palace Museum exhibitions"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "復活節與聖誕節「致全城與全球」（Urbi et Orbi）宗座降福大典",
+          "en": "Easter & Christmas 'Urbi et Orbi' Papal Blessings from St. Peter's Balcony"
+        },
+        "cuisine": {
+          "zh": "承襲羅馬與義大利傳統飲食文化，涵蓋義式濃縮咖啡、義麵與烘焙點心",
+          "en": "Rooted in classic Roman & Italian culinary traditions, espresso, pasta & pastries"
+        },
+        "worldHeritage": {
+          "zh": "全境整體獲登錄為聯合國世界文化遺產（包含聖伯多祿大殿、西斯汀禮拜堂與梵蒂岡博物館）",
+          "en": "The entire city-state is a UNESCO World Heritage Site (St. Peter's, Sistine Chapel & Vatican Museums)"
+        },
+        "funFact": {
+          "zh": "擁有成立於 1506 年、全球歷史最悠久的現役常設軍隊「宗座瑞士近衛隊」，並擁有獨立的鐵路支線與天文台",
+          "en": "Protected since 1506 by the Pontifical Swiss Guard—the world's oldest continuously active military corps—and operates its own post office, radio, and astronomical observatory"
+        }
+      }
+    },
+    "envoy": {
+      "title": {
+        "zh": "教廷駐華大使館代辦",
+        "en": "Chargé d'Affaires ad interim"
+      },
+      "name": {
+        "zh": "馬德範蒙席",
+        "en": "Msgr. Stefano Mazzotti"
+      },
+      "initials": "SM",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Stefano_Mazzotti_20240521.jpg",
+      "arrivalYear": 2022,
+      "arrivalDetail": {
+        "zh": "2022 年 7 月獲教廷任命出任駐華大使館代辦",
+        "en": "Appointed Chargé d'Affaires a.i. of the Apostolic Nunciature in Jul 2022"
+      },
+      "education": {
+        "zh": "天主教神學、教會法與宗座外交訓練背景（1966 年生於義大利法恩扎）",
+        "en": "Catholic Theology, Canon Law & Pontifical Diplomatic Formation (Born 1966 in Faenza, Italy)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2001",
+          "role": {
+            "zh": "於義大利特爾尼-納爾尼-阿梅利亞教區晉鐸為天主教神父",
+            "en": "Ordained Catholic Priest for the Diocese of Terni-Narni-Amelia, Italy"
+          }
+        },
+        {
+          "period": "2010",
+          "role": {
+            "zh": "獲教廷頒授「教宗隨侍司鐸」榮銜，派駐多國宗座使館歷練外交職務",
+            "en": "Appointed Chaplain of His Holiness and served across Vatican diplomatic missions"
+          }
+        },
+        {
+          "period": "2020",
+          "role": {
+            "zh": "獲教宗擢升為「教宗名譽教長（蒙席）」榮銜",
+            "en": "Elevated to Prelate of Honour of His Holiness (Monsignor)"
+          }
+        },
+        {
+          "period": "2022–現今",
+          "role": {
+            "zh": "擔任教廷駐華大使館代辦，代表教廷參與國家慶典並推動臺梵文化與慈善交流",
+            "en": "Head of Mission (Chargé d'Affaires a.i.) in Taipei, fostering Taiwan-Holy See interfaith & cultural ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "japan",
+    "isoCode": "JP",
+    "name": {
+      "zh": "日本",
+      "en": "Japan"
+    },
+    "officialName": {
+      "zh": "日本國",
+      "en": "Japan"
+    },
+    "region": {
+      "id": "asia-pacific",
+      "zh": "亞太",
+      "en": "Asia-Pacific"
+    },
+    "flagColors": [
+      "#FFFFFF",
+      "#BC002D",
+      "#121212"
+    ],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": {
+        "zh": "在臺設立外交／代表機構",
+        "en": "Representative Office in Taiwan"
+      },
+      "establishedYear": 1972,
+      "establishedDate": "1972-12-01",
+      "missionName": {
+        "zh": "日本台灣交流協會臺北事務所",
+        "en": "Japan-Taiwan Exchange Association, Taipei Office"
+      },
+      "address": {
+        "zh": "臺北市松山區慶城街 28 號通泰商業大樓",
+        "en": "28 Qingcheng St., Songshan Dist., Taipei"
+      },
+      "phone": "(02) 2713-8000",
+      "website": "https://www.koryu.or.jp/tw/",
+      "services": [
+        {
+          "zh": "赴日簽證與打工度假",
+          "en": "Visas & Working Holiday"
+        },
+        {
+          "zh": "日臺經貿產業媒合",
+          "en": "Japan-Taiwan Trade & Industry"
+        },
+        {
+          "zh": "文化藝術與日語推廣",
+          "en": "Culture, Arts & Language"
+        },
+        {
+          "zh": "旅臺日僑領務服務",
+          "en": "Consular Care for Japanese Nationals"
+        }
+      ]
+    },
+    "tagline": {
+      "zh": "共享海島記憶與「善的循環」情誼的緊密鄰邦，半導體與文化旅遊往來極為熱絡。",
+      "en": "Close maritime neighbor bound by mutual disaster aid, deep cultural affinity, and semiconductor cooperation."
+    },
+    "summary": {
+      "zh": "臺灣與日本透過「日本台灣交流協會」維繫緊密實質關係。從災害發生時的跨海馳援、觀光與地方城市互訪，到半導體設備材料與先進晶圓製造的戰略聯盟，臺日民間信任與經貿合作堪稱典範。",
+      "en": "Through the Japan-Taiwan Exchange Association, Taiwan and Japan maintain extraordinarily close ties spanning disaster solidarity, record two-way tourism, over 100 sister-city partnerships, and a vital semiconductor supply-chain alliance."
+    },
+    "tags": [
+      {
+        "zh": "半導體供應鏈",
+        "en": "Semiconductor Hub"
+      },
+      {
+        "zh": "善的循環",
+        "en": "Disaster Solidarity"
+      },
+      {
+        "zh": "觀光與文化",
+        "en": "Tourism & Culture"
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "京都古都傳統木造街景與八坂五重塔風貌",
+          "en": "Traditional Pagoda and Historic Wooden Streets of Kyoto"
+        },
+        "location": {
+          "zh": "京都市東山區",
+          "en": "Higashiyama, Kyoto"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "清水寺與京都秋楓層林盡染的古城全景",
+          "en": "Panoramic Autumn Foliage View of Kiyomizu-dera, Kyoto"
+        },
+        "location": {
+          "zh": "京都清水寺",
+          "en": "Kiyomizu-dera, Kyoto"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "日本山林與四季更迭的自然文化意境",
+          "en": "Serene Japanese Landscapes and Seasonal Heritage"
+        },
+        "location": {
+          "zh": "日本自然景區",
+          "en": "Scenic Japan"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "東亞太平洋西岸弧狀群島國，緊鄰臺灣東北方海上交通要道",
+          "en": "East Asian archipelago stretching along the Pacific Rim northeast of Taiwan"
+        },
+        "area": {
+          "zh": "377,975 平方公里（由北海道、本州、四國、九州等 14,000 餘座島嶼組成）",
+          "en": "377,975 km² (Main islands: Hokkaido, Honshu, Shikoku, Kyushu)"
+        },
+        "climate": {
+          "zh": "四季分明，橫跨北國雪原至亞熱帶沖繩群島",
+          "en": "Four distinct seasons spanning subarctic Hokkaido to subtropical Okinawa"
+        },
+        "capital": {
+          "zh": "東京",
+          "en": "Tokyo"
+        }
+      },
+      "demographics": {
+        "population": {
+          "zh": "約 1 億 2,350 萬人",
+          "en": "Approx. 123.5 Million"
+        },
+        "ethnicGroups": {
+          "zh": "大和民族為主體，並有北海道阿伊努族與琉球文化社群，近年外籍定居人口持續成長",
+          "en": "Predominantly Yamato Japanese, alongside indigenous Ainu & Ryukyuan heritage communities"
+        },
+        "officialLanguages": {
+          "zh": "日語（事實上全國通用語言）",
+          "en": "Japanese (de facto national language)"
+        }
+      },
+      "economy": {
+        "gdp": {
+          "zh": "約 4.1 兆美元（全球前五大經濟體）",
+          "en": "Approx. US$4.1 Trillion (Top-5 global economy)"
+        },
+        "mainIndustries": {
+          "zh": "精密機械、半導體設備材料、汽車工業、機器人、數位動漫與觀光",
+          "en": "Precision machinery, semiconductor materials & equipment, automotive, robotics, anime & tourism"
+        },
+        "currency": {
+          "zh": "日圓 (JPY)",
+          "en": "Japanese Yen (JPY)"
+        },
+        "taiwanTradeHighlight": {
+          "zh": "日本為臺灣第三大貿易夥伴；隨台積電赴熊本設廠，臺日在先進半導體、光電材料與防災科技合作更趨緊密",
+          "en": "Taiwan's 3rd largest trading partner; TSMC's Kumamoto fabs have elevated bilateral semiconductor, materials, and green-tech integration"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "春季賞櫻（花見）、京都祇園祭、青森睡魔祭與新年初詣",
+          "en": "Hanami (Cherry Blossom Viewing), Kyoto Gion Matsuri, Nebuta & Hatsumode"
+        },
+        "cuisine": {
+          "zh": "「和食」入列聯合國無形文化遺產——壽司、懷石料理、拉麵與抹茶文化",
+          "en": "Washoku (UNESCO Intangible Heritage), sushi, ramen, kaiseki, and matcha tea traditions"
+        },
+        "worldHeritage": {
+          "zh": "富士山、古都京都文化遺產、白川鄉合掌村與姬路城等 26 處世界遺產",
+          "en": "26 UNESCO World Heritage Sites including Mount Fuji, Historic Kyoto, Shirakawa-go & Himeji Castle"
+        },
+        "funFact": {
+          "zh": "日本新幹線以「秒」計算準點率聞名全球；當地人熱愛到臺灣旅遊與品嚐珍珠奶茶、小籠包，民間互助好感度長年高居亞洲之冠",
+          "en": "Renowned for Shinkansen bullet train punctuality and 'Omotenashi' hospitality; mutual goodwill between Japanese and Taiwanese travelers consistently ranks among the highest in Asia"
+        }
+      }
+    },
+    "envoy": {
+      "title": {
+        "zh": "臺北事務所代表",
+        "en": "Chief Representative, Taipei Office"
+      },
+      "name": {
+        "zh": "伊藤康一",
+        "en": "Koichi Ito"
+      },
+      "initials": "KI",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 12 月就任日本台灣交流協會臺北事務所代表（睽違 18 年重返臺灣）",
+        "en": "Assumed office in Dec 2026, returning to Taipei 18 years after his earlier posting"
+      },
+      "education": {
+        "zh": "東京大學法學部法律學系學士（1984 年畢業，外務省「China School」中文研修組出身）",
+        "en": "LL.B., Faculty of Law, University of Tokyo (1984; MOFA Mandarin-specialist track)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2005–2008",
+          "role": {
+            "zh": "首度派駐臺灣，擔任交流協會臺北事務所總務部長，見證高鐵通車與臺北 101 啟用",
+            "en": "Director of General Affairs, Interchange Association Taipei Office (first Taipei posting)"
+          }
+        },
+        {
+          "period": "2012–2019",
+          "role": {
+            "zh": "歷任日本駐廣州總領事、駐中國大使館特命全權公使及駐夏威夷檀香山總領事",
+            "en": "Consul-General in Guangzhou, Minister in Beijing & Consul-General in Honolulu"
+          }
+        },
+        {
+          "period": "2020–2025",
+          "role": {
+            "zh": "先後出任日本駐紐西蘭大使及日本駐希臘特命全權大使",
+            "en": "Japanese Ambassador to New Zealand (2020–2023) & Ambassador to Greece (2024–2025)"
+          }
+        },
+        {
+          "period": "2026.12–現今",
+          "role": {
+            "zh": "接棒片山和之就任日本台灣交流協會臺北事務所代表，深化臺日全方位夥伴關係",
+            "en": "Chief Representative of the Japan-Taiwan Exchange Association Taipei Office"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "usa",
+    "isoCode": "US",
+    "name": {
+      "zh": "美國",
+      "en": "United States"
+    },
+    "officialName": {
+      "zh": "美利堅合眾國",
+      "en": "United States of America"
+    },
+    "region": {
+      "id": "americas",
+      "zh": "美洲",
+      "en": "Americas"
+    },
+    "flagColors": [
+      "#3C3B6E",
+      "#B22234",
+      "#FFFFFF"
+    ],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": {
+        "zh": "在臺設立外交／代表機構",
+        "en": "Representative Office in Taiwan"
+      },
+      "establishedYear": 1979,
+      "establishedDate": "1979-04-10",
+      "missionName": {
+        "zh": "美國在台協會臺北辦事處",
+        "en": "American Institute in Taiwan (AIT), Taipei Office"
+      },
+      "address": {
+        "zh": "臺北市內湖區金湖路 100 號",
+        "en": "No. 100, Jinhu Rd., Neihu Dist., Taipei"
+      },
+      "phone": "(02) 2162-2000",
+      "website": "https://www.ait.org.tw/zht/",
+      "services": [
+        {
+          "zh": "非移民與移民簽證",
+          "en": "Nonimmigrant & Immigrant Visas"
+        },
+        {
+          "zh": "美國公民領事服務",
+          "en": "U.S. Citizen Services"
+        },
+        {
+          "zh": "臺美商務與投資推廣",
+          "en": "U.S.-Taiwan Trade & Investment"
+        },
+        {
+          "zh": "教育與文化交流",
+          "en": "Education & Cultural Exchanges"
+        }
+      ]
+    },
+    "tagline": {
+      "zh": "印太區域最關鍵的經貿與科技創新夥伴，長期深耕教育、貿易與安全交流。",
+      "en": "Taiwan's premier Indo-Pacific trade, tech, and innovation partner anchored by the Taiwan Relations Act."
+    },
+    "summary": {
+      "zh": "依據 1979 年《臺灣關係法》，美國在台協會（AIT）作為美國駐臺代表機構，推動臺美全面實質合作。從 AI 與先進半導體研發、《臺美 21 世紀貿易倡議》，到赴美留學與免簽證計畫，雙方夥伴關係橫跨產官學界。",
+      "en": "Established under the 1979 Taiwan Relations Act, the American Institute in Taiwan (AIT) oversees deep U.S.–Taiwan engagement across AI and semiconductor innovation, the 21st-Century Trade Initiative, Visa Waiver access, and academic exchange."
+    },
+    "tags": [
+      {
+        "zh": "AI 與半導體",
+        "en": "AI & Semiconductors"
+      },
+      {
+        "zh": "貿易倡議",
+        "en": "21st-Century Trade"
+      },
+      {
+        "zh": "留學首選",
+        "en": "Study Abroad Hub"
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1560875541-4d5eb4d7d744?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "舊金山金門大橋跨越太平洋灣區水域",
+          "en": "Golden Gate Bridge Spanning San Francisco Bay"
+        },
+        "location": {
+          "zh": "加州舊金山",
+          "en": "San Francisco, California"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1492217072584-7ff26c10eb75?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "紐約港自由女神像與自由民主象徵",
+          "en": "Statue of Liberty Standing in New York Harbor"
+        },
+        "location": {
+          "zh": "紐約自由島",
+          "en": "New York Harbor"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1615551043360-33de8b5f410c?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "亞利桑那州大峽谷國家公園壯麗地質景觀",
+          "en": "Grand Canyon National Park Overlook in Arizona"
+        },
+        "location": {
+          "zh": "亞利桑那州大峽谷",
+          "en": "Grand Canyon, Arizona"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "北美洲中部聯邦共和國（含阿拉斯加與太平洋夏威夷共 50 州），東臨大西洋、西瀕太平洋",
+          "en": "Transcontinental nation of 50 states spanning North America between the Atlantic and Pacific oceans"
+        },
+        "area": {
+          "zh": "9,833,520 平方公里（全球國土面積第三大國）",
+          "en": "9,833,520 km² (World's 3rd largest country by area)"
+        },
+        "climate": {
+          "zh": "從阿拉斯加極地寒帶、西部沙漠至夏威夷熱帶島嶼，氣候帶極為豐富",
+          "en": "Remarkably diverse climate zones from Arctic Alaska to arid Southwest and tropical Hawaii"
+        },
+        "capital": {
+          "zh": "華盛頓哥倫比亞特區",
+          "en": "Washington, D.C."
+        }
+      },
+      "demographics": {
+        "population": {
+          "zh": "約 3 億 3,600 萬人（全球第三人口大國）",
+          "en": "Approx. 336 Million (3rd most populous nation)"
+        },
+        "ethnicGroups": {
+          "zh": "多元移民融合社會：歐裔、拉丁裔、非裔、亞裔與美國原住民族群共同組成",
+          "en": "Diverse immigrant society spanning European, Hispanic/Latino, African, Asian & Native American heritages"
+        },
+        "officialLanguages": {
+          "zh": "英語（事實上全國通用語言，部分州並列西班牙語或夏威夷語）",
+          "en": "English (de facto national language; Spanish and Hawaiian widely used regionally)"
+        }
+      },
+      "economy": {
+        "gdp": {
+          "zh": "約 29 兆美元（全球第一大經濟體）",
+          "en": "Approx. US$29 Trillion (World's #1 economy)"
+        },
+        "mainIndustries": {
+          "zh": "人工智慧與軟體科技、金融服務、航太國防、生技醫療、媒體娛樂與現代農業",
+          "en": "AI & software tech, finance, aerospace, biotech & healthcare, entertainment, and agriculture"
+        },
+        "currency": {
+          "zh": "美元 (USD)",
+          "en": "United States Dollar (USD)"
+        },
+        "taiwanTradeHighlight": {
+          "zh": "美國為臺灣第二大貿易夥伴與最大投資目的地；《臺美 21 世紀貿易倡議》推動關務便捷化，雙邊在 AI 算力與亞利桑那州晶圓廠合作緊密",
+          "en": "Taiwan's 2nd largest trading partner; bolstered by the U.S.–Taiwan 21st-Century Trade Initiative, TSMC Arizona investments, and joint AI innovation"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "感恩節（Thanksgiving）、美國獨立日（7 月 4 日）與超級盃體育盛事",
+          "en": "Thanksgiving, Independence Day (July 4th), and Super Bowl Sunday"
+        },
+        "cuisine": {
+          "zh": "德州與南方煙燻烤肉（BBQ）、蘋果派、加州融合料理與精釀啤酒文化",
+          "en": "Regional BBQ, classic burgers & apple pie, California farm-to-table cuisine, and craft brewing"
+        },
+        "worldHeritage": {
+          "zh": "大峽谷、黃石國家公園、優勝美地與自由女神像等 26 處世界遺產",
+          "en": "26 UNESCO Sites including Grand Canyon, Yellowstone, Yosemite, and the Statue of Liberty"
+        },
+        "funFact": {
+          "zh": "擁有全球最頂尖的研究型大學聚落與矽谷創業生態系，也是臺灣學子海外留學的最主要目的地，且臺人赴美享有免簽證計畫（VWP）",
+          "en": "Home to the world's top research universities and Silicon Valley; Taiwan is a member of the U.S. Visa Waiver Program and a top source of international students"
+        }
+      }
+    },
+    "envoy": {
+      "title": {
+        "zh": "美國在台協會臺北辦事處處長",
+        "en": "Director, American Institute in Taiwan (AIT)"
+      },
+      "name": {
+        "zh": "谷立言",
+        "en": "Raymond F. Greene III"
+      },
+      "initials": "RG",
+      "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Raymond_F._Greene_III.jpg",
+      "arrivalYear": 2024,
+      "arrivalDetail": {
+        "zh": "2024 年 7 月就任處長（職業生涯第三度派駐臺灣）",
+        "en": "Assumed duties as AIT Director in Jul 2024 (3rd diplomatic posting in Taiwan)"
+      },
+      "education": {
+        "zh": "馬里蘭大學政府與日語學士、國際安全與經濟政策公共管理碩士（精通中文及日語）",
+        "en": "B.A. in Government & Japanese; M.P.M. in International Security & Economic Policy, Univ. of Maryland"
+      },
+      "careerTimeline": [
+        {
+          "period": "2000s–2017",
+          "role": {
+            "zh": "歷任白宮國安會日本與東亞經濟主任、駐沖繩總領事及駐成都總領事",
+            "en": "NSC Director for Japan & East Asian Economics; U.S. Consul General in Okinawa & Chengdu"
+          }
+        },
+        {
+          "period": "2018–2021",
+          "role": {
+            "zh": "擔任美國在台協會（AIT）副處長，任內推動 TIFA 復談與疫苗合作",
+            "en": "Deputy Director of AIT Taipei, helping advance TIFA trade talks and vaccine donations"
+          }
+        },
+        {
+          "period": "2021–2024",
+          "role": {
+            "zh": "調任美國駐日本大使館副館長兼代理大使，統籌美日印太事務",
+            "en": "Deputy Chief of Mission & Chargé d'Affaires ad interim, U.S. Embassy in Tokyo"
+          }
+        },
+        {
+          "period": "2024.07–現今",
+          "role": {
+            "zh": "出任美國在台協會臺北辦事處處長（具公使銜資深外務官），深化臺美韌性、經貿與安全合作",
+            "en": "Director of AIT Taipei Office (rank of Minister-Counselor), strengthening security, economic & people-to-people ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "france",
+    "isoCode": "FR",
+    "name": {
+      "zh": "法國",
+      "en": "France"
+    },
+    "officialName": {
+      "zh": "法蘭西共和國",
+      "en": "French Republic"
+    },
+    "region": {
+      "id": "europe",
+      "zh": "歐洲",
+      "en": "Europe"
+    },
+    "flagColors": [
+      "#002395",
+      "#FFFFFF",
+      "#ED2939"
+    ],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": {
+        "zh": "在臺設立外交／代表機構",
+        "en": "Representative Office in Taiwan"
+      },
+      "establishedYear": 1989,
+      "establishedDate": "1989-01-01",
+      "missionName": {
+        "zh": "法國在台協會",
+        "en": "Bureau Français de Taipei (French Office in Taipei)"
+      },
+      "address": {
+        "zh": "臺北市信義區松仁路 97 號 2 樓",
+        "en": "2F, No. 97, Songren Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 3518-5151",
+      "website": "https://france-taipei.org",
+      "services": [
+        {
+          "zh": "赴法簽證與領務",
+          "en": "Visas & Consular Affairs"
+        },
+        {
+          "zh": "法臺科技與綠能合作",
+          "en": "Tech, AI & Clean Energy Ties"
+        },
+        {
+          "zh": "法國教育中心留學諮詢",
+          "en": "Campus France Study Advisory"
+        },
+        {
+          "zh": "藝文節慶與電影交流",
+          "en": "Culture, Arts & Film Festivals"
+        }
+      ]
+    },
+    "tagline": {
+      "zh": "歐洲科技創新與藝術人文重鎮，與臺灣攜手推進半導體、人工智慧及設計文化交流。",
+      "en": "European powerhouse of science, aviation, and culture partnering with Taiwan in semiconductors, AI, and arts."
+    },
+    "summary": {
+      "zh": "法國在台協會整合經貿、科技、簽證與法國文化中心功能，是歐洲最具代表性的駐臺機構之一。近年臺法合作跨越傳統時尚與美食印象，擴展至離岸風電、氫能、太空科技、AI 算力與高雄「法國生活節」等深度民間交流。",
+      "en": "The French Office in Taipei oversees dynamic France–Taiwan collaboration extending far beyond gastronomy and fashion into offshore wind, green hydrogen, aerospace, AI research, semiconductors, and vibrant cultural festivals across Taiwan."
+    },
+    "tags": [
+      {
+        "zh": "航太與 AI 科技",
+        "en": "Aerospace & AI"
+      },
+      {
+        "zh": "潔淨能源夥伴",
+        "en": "Clean Energy"
+      },
+      {
+        "zh": "法國文化與設計",
+        "en": "Arts & Gastronomy"
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "巴黎艾菲爾鐵塔與塞納河晨光城市天際線",
+          "en": "Eiffel Tower and Classic Parisian Skyline at Sunrise"
+        },
+        "location": {
+          "zh": "法國巴黎",
+          "en": "Paris, France"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1543335785-8aadf6d8183c?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "巴黎羅浮宮玻璃金字塔與古典宮殿廣場",
+          "en": "The Louvre Museum Glass Pyramid and Historic Courtyard"
+        },
+        "location": {
+          "zh": "巴黎羅浮宮",
+          "en": "Musée du Louvre, Paris"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1558131715-eb53be23a0e6?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "諾曼第聖米歇爾山潮汐島與中世紀修道院奇觀",
+          "en": "Mont Saint-Michel Tidal Island Abbey in Normandy"
+        },
+        "location": {
+          "zh": "諾曼第聖米歇爾山",
+          "en": "Mont Saint-Michel, Normandy"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "西歐核心大國，臨大西洋、英吉利海峽與地中海，並擁有多個海外領地",
+          "en": "Western European nation bordering the Atlantic Ocean, English Channel, and Mediterranean Sea"
+        },
+        "area": {
+          "zh": "551,695 平方公里（歐洲本土面積最大歐盟成員國）",
+          "en": "551,695 km² (Metropolitan France — largest EU country by area)"
+        },
+        "climate": {
+          "zh": "西部溫帶海洋性氣候、南部地中海型氣候、東部阿爾卑斯山高山氣候",
+          "en": "Temperate oceanic west, warm Mediterranean south, and alpine mountain climate in the east"
+        },
+        "capital": {
+          "zh": "巴黎",
+          "en": "Paris"
+        }
+      },
+      "demographics": {
+        "population": {
+          "zh": "約 6,840 萬人",
+          "en": "Approx. 68.4 Million"
+        },
+        "ethnicGroups": {
+          "zh": "法蘭西民族為主，融合歐洲、北非、西非及全球多元文化移民社群",
+          "en": "French majority alongside diverse European, North & West African, and global communities"
+        },
+        "officialLanguages": {
+          "zh": "法語（唯一憲法明定官方語言）",
+          "en": "French (sole constitutional official language)"
+        }
+      },
+      "economy": {
+        "gdp": {
+          "zh": "約 3.1 兆美元（歐盟第二大經濟體）",
+          "en": "Approx. US$3.1 Trillion (2nd largest EU economy)"
+        },
+        "mainIndustries": {
+          "zh": "航太工業（空中巴士）、核能與潔淨能源、精品時尚、製藥生技、AI 研發與觀光",
+          "en": "Aerospace (Airbus), nuclear & clean energy, luxury fashion, pharmaceuticals, AI & tourism"
+        },
+        "currency": {
+          "zh": "歐元 (EUR)",
+          "en": "Euro (EUR)"
+        },
+        "taiwanTradeHighlight": {
+          "zh": "臺法在半導體新創（French Tech Taiwan）、離岸風電、固態電池投資及「臺法科技獎」研究交流上成果極為顯著",
+          "en": "Strong bilateral synergies in French Tech Taiwan, offshore wind energy, EV battery manufacturing, and the annual Franco-Taiwanese Scientific Prize"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "法國國慶日（7 月 14 日巴士底日）、夏至音樂節（Fête de la Musique）與坎城影展",
+          "en": "Bastille Day (July 14), Fête de la Musique, and the Cannes Film Festival"
+        },
+        "cuisine": {
+          "zh": "法式美食餐桌與長棍麵包（Baguette）手工藝雙雙入列聯合國無形文化遺產",
+          "en": "French Gastronomy & Artisanal Baguette (both UNESCO Intangible Cultural Heritage)"
+        },
+        "worldHeritage": {
+          "zh": "凡爾賽宮、塞納河畔、聖米歇爾山及香檳區酒莊等 53 處世界遺產",
+          "en": "53 UNESCO World Heritage Sites including Versailles, Banks of the Seine & Mont Saint-Michel"
+        },
+        "funFact": {
+          "zh": "法國長年蟬聯全球國際旅客到訪人次第一名國家；臺灣亦與法國建立青年打工度假與法國國際學校合作計畫",
+          "en": "Consistently the world's #1 most-visited country; France and Taiwan operate bilateral working-holiday visas and expanding French international schooling"
+        }
+      }
+    },
+    "envoy": {
+      "title": {
+        "zh": "法國在台協會主任",
+        "en": "Director, French Office in Taipei"
+      },
+      "name": {
+        "zh": "龐維德",
+        "en": "Frédéric Laplanche"
+      },
+      "initials": "FL",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 8 月就任法國在台協會主任（精通中文的「臺灣女婿」與資深漢學外交官）",
+        "en": "Assumed office in Aug 2026 (fluent Mandarin-speaking sinologist with deep personal ties to Taiwan)"
+      },
+      "education": {
+        "zh": "巴黎政治學院（Sciences Po）及法國國立東方語言文化學院（INALCO）中文與歷史學位",
+        "en": "Sciences Po Paris & INALCO (National Institute for Oriental Languages and Civilizations — Chinese & History)"
+      },
+      "careerTimeline": [
+        {
+          "period": "1995 / 2000–2004",
+          "role": {
+            "zh": "1995 年以研究員身分首度來臺研究民主化進程，後派駐法國駐北京大使館",
+            "en": "Researched Taiwan's democratization in Taipei (1995), later posted to the French Embassy in Beijing"
+          }
+        },
+        {
+          "period": "2011–2015",
+          "role": {
+            "zh": "出任歐洲經貿辦事處（EETO）駐臺處長，並著有法臺歷史專書",
+            "en": "Head of the European Economic and Trade Office (EETO) in Taipei & author on Franco-Taiwanese history"
+          }
+        },
+        {
+          "period": "2017–2021",
+          "role": {
+            "zh": "擔任法國駐馬來西亞特命全權大使，並曾任法國外交部遠東司主管",
+            "en": "French Ambassador Extraordinary and Plenipotentiary to Malaysia; earlier Head of Far East Sub-Directorate"
+          }
+        },
+        {
+          "period": "2026.08–現今",
+          "role": {
+            "zh": "歷任法國外交部行政現代化副總司長後，於 2026 年 8 月接任法國在台協會主任",
+            "en": "Former Deputy DG for Administration (French MFA); appointed Director of French Office in Taipei in Aug 2026"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "israel",
+    "isoCode": "IL",
+    "name": {
+      "zh": "以色列",
+      "en": "Israel"
+    },
+    "officialName": {
+      "zh": "以色列國",
+      "en": "State of Israel"
+    },
+    "region": {
+      "id": "west-asia",
+      "zh": "西亞",
+      "en": "West Asia"
+    },
+    "flagColors": [
+      "#0038B8",
+      "#FFFFFF",
+      "#38BDF8"
+    ],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": {
+        "zh": "在臺設立外交／代表機構",
+        "en": "Representative Office in Taiwan"
+      },
+      "establishedYear": 1993,
+      "establishedDate": "1993-05-01",
+      "missionName": {
+        "zh": "駐台北以色列經濟文化辦事處",
+        "en": "Israel Economic and Cultural Office in Taipei (ISECO)"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 24 樓 2408 室",
+        "en": "Suite 2408, 24F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2757-9692",
+      "website": "https://embassies.gov.il/taipei",
+      "services": [
+        {
+          "zh": "領事與商務簽證",
+          "en": "Consular & Business Visas"
+        },
+        {
+          "zh": "新創與資安科技媒合",
+          "en": "Startup, AI & Cyber Cooperation"
+        },
+        {
+          "zh": "水資源與農業科技交流",
+          "en": "Agri-Tech & Water Innovation"
+        },
+        {
+          "zh": "臺以文化與教育協定",
+          "en": "Cultural & Academic Exchanges"
+        }
+      ]
+    },
+    "tagline": {
+      "zh": "中東「新創之國」與千年歷史交會之地，與臺灣在資安、農業科技及創新研發互補性極高。",
+      "en": "The Middle East's 'Startup Nation' blending ancient heritage with frontier cybersecurity, medtech, and agri-tech ties with Taiwan."
+    },
+    "summary": {
+      "zh": "駐台北以色列經濟文化辦事處（ISECO）自 1993 年設立以來，致力推動臺以之間的高科技創新、農業滴灌技術、海水淡化、醫療器材及文化教育合作。以色列具備世界頂尖的軟體研發密度，與臺灣強大的硬體製造能力形成高度互補。",
+      "en": "Operating since 1993, the Israel Economic and Cultural Office in Taipei (ISECO) champions bilateral cooperation across cybersecurity, precision agri-tech, water desalination, medtech, and cultural accords—pairing Israel's R&D leadership with Taiwan's manufacturing prowess."
+    },
+    "tags": [
+      {
+        "zh": "新創之國",
+        "en": "Startup Nation"
+      },
+      {
+        "zh": "資安與水科技",
+        "en": "Cyber & Water Tech"
+      },
+      {
+        "zh": "三千年古城",
+        "en": "Ancient Heritage"
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1466175743059-5393a020726c?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "耶路撒冷古城金色石造建築與三千年歷史天際線",
+          "en": "Historic Stone Architecture and Skyline of Jerusalem's Old City"
+        },
+        "location": {
+          "zh": "耶路撒冷舊城",
+          "en": "Old City, Jerusalem"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523325497853-61a76909d9ed?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "地中海濱科技新創之都特拉維夫現代摩天大樓群",
+          "en": "Modern High-Rise Skyline of Tel Aviv, the Startup Capital"
+        },
+        "location": {
+          "zh": "特拉維夫",
+          "en": "Tel Aviv"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1674003487170-69ab4b8dbd55?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "地球陸地最低點死海與壯闊沙漠高地景觀",
+          "en": "Desert Hills Overlooking the Dead Sea"
+        },
+        "location": {
+          "zh": "死海沿岸",
+          "en": "Dead Sea Region"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "西亞地中海東岸（黎凡特地區），北鄰黎巴嫩與敘利亞，東接約旦，西南接埃及",
+          "en": "Eastern Mediterranean shore in West Asia, bordering Lebanon, Syria, Jordan, and Egypt"
+        },
+        "area": {
+          "zh": "約 22,072 平方公里（約臺灣面積六成）",
+          "en": "Approx. 22,072 km² (~60% the size of Taiwan)"
+        },
+        "climate": {
+          "zh": "沿海與北部屬地中海型氣候，南部內蓋夫沙漠屬乾燥沙漠氣候，日照充足",
+          "en": "Mediterranean coastal plains and northern hills transitioning to arid Negev Desert in the south"
+        },
+        "capital": {
+          "zh": "耶路撒冷（國際經貿中心位於特拉維夫）",
+          "en": "Jerusalem (Commercial & tech hub: Tel Aviv)"
+        }
+      },
+      "demographics": {
+        "population": {
+          "zh": "約 990 萬人",
+          "en": "Approx. 9.9 Million"
+        },
+        "ethnicGroups": {
+          "zh": "猶太裔約佔 73%，阿拉伯裔（含穆斯林、基督徒及德魯茲人）約佔 21%，另有多元社群",
+          "en": "Jewish (~73%), Arab (~21%, including Muslim, Christian & Druze communities), plus minorities"
+        },
+        "officialLanguages": {
+          "zh": "希伯來語（官方語言），阿拉伯語具憲法賦予的特殊地位，英語普遍流通",
+          "en": "Hebrew (official), Arabic (special constitutional status), and widely spoken English"
+        }
+      },
+      "economy": {
+        "gdp": {
+          "zh": "約 5,250 億美元（人均 GDP 居西亞前段）",
+          "en": "Approx. US$525 Billion (High-income innovation economy)"
+        },
+        "mainIndustries": {
+          "zh": "網路資安、人工智慧、智慧農業滴灌、海水淡化、生技醫療器材與國防科技",
+          "en": "Cybersecurity, AI software, precision drip irrigation, desalination, medtech & defense tech"
+        },
+        "currency": {
+          "zh": "新以色列謝克爾 (ILS)",
+          "en": "Israeli New Shekel (ILS)"
+        },
+        "taiwanTradeHighlight": {
+          "zh": "臺以雙方於 2024 年續簽文化教育合作協定，並定期舉辦雙邊經貿與創新科技會議，串聯臺灣半導體製造與以色列演算法新創",
+          "en": "Taiwan and Israel maintain bilateral cultural, academic, and startup R&D agreements, pairing Israeli software & cyber innovation with Taiwanese semiconductor manufacturing"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "猶太新年（Rosh Hashanah）、逾越節（Passover）、光明節（Hanukkah）與獨立日",
+          "en": "Rosh Hashanah, Passover, Hanukkah, and Yom Ha'atzmaut (Independence Day)"
+        },
+        "cuisine": {
+          "zh": "鷹嘴豆泥（Hummus）、中東炸豆丸子（Falafel）、北非蛋（Shakshuka）與新鮮石榴果汁",
+          "en": "Hummus, crispy Falafel, spiced Shakshuka, Sabich, and fresh pomegranate juice"
+        },
+        "worldHeritage": {
+          "zh": "特拉維夫包浩斯「白城」、馬薩達古堡、海法巴哈伊空中花園與死海文化自然地景等 9 處遺產",
+          "en": "9 UNESCO Sites including the White City of Tel Aviv (Bauhaus), Masada Fortress, and Baha'i Gardens"
+        },
+        "funFact": {
+          "zh": "以色列研發經費占 GDP 比重長年高居全球第一，在 Nasdaq 上市科技公司數量名列世界前茅，且成功將昔日乾旱沙漠轉化為農產淨出口國",
+          "en": "Leads the world in R&D spending as a share of GDP; pioneers of USB flash drives, Waze, and drip irrigation that turned desert terrain into fertile farmland"
+        }
+      }
+    },
+    "envoy": {
+      "title": {
+        "zh": "駐台北以色列經濟文化辦事處代表",
+        "en": "Representative & Head of Office, ISECO"
+      },
+      "name": {
+        "zh": "卓以洛",
+        "en": "Israel Strulov"
+      },
+      "initials": "IS",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 6 月就任駐台北以色列經濟文化辦事處代表",
+        "en": "Assumed office as Representative & Head of ISECO Taipei in Jun 2026"
+      },
+      "education": {
+        "zh": "海法大學大眾傳播與教育學士（優異）、特拉維夫大學外交與安全碩士（優異；通曉希伯來語、英語及日語）",
+        "en": "B.A. Cum Laude (Univ. of Haifa); M.A. Cum Laude in Diplomacy & Security (Tel Aviv Univ.) — speaks Hebrew, English & Japanese"
+      },
+      "careerTimeline": [
+        {
+          "period": "2003–2010",
+          "role": {
+            "zh": "歷任以色列駐喬治亞代理館長、駐奈及利亞副館長及駐日本大使館政治一等秘書",
+            "en": "Chargé d'Affaires in Georgia, Deputy Chief of Mission in Nigeria & First Secretary in Tokyo"
+          }
+        },
+        {
+          "period": "2012–2019",
+          "role": {
+            "zh": "出任駐日本大使館政治與政軍參事，並擔任以色列外交部政策研究中心北美與亞洲司長",
+            "en": "Minister-Counsellor in Tokyo & Director of North America and Asia Division, MFA Policy Research"
+          }
+        },
+        {
+          "period": "2019–2026",
+          "role": {
+            "zh": "任駐日本大使館公使兼副館長（2019–2024），隨後出任外交部非洲司司長暨大使",
+            "en": "Minister & Deputy Head of Mission in Tokyo (2019–2024); Ambassador & Director of Africa Division (2025–2026)"
+          }
+        },
+        {
+          "period": "2026.06–現今",
+          "role": {
+            "zh": "接替游瑪雅就任駐台北以色列經濟文化辦事處代表，推動臺以科技、經貿與文化合作",
+            "en": "Representative & Head of Office at ISECO Taipei, expanding high-tech, trade & cultural collaboration"
+          }
+        }
+      ]
+    }
+  }
+]

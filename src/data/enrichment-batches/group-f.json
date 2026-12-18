@@ -1,0 +1,1210 @@
+{
+  "lithuania": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1571851550172-b085c783ed7a?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "矗立於翠綠山丘頂端的維爾紐斯地標格迪米納斯塔（Gediminas' Tower）",
+          "en": "Gediminas' Tower Standing Atop a Lush Green Hill in Vilnius"
+        },
+        "location": {
+          "zh": "立陶宛維爾紐斯",
+          "en": "Vilnius, Lithuania"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1669908753452-985a7ee38249?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "波羅的海沿岸庫羅尼亞沙嘴國家公園連綿沙丘與海濱植被",
+          "en": "Coastal Sand Dunes and Beach Grass at Curonian Spit National Park"
+        },
+        "location": {
+          "zh": "庫羅尼亞沙嘴",
+          "en": "Curonian Spit, Lithuania"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1739277945841-d9aa3dd9db06?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "維爾紐斯藝術家特區「對岸共和國」（Užupis）屋頂雄鷹雕塑",
+          "en": "Eagle Sculpture Atop a Building in the Artistic District of Užupis"
+        },
+        "location": {
+          "zh": "維爾紐斯對岸共和國",
+          "en": "Užupis, Vilnius"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1667739251254-f2df0e1f45b0?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "維爾紐斯老城區靜謐典雅的鵝卵石窄巷與歷史建築",
+          "en": "Narrow Cobblestone Street Lined with Historic Buildings in Vilnius Old Town"
+        },
+        "location": {
+          "zh": "維爾紐斯老城",
+          "en": "Vilnius Old Town"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1708183559528-432746aa781c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "穿行於維爾紐斯街頭日常風景中的市民與都市建築",
+          "en": "Pedestrians Moving Through a Vilnius City Streetscape"
+        },
+        "location": {
+          "zh": "維爾紐斯市區",
+          "en": "Vilnius, Lithuania"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1508353140085-93af0d08ff12?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "維爾紐斯雨中撐傘歡聚的戶外城市節慶活動人潮",
+          "en": "Crowds Gathering with Umbrellas at an Outdoor Festival in Vilnius"
+        },
+        "location": {
+          "zh": "維爾紐斯",
+          "en": "Vilnius, Lithuania"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1744217256006-6fbf3195adc6?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "立陶宛飲食文化靈魂——傳統手工烘焙切片深色黑麥麵包",
+          "en": "Freshly Baked Slices of Traditional Dark Rye Bread"
+        },
+        "location": {
+          "zh": "立陶宛傳統烘焙",
+          "en": "Lithuanian Culinary Tradition"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1667743350028-e0a17093d7e4?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界遺產維爾紐斯歷史中心典雅的白色鐘樓建築",
+          "en": "Historic White Clock Tower Building in the UNESCO-Listed Vilnius Old Town"
+        },
+        "location": {
+          "zh": "維爾紐斯歷史中心",
+          "en": "Historic Centre of Vilnius"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-09-04",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "臺立於 SEMICON Taiwan 簽署先進半導體雷射封裝合作備忘錄",
+          "en": "Taiwan, Lithuania sign pact on advanced packaging for next-gen chips"
+        },
+        "summary": {
+          "zh": "臺灣工研院、電電公會與立陶宛雷射協會於 2026 國際半導體展簽署合作協議，共同投入 560 萬歐元研發異質整合雷射精密設備。",
+          "en": "During SEMICON Taiwan 2026, Taiwan and Lithuania signed a €5.6 million R&D MOU integrating Lithuanian laser expertise with Taiwanese advanced chip packaging machinery."
+        },
+        "url": "https://focustaiwan.tw/business/202609040012"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "立陶宛質疑雙邊投資成果，外交部細數對立晶片與基金投資實績",
+          "en": "Taiwan defends investment record as Lithuania questions bilateral ties"
+        },
+        "summary": {
+          "zh": "針對立陶宛經濟暨創新部長對外質疑雙邊經貿進展，我國外交部詳列臺灣透過政府基金與民間企業在雷射、生技 AI、金融科技與電池材料對立投資約 2,100 萬歐元實績。",
+          "en": "Taiwan's MOFA countered criticism from Vilnius by highlighting roughly €21 million in Taiwanese public-fund and private investments across lasers, biotech AI, fintech, and battery materials, while urging progress on a double-taxation pact."
+        },
+        "url": "https://focustaiwan.tw/politics/202612110018"
+      }
+    ]
+  },
+  "sweden": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1752906038204-5030008d5db0?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "矗立於梅拉倫湖畔的諾貝爾晚宴會場——斯德哥爾摩市政廳紅磚高塔",
+          "en": "Stockholm City Hall Rising Majestically Along the Waterfront"
+        },
+        "location": {
+          "zh": "斯德哥爾摩市政廳",
+          "en": "Stockholm City Hall, Sweden"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1609724355089-f0ce510cd109?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "藍調時刻白雪覆蓋的瑞典松林與靜謐冬日湖泊倒影",
+          "en": "Snow-Covered Pine Trees Framing a Calm Winter Lake in Sweden"
+        },
+        "location": {
+          "zh": "瑞典北方森林湖區",
+          "en": "Swedish Forest & Lake"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1483288578299-bdb6421dee2e?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "瑞典全民日常儀式「Fika」——剛出爐的肉桂捲配手沖咖啡茶點",
+          "en": "Classic Swedish Fika Featuring Freshly Baked Cinnamon Buns and Coffee"
+        },
+        "location": {
+          "zh": "瑞典咖啡館",
+          "en": "Sweden"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1569593633976-06ede194c0ab?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "斯德哥爾摩老城區（Gamla Stan）暖赭色古典建築與鵝卵石窄巷",
+          "en": "Narrow Cobblestone Street Lined with Ochre Buildings in Gamla Stan"
+        },
+        "location": {
+          "zh": "斯德哥爾摩老城",
+          "en": "Gamla Stan, Stockholm"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1649319891251-5d61ccca7aee?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "漫步於斯德哥爾摩老城歷史街道的旅人與在地居民",
+          "en": "Pedestrians Strolling Down a Historic Street in Gamla Stan, Stockholm"
+        },
+        "location": {
+          "zh": "斯德哥爾摩老城區",
+          "en": "Gamla Stan, Stockholm"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1783398939625-c630410ed77a?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "瑞典仲夏節（Midsommar）以鮮花與彩帶裝飾的傳統五月柱",
+          "en": "Traditional Swedish Midsummer Maypole Decorated with Flowers and Ribbons"
+        },
+        "location": {
+          "zh": "瑞典仲夏節慶典",
+          "en": "Sweden"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1625147541750-dfecb0a624a5?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "瑞典國民佳餚——傳統肉丸佐馬鈴薯泥與漬黃瓜配菜",
+          "en": "Plate of Savory Swedish Meatballs Served with Mashed Potatoes and Pickled Cucumber"
+        },
+        "location": {
+          "zh": "瑞典斯德哥爾摩",
+          "en": "Stockholm, Sweden"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1685885839515-fbe006616451?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界遺產——斯德哥爾摩郊外典雅的卓寧霍姆皇宮（Drottningholm Palace）",
+          "en": "UNESCO-Listed Drottningholm Palace Under a Blue Sky in Sweden"
+        },
+        "location": {
+          "zh": "卓寧霍姆皇宮",
+          "en": "Drottningholm, Sweden"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-05-22",
+        "source": "Taiwan Today",
+        "title": {
+          "zh": "臺瑞經貿對話暨第 42 屆經濟合作會議臺北登場，聚焦 AI、6G 與綠能轉型",
+          "en": "Taiwan, Sweden host trade talks in Taipei"
+        },
+        "summary": {
+          "zh": "經濟部次長江文若與瑞典外貿國務秘書 Diana Janse 於 2026 年 5 月共同主持臺瑞經貿對話，攜手第 42 屆臺瑞聯合商務會議推動 AI 算力、6G 通訊、綠色轉型與智慧醫療合作。",
+          "en": "Co-hosted by Taiwan Deputy Economic Minister Cynthia Kiang and Swedish State Secretary Diana Janse, the May 2026 talks and 42nd Joint Business Council Meeting prioritized AI infrastructure, 6G, green transition, and smart healthcare."
+        },
+        "url": "https://taiwantoday.tw/news.php?unit=2&post=254133"
+      },
+      {
+        "date": "2026-05-23",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "「瑞典日在臺北」疫後首度回歸 展現永續時尚、設計與雙邊民間情誼",
+          "en": "Sweden Days Taipei returns for 1st time since COVID-19 pandemic"
+        },
+        "summary": {
+          "zh": "由瑞典貿易暨投資委員會等單位主辦的「瑞典日在臺北」於 2026 年 5 月重磅登場，集結瑞典永續品牌與臺北市政交流，推廣綠色生活與創新設計。",
+          "en": "Sweden Days returned to Taipei in May 2026 for the first time since the pandemic, celebrating sustainability, innovation, and Swedish-Taiwanese cultural ties."
+        },
+        "url": "https://focustaiwan.tw/culture/202605230007"
+      }
+    ]
+  },
+  "denmark": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1557868263-664b79d26c12?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "哥本哈根長堤公園海濱礁石上象徵安徒生童話的「小美人魚」銅像",
+          "en": "The Iconic Little Mermaid Bronze Statue by the Water in Copenhagen"
+        },
+        "location": {
+          "zh": "丹麥哥本哈根",
+          "en": "Copenhagen, Denmark"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1533070963189-1ed2b23c271b?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "丹麥默恩島（Møns Klint）波羅的海畔潔白壯麗的白堊懸崖海岸",
+          "en": "Dramatic White Chalk Cliffs and Baltic Coastline at Møns Klint"
+        },
+        "location": {
+          "zh": "默恩島白崖",
+          "en": "Møns Klint, Denmark"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1563786785330-2ad8162ef53a?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "希勒勒北歐文藝復興建築典範——腓特烈堡宮（Frederiksborg Castle）華麗殿堂",
+          "en": "Historic Interior Hallway of Frederiksborg Castle in Hillerød"
+        },
+        "location": {
+          "zh": "希勒勒腓特烈堡",
+          "en": "Frederiksborg Castle, Hillerød"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1468611840193-64665e0bd7b2?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "全球單車友善之都哥本哈根街頭專用單車道與通勤風景",
+          "en": "Commuters Cycling Along a Dedicated Urban Bike Lane in Copenhagen"
+        },
+        "location": {
+          "zh": "哥本哈根市區",
+          "en": "Copenhagen, Denmark"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1507412306066-2977c0e91a68?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "哥本哈根街角咖啡館共享丹麥輕食與「Hygge」悠閒時光的友人",
+          "en": "Friends Dining Together at a Local Table in Copenhagen"
+        },
+        "location": {
+          "zh": "哥本哈根咖啡館",
+          "en": "Copenhagen, Denmark"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1761474758165-13ea5bbbb8ac?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "百年歷史的哥本哈根趣伏里公園（Tivoli Gardens）音樂廳璀璨夜景",
+          "en": "Tivoli Gardens Concert Hall Illuminated with Colorful Lights at Night"
+        },
+        "location": {
+          "zh": "哥本哈根趣伏里公園",
+          "en": "Tivoli Gardens, Copenhagen"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1639472224891-13b0149ad8b1?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "節慶必吃的傳統丹麥球狀酥餅點心 Æbleskiver",
+          "en": "Traditional Spherical Danish Pastries (Æbleskiver) Served on a Table"
+        },
+        "location": {
+          "zh": "丹麥美食傳統",
+          "en": "Denmark"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1586797222690-e8a311ed2598?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "莎士比亞《哈姆雷特》故事舞台——世界遺產赫爾辛格克倫堡宮（Kronborg Castle）",
+          "en": "UNESCO World Heritage Kronborg Castle Against a Blue Sky in Helsingør"
+        },
+        "location": {
+          "zh": "赫爾辛格克倫堡宮",
+          "en": "Kronborg Castle, Helsingør"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-09-01",
+        "source": "OffshoreWIND.biz",
+        "title": {
+          "zh": "丹麥沃旭能源（Ørsted）920 MW 大彰化東南及西南離岸風場邁入最終試運轉階段",
+          "en": "Ørsted's 920 MW Offshore Wind Project in Taiwan Enters Final Commissioning Phase"
+        },
+        "summary": {
+          "zh": "沃旭能源於 2026 年 9 月在臺中港慶祝大彰化西南第二階段暨西北離岸風場完工，使大彰化離岸風場總裝置容量達 1.82 GW，可供應約 200 萬戶臺灣家庭用電。",
+          "en": "Ørsted marked major construction completion of its 920 MW Greater Changhua 2b and 4 offshore wind farms at Taichung Port in September 2026, bringing its cluster capacity to 1.82 GW."
+        },
+        "url": "https://www.offshorewind.biz/2026/09/01/orsteds-920-mw-offshore-wind-project-in-taiwan-enters-final-commissioning-phase/"
+      },
+      {
+        "date": "2026-03-02",
+        "source": "Focus Taiwan",
+        "title": {
+          "zh": "丹麥臺灣協會正式成立 促進文化傳承與臺丹雙邊民間交流",
+          "en": "Taiwanese association launched in Denmark to promote culture, heritage"
+        },
+        "summary": {
+          "zh": "丹麥臺灣協會於 2026 年 3 月成立並舉辦成立大會，我國駐丹麥代表與旅丹臺僑出席共襄盛舉，強化臺丹文化與民間交流。",
+          "en": "A Taiwanese association launched in Denmark in March 2026, bringing together diplomats and community members to strengthen Taiwan-Denmark cultural ties."
+        },
+        "url": "https://focustaiwan.tw/culture/202603020008"
+      }
+    ]
+  },
+  "finland": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1560358715-3dd137f4d5c2?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "榮獲全球最佳公共圖書館美譽的赫爾辛基頌歌中央圖書館（Oodi）螺旋階梯",
+          "en": "Illuminated Spiral Staircase Inside Helsinki Central Library Oodi"
+        },
+        "location": {
+          "zh": "赫爾辛基 Oodi 圖書館",
+          "en": "Helsinki, Finland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1622997640408-ff8ac362ff36?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "「千湖之國」芬蘭夏日蒼翠松林與白樺環抱的靜謐湖光山色",
+          "en": "Serene Summer Lake Lined with Lush Pine and Birch Forest in Finland"
+        },
+        "location": {
+          "zh": "芬蘭湖區",
+          "en": "Finnish Lakeland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1676452502636-2e527b03581d?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "聯合國無形文化遺產——芬蘭傳統燃木桑拿（Sauna）溫潤木屋文化",
+          "en": "Traditional Finnish Wood-Fired Sauna Culture"
+        },
+        "location": {
+          "zh": "芬蘭桑拿浴室",
+          "en": "Finland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1557261651-a6beab93541f?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "赫爾辛基亞歷山大大街（Aleksanterinkatu）經典綠黃電車與行人日常",
+          "en": "Green-and-Yellow City Tram and Pedestrians on Aleksanterinkatu, Helsinki"
+        },
+        "location": {
+          "zh": "赫爾辛基市中心",
+          "en": "Aleksanterinkatu, Helsinki"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1584380029866-f03d863766a5?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "芬蘭極圈羅瓦涅米（Rovaniemi）銀白雪地乘著哈士奇雪橇的冬日體驗",
+          "en": "People Husky Sledding Across Snowy Landscapes in Rovaniemi, Finnish Lapland"
+        },
+        "location": {
+          "zh": "拉普蘭羅瓦涅米",
+          "en": "Rovaniemi, Lapland"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1678401721075-285ce772c5fc?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "赫爾辛基市中心夏日文化慶典熱鬧鼓隊遊行與歡騰人群",
+          "en": "Vibrant Outdoor Summer Cultural Festival and Parade in Central Helsinki"
+        },
+        "location": {
+          "zh": "赫爾辛基",
+          "en": "Helsinki, Finland"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1668015963840-3f53d49dc7f6?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "芬蘭「Pulla」小豆蔻肉桂捲（Korvapuusti）佐世界第一高人均咖啡文化",
+          "en": "Freshly Baked Nordic Cinnamon Rolls Paired with Finland's Coffee Culture"
+        },
+        "location": {
+          "zh": "芬蘭烘焙文化",
+          "en": "Finland"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1712638821141-2d0b381b2e9d?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "赫爾辛基外海聯合國世界文化遺產「芬蘭堡」（Suomenlinna）古老石砌海上要塞",
+          "en": "Historic Fortification Walls of the UNESCO-Listed Suomenlinna Sea Fortress"
+        },
+        "location": {
+          "zh": "芬蘭堡海上要塞",
+          "en": "Suomenlinna, Helsinki"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-08-04",
+        "source": "Focus Taiwan",
+        "title": {
+          "zh": "芬蘭前總理馬林訪臺出席凱達格蘭論壇演說 呼籲民主陣營強化韌性合作",
+          "en": "'One China' policy may complicate int'l response to Taiwan: Ex-Finnish PM"
+        },
+        "summary": {
+          "zh": "芬蘭前總理馬林（Sanna Marin）於 2026 年 8 月訪臺出席凱達格蘭論壇發表專題演說，強調臺灣強化全社會防衛韌性與民主夥伴交流之重要性。",
+          "en": "Speaking at the Ketagalan Forum in Taipei, former Finnish PM Sanna Marin emphasized Taiwan's societal resilience and democratic partnerships."
+        },
+        "url": "https://focustaiwan.tw/politics/202608040019"
+      },
+      {
+        "date": "2026-05-21",
+        "source": "University of Turku",
+        "title": {
+          "zh": "芬蘭圖爾庫大學舉辦「臺芬對談：防制錯假訊息與複合威脅」研討會",
+          "en": "Comparing Notes between Finland and Taiwan on Disinformation and Hybrid Threats"
+        },
+        "summary": {
+          "zh": "芬蘭圖爾庫大學東亞研究中心於 2026 年 5 月邀請駐芬蘭代表林昶佐與芬蘭資安韌性學者齊聚一堂，就臺芬全社會防衛韌性與反制複合威脅交流經驗。",
+          "en": "Hosted by the University of Turku's Centre for East Asian Studies with Taiwan Representative Freddy Lim, the May 2026 seminar compared Finnish and Taiwanese strategies against hybrid threats and disinformation."
+        },
+        "url": "https://finlandtaiwanseminar.fi/"
+      }
+    ]
+  },
+  "russia": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1603811324663-bdb01c6cc232?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "聖彼得堡冬宮廣場亞歷山大紀念柱與世界三大博物館之一艾爾米塔什冬宮",
+          "en": "Alexander Column and the Winter Palace (State Hermitage Museum) in St. Petersburg"
+        },
+        "location": {
+          "zh": "聖彼得堡冬宮廣場",
+          "en": "Palace Square, St. Petersburg"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1731614994183-2c4f73d0c487?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "西伯利亞世界最深淡水湖「貝加爾湖」冬季晶瑩剔透的湛藍冰層與雪山",
+          "en": "Frozen Blue Ice Landscape of Lake Baikal Framed by Mountains in Winter"
+        },
+        "location": {
+          "zh": "西伯利亞貝加爾湖",
+          "en": "Lake Baikal, Siberia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1646419680123-51ee65084232?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "素有「地下藝術宮殿」美譽的莫斯科地鐵古典拱頂與華麗建築",
+          "en": "Ornate Subterranean Architecture of a Historic Moscow Metro Station"
+        },
+        "location": {
+          "zh": "莫斯科地鐵",
+          "en": "Moscow Metro, Russia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1634321574673-5aa7de8308df?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "「北方威尼斯」聖彼得堡運河水岸與新古典主義歷史街區",
+          "en": "Scenic Canal and Classical Architecture in Saint Petersburg"
+        },
+        "location": {
+          "zh": "聖彼得堡運河",
+          "en": "St. Petersburg, Russia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1696095028703-541b0fbcb336?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "莫斯科知名文化行人徒步區阿爾巴特街（Arbat Street）熱鬧街景",
+          "en": "Pedestrians Strolling Along Historic Arbat Street in Moscow"
+        },
+        "location": {
+          "zh": "莫斯科阿爾巴特街",
+          "en": "Arbat Street, Moscow"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1770802858320-50848db704d5?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "俄羅斯送冬謝肉節（Maslenitsa）象徵春陽的傳統金黃薄餅（Blini）",
+          "en": "Traditional Russian Blini Pancakes Prepared for Maslenitsa Spring Celebrations"
+        },
+        "location": {
+          "zh": "俄羅斯送冬節",
+          "en": "Russia"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1648726445011-9fbf3a5ddb90?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "斯拉夫飲食經典——濃郁鮮紅的傳統甜菜根羅宋湯（Borscht）",
+          "en": "Bowl of Traditional Red Borscht Soup Garnished with Fresh Herbs"
+        },
+        "location": {
+          "zh": "俄羅斯傳統料理",
+          "en": "Russia"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1665996090323-12c6d5097abb?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界遺產——莫斯科克里姆林宮紅磚城牆與救世主塔暮色",
+          "en": "UNESCO-Listed Moscow Kremlin Walls and Spasskaya Tower at Dusk"
+        },
+        "location": {
+          "zh": "莫斯科克里姆林宮",
+          "en": "Moscow Kremlin, Russia"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-09-02",
+        "source": "Global Taiwan Institute",
+        "title": {
+          "zh": "全球臺灣研究中心評析：面對俄烏戰事與威權供應鏈，臺灣亟需升級獨立制裁策略",
+          "en": "Taiwan Needs a New Sanctions Strategy"
+        },
+        "summary": {
+          "zh": "報告分析臺灣自 2022 年起配合西方實施對俄戰略性高科技貨品（SHTC）出口管制後的實效，並呼籲透過法制改革防堵經由第三國轉運規避晶片管制。",
+          "en": "The September 2026 Global Taiwan Brief examines Taiwan's alignment with Western SHTC export controls against Russia and argues for stronger statutory mechanisms to prevent third-party transshipment."
+        },
+        "url": "https://globaltaiwan.org/2026/09/taiwan-needs-a-new-sanctions-strategy/"
+      },
+      {
+        "date": "2026-10-02",
+        "source": "MOFA R.O.C. (Taiwan)",
+        "title": {
+          "zh": "外交部嚴正說明臺灣對俄石油腦進口實況 重申配合國際對俄制裁與國營零採購立場",
+          "en": "MOFA response to media reports regarding Russian naphtha imports"
+        },
+        "summary": {
+          "zh": "外交部說明自 2023 年起國營事業已全面停止採購俄國原油與石油腦，並持續強化戰略性高科技貨品（SHTC）出口管制，與民主盟友同步維持對俄制裁立場。",
+          "en": "Taiwan's MOFA reiterated that state-owned enterprises halted direct Russian crude and naphtha purchases in 2023 while enforcing strict SHTC export controls in alignment with allies."
+        },
+        "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1330&s=120823"
+      }
+    ]
+  },
+  "usa": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1629671119816-f39d021f1037?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "華盛頓哥倫比亞特區綠蔭大道盡頭莊嚴矗立的美國國會大廈圓頂",
+          "en": "The United States Capitol Building Framed by a Tree-Lined Avenue in Washington, D.C."
+        },
+        "location": {
+          "zh": "華盛頓哥倫比亞特區",
+          "en": "Washington, D.C., USA"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "加州優勝美地國家公園花崗岩峭壁與穿谷而過的澄澈溪流",
+          "en": "River Flowing Through Yosemite Valley Framed by Granite Cliffs and Pines"
+        },
+        "location": {
+          "zh": "加州優勝美地",
+          "en": "Yosemite National Park, California"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "美國本土藝術瑰寶——現場爵士樂團舞台上的薩克斯風即興演奏",
+          "en": "Live American Jazz Concert Performance Highlighting the Saxophone"
+        },
+        "location": {
+          "zh": "美國爵士音樂現場",
+          "en": "United States"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1529218402470-5dec8fea0761?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "紐約曼哈頓白晝車水馬龍、行人川流不息的都會街區脈動",
+          "en": "Busy Daytime Street Scene with Pedestrians and Traffic in New York City"
+        },
+        "location": {
+          "zh": "紐約市曼哈頓",
+          "en": "New York City, New York"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1575372587186-5012f8886b4e?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "秋日金黃落葉時節漫步於紐約中央公園林蔭小徑的市民身影",
+          "en": "People Walking Along an Autumn Leaf-Strewn Path in Central Park, New York"
+        },
+        "location": {
+          "zh": "紐約中央公園",
+          "en": "Central Park, New York"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1533230408708-8f9f91d1235a?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "美國國慶獨立日（7 月 4 日）夜空中璀璨綻放的慶典煙火",
+          "en": "Vibrant Fireworks Display Lighting Up the Night Sky for Independence Day"
+        },
+        "location": {
+          "zh": "美國國慶慶典",
+          "en": "United States"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1774923097632-c98e17b7e842?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "美國南方經典慢火煙燻烤肉（BBQ）厚切牛胸肉拼盤",
+          "en": "Classic Smoked American BBQ Beef Brisket Sliced on Butcher Paper"
+        },
+        "location": {
+          "zh": "美國德州／南方烤肉",
+          "en": "United States"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1532675288963-dcf55c6f3050?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "全球首座國家公園兼 UNESCO 世界遺產——黃石國家公園壯闊湖山原野",
+          "en": "Scenic Mountain Lake and Wilderness in UNESCO-Listed Yellowstone National Park"
+        },
+        "location": {
+          "zh": "懷俄明州黃石公園",
+          "en": "Yellowstone National Park, Wyoming"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-09-09",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "AIT 處長谷立言於台北安全對話演說：臺海衝突對全球經濟衝擊恐超越二戰",
+          "en": "Economic impact of Taiwan Strait conflict could exceed WWII's: AIT chief"
+        },
+        "summary": {
+          "zh": "美國在台協會處長谷立言於 2026 台北安全對話發表專題演說，強調印太和平與臺美深化無人系統、不對稱嚇阻及全社會防衛韌性合作。",
+          "en": "AIT Director Raymond Greene warned at the 2026 Taipei Security Dialogue of severe global economic stakes across the Taiwan Strait while urging expanded asymmetric deterrence."
+        },
+        "url": "https://focustaiwan.tw/politics/202609090014"
+      },
+      {
+        "date": "2026-07-04",
+        "source": "Taiwan Today",
+        "title": {
+          "zh": "AIT 處長谷立言出席臺美高層國際酒會 見證堅實友誼與安全夥伴關係",
+          "en": "AIT Director Raymond Greene Attends International Diplomatic Reception in Taipei"
+        },
+        "summary": {
+          "zh": "谷立言處長於臺北出席國際外交交流活動並與我國高層官員及各國使節同框交流，展現《臺灣關係法》架構下堅若磐石的臺美夥伴關係。",
+          "en": "AIT Director Raymond Greene joined Taiwanese leaders and Taipei's diplomatic corps at a 2026 international reception reaffirming rock-solid U.S.-Taiwan partnership ties."
+        },
+        "url": "https://taiwantoday.tw/print/Snapshots/285046/International-gathering"
+      }
+    ]
+  },
+  "canada": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1515787842934-e002e6bb9c07?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "安大略省夜色燈影映照下氣勢磅礴的尼加拉大瀑布（Niagara Falls）",
+          "en": "Niagara Falls Illuminated with Colorful Lights at Night in Ontario"
+        },
+        "location": {
+          "zh": "安大略省尼加拉瀑布",
+          "en": "Niagara Falls, Ontario"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1664466935816-4cf27816333e?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "亞伯達省班夫國家公園十峰山環繞下的夢蓮湖（Moraine Lake）碧藍奇景",
+          "en": "Moraine Lake Surrounded by Snow-Capped Peaks in Banff National Park"
+        },
+        "location": {
+          "zh": "班夫夢蓮湖",
+          "en": "Moraine Lake, Banff"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1552534352-269fd840acda?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "象徵加拿大國民運動精神的冰上曲棍球（Ice Hockey）球門與冰場",
+          "en": "Red-Trimmed Ice Hockey Goal Net Representing Canada's Beloved Winter Sport"
+        },
+        "location": {
+          "zh": "加拿大冰球場",
+          "en": "Canada"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1572277915715-fc1143c34501?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "加拿大第一大城多倫多夜間街頭霓虹光影與遠方國家電視塔",
+          "en": "Evening Streetscape and Glowing CN Tower Lights in Downtown Toronto"
+        },
+        "location": {
+          "zh": "安大略省多倫多",
+          "en": "Toronto, Ontario"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1603415526960-f7e0328c63b1?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "於亞伯達省卡納納斯基斯（Kananaskis）山林健行的加拿大人日常肖像",
+          "en": "Portrait of a Hiker Outdoors in Kananaskis Country, Alberta"
+        },
+        "location": {
+          "zh": "亞伯達省卡納納斯基斯",
+          "en": "Kananaskis, Alberta"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1717852155236-6f7f3b7f823d?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "加拿大國慶日（7 月 1 日）夜空中綻放的繽紛慶祝煙火",
+          "en": "Nighttime Fireworks Display Celebrating Canada Day"
+        },
+        "location": {
+          "zh": "加拿大國慶慶典",
+          "en": "Canada"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1565299543923-37dd37887442?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "加拿大楓葉國代表風味——金黃純楓糖漿淋上鬆餅的經典早午餐",
+          "en": "Pure Golden Maple Syrup Poured Over a Freshly Made Stack of Pancakes"
+        },
+        "location": {
+          "zh": "加拿大楓糖飲食",
+          "en": "Canada"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1524022523577-9005d7ae69d3?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界遺產魁北克老城區（Old Québec）冬日雪景與歐陸古城街道",
+          "en": "Historic Winter Street Architecture in UNESCO-Listed Old Québec City"
+        },
+        "location": {
+          "zh": "魁北克老城",
+          "en": "Old Québec, Canada"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-11-19",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "加拿大總理表達貿易協議樂觀預期　臺灣經貿辦盼儘速完成簽署臺加 TCFA",
+          "en": "Taiwan hopes to sign trade deal with Canada soon after Carney's remarks"
+        },
+        "summary": {
+          "zh": "繼加拿大總理表達推動協定進展後，我國經貿談判辦公室於 2026 年 11 月表示期待儘速正式簽署《臺加貿易合作架構協議》（TCFA），擴大雙邊數位與綠色貿易。",
+          "en": "Following optimistic remarks from Ottawa in November 2026, Taiwan's Office of Trade Negotiations expressed readiness to finalize and sign the Canada-Taiwan Trade Cooperation Framework Agreement."
+        },
+        "url": "https://focustaiwan.tw/politics/202611190019"
+      },
+      {
+        "date": "2026-06-30",
+        "source": "Asia Pacific Foundation of Canada",
+        "title": {
+          "zh": "加臺產業戰略合作新契機：攜手布局 AI 算力、晶片與關鍵礦產",
+          "en": "How Canada and Taiwan Can Team Up on AI, Chips, and Critical Minerals"
+        },
+        "summary": {
+          "zh": "2026 年 6 月報告深入剖析如何結合臺灣半導體製造優勢與加拿大人工智慧研發及關鍵礦產資源，打造兼具安全與韌性的科技夥伴關係。",
+          "en": "This June 2026 APF Canada policy brief explores pairing Taiwan's semiconductor ecosystem with Canada's AI research hubs and critical mineral reserves."
+        },
+        "url": "https://www.asiapacific.ca/publication/how-canada-and-taiwan-can-team-ai-chips-and-critical-minerals"
+      }
+    ]
+  },
+  "mexico": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1533251568747-725d423801d3?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "墨西哥城代表性藝術殿堂「藝術宮」（Palacio de Bellas Artes）大理石立面與金橘圓頂",
+          "en": "Marble Facade and Iconic Domed Roof of Palacio de Bellas Artes in Mexico City"
+        },
+        "location": {
+          "zh": "墨西哥城藝術宮",
+          "en": "Mexico City, Mexico"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1632771180931-0bd6cab65d0c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "猶加敦半島岩石洞穴內清澈湛藍的馬雅聖井天然溶洞（Cenote）",
+          "en": "Crystal Turquoise Natural Pool Inside a Rocky Mexican Cave Cenote"
+        },
+        "location": {
+          "zh": "猶加敦天然井",
+          "en": "Yucatán Peninsula, Mexico"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1606248590187-d65f23e625ff?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "色彩繽紛、香氣四溢的墨西哥傳統露天市集美食攤位日常",
+          "en": "Bustling Traditional Mexican Street Food Market Stall"
+        },
+        "location": {
+          "zh": "墨西哥傳統市集",
+          "en": "Mexico"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1592087223105-dcfd0c0beeed?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "南墨文化古城瓦哈卡（Oaxaca de Juárez）典雅彩色外牆與歷史街道",
+          "en": "Classic Architectural Street Scene in Oaxaca de Juárez"
+        },
+        "location": {
+          "zh": "瓦哈卡市",
+          "en": "Oaxaca de Juárez, Mexico"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1573485905785-f8f87e7bf82c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "身著華麗傳統刺繡服飾的墨西哥「街頭樂隊」（Mariachi）演奏家",
+          "en": "Traditional Mexican Mariachi Musicians in Embroidered Attire"
+        },
+        "location": {
+          "zh": "墨西哥城",
+          "en": "Mexico City, Mexico"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1698693151857-3b0a3da41282?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國無形文化遺產——墨西哥城色彩斑斕的「亡靈節」（Día de los Muertos）紀念祭壇與裝置",
+          "en": "Colorful Día de los Muertos (Day of the Dead) Display in Mexico City"
+        },
+        "location": {
+          "zh": "墨西哥城亡靈節",
+          "en": "Mexico City, Mexico"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1646461030992-8ee25877b85f?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國無形文化遺產墨西哥料理精髓——現做玉米餅捲餡「塔可」（Tacos）",
+          "en": "Three Authentic Mexican Tacos Served Fresh on a Plate"
+        },
+        "location": {
+          "zh": "墨西哥傳統美食",
+          "en": "Mexico"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1780121477106-25bcde798d1a?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界遺產——墨西哥中部宏偉的「特奧蒂瓦坎」（Teotihuacán）太陽與月亮金字塔群",
+          "en": "Visitors at the UNESCO-Listed Ancient Pyramids of Teotihuacán"
+        },
+        "location": {
+          "zh": "特奧蒂瓦坎古城",
+          "en": "Teotihuacán, Mexico"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-12-03",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "臺灣館進軍 2026 墨西哥瓜達拉哈拉國際書展 推廣百餘部原創繪本與當代文學",
+          "en": "Taiwan promotes children's books, queer literature at Mexico book fair"
+        },
+        "summary": {
+          "zh": "臺灣代表團於 2026 年 12 月赴墨西哥瓜達拉哈拉國際書展設立專區，展出 127 部原創作品並舉辦作家對談，拓寬臺墨跨太平洋西語文化交流版圖。",
+          "en": "Taiwan showcased 127 original titles and hosted author talks at the 2026 Guadalajara International Book Fair (FIL Guadalajara), expanding Taiwan-Mexico literary and cultural exchange."
+        },
+        "url": "https://focustaiwan.tw/culture/202612030007"
+      },
+      {
+        "date": "2026-10-08",
+        "source": "MEXICONOW",
+        "title": {
+          "zh": "逾三百家臺商深耕北美近岸製造，臺墨科技與產業夥伴關係持續升級",
+          "en": "Taiwan Strengthens Its Technological and Business Partnership with Mexico"
+        },
+        "summary": {
+          "zh": "2026 年 10 月專題報導指出，鴻海、緯創、廣達、英業達等約 300 家臺商在墨西哥創造數萬就業機會，深化雙邊在 AI 伺服器與車用電子生態系合作。",
+          "en": "Highlighting roughly 300 Taiwanese enterprises operating across Mexico—including Foxconn, Wistron, Quanta, and Inventec—the report details deepening tech and supply-chain integration in late 2026."
+        },
+        "url": "https://mexico-now.com/taiwan-strengthens-its-technological-and-business-partnership-with-mexico/"
+      }
+    ]
+  }
+}

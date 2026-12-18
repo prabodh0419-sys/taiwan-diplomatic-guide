@@ -1,0 +1,1210 @@
+{
+  "mongolia": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1765294662168-b447bd9e2e00?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "矗立於草原晴空下的成吉思汗騎馬巨型不鏽鋼雕像群",
+          "en": "Monumental Genghis Khan Equestrian Statue Under Clear Steppe Skies"
+        },
+        "location": {
+          "zh": "中央省寸金博勒德格",
+          "en": "Tsonjin Boldog, Töv Province"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1607851426604-c8926e051798?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "「東方藍珍珠」庫蘇古爾湖清澈湖水與北國山林岸線",
+          "en": "Pristine Waters and Shoreline of Lake Khövsgöl in Northern Mongolia"
+        },
+        "location": {
+          "zh": "庫蘇古爾湖",
+          "en": "Lake Khövsgöl, Mongolia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1749610391764-e27ccac1560c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "金色夕陽餘暉映照著遼闊草原上的傳統蒙古包（Ger）營地",
+          "en": "Traditional Mongolian Ger Yurt Glowing at Sunset on the Open Steppe"
+        },
+        "location": {
+          "zh": "蒙古遊牧草原",
+          "en": "Mongolian Steppe"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1710560188942-31e28e9bb671?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "首都烏蘭巴托蘇赫巴托廣場柱廊與歷史紀念建築日常風貌",
+          "en": "Civic Architecture, Colonnades, and Monument in Central Ulaanbaatar"
+        },
+        "location": {
+          "zh": "烏蘭巴托市中心",
+          "en": "Ulaanbaatar, Mongolia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613294576628-49eddfb5ef10?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "世代與天地共生的蒙古草原遊牧家庭與傳統生活風采",
+          "en": "Mongolian Nomadic Family and Everyday Pastoral Life on the Steppe"
+        },
+        "location": {
+          "zh": "蒙古草原牧區",
+          "en": "Rural Steppe, Mongolia"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1613294576846-73901118ef6d?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "七月那達慕大會（Naadam）草原則馬奔騰競技盛景",
+          "en": "Mongolian Horse Racing During the Traditional Naadam Festival"
+        },
+        "location": {
+          "zh": "那達慕賽馬場",
+          "en": "Steppe Racecourse, Mongolia"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1631894801081-0147235e7c13?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "節慶款待賓客必備的傳統手捏蒸餃（Buuz）料理",
+          "en": "Steamed Savory Dumplings Reflecting Traditional Mongolian Buuz Cuisine"
+        },
+        "location": {
+          "zh": "烏蘭巴托傳統餐桌",
+          "en": "Ulaanbaatar, Mongolia"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1647420918413-0718792134ee?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "白雪覆蓋的蒙古北方河谷森林與原始游牧自然地貌",
+          "en": "Snow-Draped River Valley and Boreal Forest in Northern Mongolia"
+        },
+        "location": {
+          "zh": "達爾哈德河谷",
+          "en": "Darkhad Valley, Mongolia"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-09-10",
+        "source": "Ministry of Foreign Affairs (ROC)",
+        "title": {
+          "zh": "從蒙古到前線外交：外交部外交及國際事務學院於屏東舉辦公眾外交研習營",
+          "en": "From Mongolia to Frontline Diplomacy: IDIA Hosts Public Diplomacy Workshop in Pingtung"
+        },
+        "summary": {
+          "zh": "外交部外講所赴屏東縣舉辦公眾外交研習，以臺蒙農業節水育苗及醫療交流等實務合作為案例，促進地方外交人才培訓與雙邊經驗分享。",
+          "en": "MOFA's Institute of Diplomacy and International Affairs hosted a workshop in Pingtung highlighting practical Taiwan-Mongolia cooperation in water-saving agriculture and medical exchanges."
+        },
+        "url": "https://www.mofa.gov.tw/en/News_Content.aspx?n=46&s=123032"
+      },
+      {
+        "date": "2026-07-02",
+        "source": "Academia Sinica",
+        "title": {
+          "zh": "中研院攜手大學深化臺灣與蒙古科研合作，四方簽署合作備忘錄",
+          "en": "Academia Sinica and University Partners Deepen Taiwan–Mongolia Scientific Cooperation with Four-Party MoU"
+        },
+        "summary": {
+          "zh": "中央研究院與臺灣頂尖大學及蒙古科學院代表簽署四方科研合作備忘錄，推動生醫轉譯、人才培育與跨國前瞻學術交流。",
+          "en": "Academia Sinica, Taiwanese universities, and Mongolian scientific counterparts signed a four-party MoU to expand biomedical translation, talent cultivation, and joint research."
+        },
+        "url": "https://www.sinica.edu.tw/News_Content/55/3846"
+      }
+    ]
+  },
+  "european-union": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1594810459121-0dc1e2271b67?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "布魯塞爾歐盟總部建築群前飄揚的十二星歐盟藍旗",
+          "en": "Blue European Union Flag Flying Outside EU Institutional Buildings in Brussels"
+        },
+        "location": {
+          "zh": "布魯塞爾歐盟區",
+          "en": "European Quarter, Brussels"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1539066811355-810c90eabfbc?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "橫亙歐陸心臟的阿爾卑斯山脈壯闊峰巒與冰川谷地",
+          "en": "Dramatic Alpine Peaks and Mountain Valleys Across Continental Europe"
+        },
+        "location": {
+          "zh": "歐洲阿爾卑斯山脈",
+          "en": "European Alps"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1779800513934-926b4dba86cc?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "歐陸古典音樂殿堂內的水晶吊燈、管風琴與交響樂演出",
+          "en": "Ornate European Concert Hall with Chandeliers, Pipe Organ, and Live Audience"
+        },
+        "location": {
+          "zh": "歐洲古典音樂廳",
+          "en": "European Concert Hall"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1754408380874-51789adab30b?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "穿梭於歐洲石板街道與歷史建築間的紅色城市有軌電車",
+          "en": "Red City Tram Gliding Along Historic European Cobblestone Streets"
+        },
+        "location": {
+          "zh": "歐洲城市街區",
+          "en": "European City Street"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1771496441451-ad6d2f8b88a0?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "歐洲街頭露天咖啡座上悠閒交談與共享午後時光的市民",
+          "en": "Locals Gathering and Conversing at an Outdoor European Street Café"
+        },
+        "location": {
+          "zh": "歐陸城市咖啡座",
+          "en": "European Outdoor Café"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1749566787847-4e57b5e750ea?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "紀念五月九日「歐洲日」舒曼宣言精神的歐盟旗幟迎風飄揚",
+          "en": "European Union Flag Waving in Celebration of Europe Day Unity"
+        },
+        "location": {
+          "zh": "歐洲日慶典",
+          "en": "European Union"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1786340716499-5d4d945031b2?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "凝聚地理標示（PDO）工藝的歐陸手工乳酪與佳釀美酒",
+          "en": "Artisanal European Cheeses and Regional Wines Arranged on Wooden Crates"
+        },
+        "location": {
+          "zh": "歐陸食品市集",
+          "en": "European Artisan Market"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1763042946633-a79f5c824e81?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "歐洲歷史悠久的中世紀石造城堡尖塔與跨國文化遺產群",
+          "en": "Ornate Historic Stone Castle Spires Representing Europe's UNESCO Heritage"
+        },
+        "location": {
+          "zh": "歐洲歷史古堡",
+          "en": "Historic Europe"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-10-08",
+        "source": "European Chamber of Commerce Taiwan (ECCT)",
+        "title": {
+          "zh": "2026 年在臺歐洲企業信心調查結果發布",
+          "en": "2026 European Business in Taiwan Business Confidence Survey results"
+        },
+        "summary": {
+          "zh": "歐洲經貿辦事處（EETO）與歐洲商會公布首份全歐盟規模在臺企業信心調查，逾 72% 受訪歐企看好臺灣未來一年商業環境並規劃擴大在臺營運。",
+          "en": "Released jointly with EETO, the 2026 pan-EU survey shows over 72% of European businesses in Taiwan hold a positive outlook for the coming year and over 67% plan to expand."
+        },
+        "url": "https://www.ecct.com.tw/2026-european-business-in-taiwan-business-confidence-survey-results/"
+      },
+      {
+        "date": "2026-05-26",
+        "source": "European Chamber of Commerce Taiwan (ECCT)",
+        "title": {
+          "zh": "2026 歐洲日晚宴：以夥伴關係共築繁榮",
+          "en": "ECCT Premium Event – 2026 Europe Day Dinner"
+        },
+        "summary": {
+          "zh": "歐洲經貿辦事處與歐洲商會舉辦 2026 年歐洲日晚宴，聚焦歐臺經貿投資、綠色轉型與科技供應鏈韌性合作。",
+          "en": "European and Taiwanese officials and business leaders gathered in Taipei for the 2026 Europe Day Dinner under the theme 'Building Prosperity Through Partnership'."
+        },
+        "url": "https://www.ecct.com.tw/ecct-premium-event-2026-europe-day-dinner"
+      }
+    ]
+  },
+  "france": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1793644333528-e9b69ab12399?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "矗立於巴黎星形廣場與香榭麗舍大道軸線上的凱旋門",
+          "en": "Arc de Triomphe Rising Above Place Charles de Gaulle in Paris"
+        },
+        "location": {
+          "zh": "巴黎凱旋門",
+          "en": "Arc de Triomphe, Paris"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1711619034500-8f562ce7bf4f?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "夏慕尼白朗峰腳下針葉林與法屬阿爾卑斯山皚皚雪峰",
+          "en": "Pine Slopes Beneath Snow-Capped Alpine Peaks in Chamonix, France"
+        },
+        "location": {
+          "zh": "夏慕尼阿爾卑斯山",
+          "en": "Chamonix, French Alps"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1532702229413-a9ec46471ca0?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "巴黎羅浮宮古典藝術畫廊與世界級藝術人文殿堂",
+          "en": "Classic Art Gallery Interior Inside the Musée du Louvre, Paris"
+        },
+        "location": {
+          "zh": "巴黎羅浮宮",
+          "en": "Musée du Louvre, Paris"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1544824970-74e900cae286?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "巴黎街角典雅的法式餐館門面與林蔭步道日常景致",
+          "en": "Classic Parisian Bistro Facade Along a Charming City Street"
+        },
+        "location": {
+          "zh": "巴黎街區",
+          "en": "Paris, France"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1792131760880-5910e24be61b?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "秋日廣場露天咖啡座裡享受咖啡與交談時光的法國市民",
+          "en": "People Relaxing at an Outdoor French Square Café in Autumn"
+        },
+        "location": {
+          "zh": "法國城市廣場",
+          "en": "French City Square"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1638369321344-f798c79799ea?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "巴黎夜空下璀璨閃耀的艾菲爾鐵塔與法蘭西慶典氛圍",
+          "en": "Illuminated Eiffel Tower Shining Against the Paris Night Sky"
+        },
+        "location": {
+          "zh": "巴黎戰神廣場",
+          "en": "Paris, France"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "剛出爐的法式可頌與手工長棍麵包（UNESCO 無形文化遺產）",
+          "en": "Freshly Baked French Croissants and Artisanal Pastries on Display"
+        },
+        "location": {
+          "zh": "法國傳統烘焙坊",
+          "en": "French Boulangerie"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1791802026047-3273451dee4a?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "塞納河畔哥德式建築傑作巴黎聖母院與世界遺產河岸風光",
+          "en": "Notre-Dame Cathedral Standing Along the UNESCO-Listed Banks of the Seine"
+        },
+        "location": {
+          "zh": "巴黎西堤島",
+          "en": "Île de la Cité, Paris"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-08-27",
+        "source": "Bureau français de Taipei",
+        "title": {
+          "zh": "龐維德（Frédéric Laplanche）就任法國在台協會主任",
+          "en": "Frédéric Laplanche Takes Office as Director of the French Office in Taipei"
+        },
+        "summary": {
+          "zh": "資深漢學外交官龐維德於 2026 年 8 月正式履新法國在台協會主任，推動臺法在 AI、量子、航太、淨零能源及文化領域的全面夥伴關係。",
+          "en": "Veteran sinologist and diplomat Frédéric Laplanche officially assumed office in August 2026 as Director of the French Office in Taipei, advancing bilateral tech, energy, and cultural cooperation."
+        },
+        "url": "https://france-taipei.org/Fr%C3%A9d%C3%A9ric-Laplanche-directeur-de-France-a-Taiwan"
+      },
+      {
+        "date": "2026-08-28",
+        "source": "Liberty Times (自由時報)",
+        "title": {
+          "zh": "法國新任駐台代表龐維德是台灣女婿，三度駐台讚 30 年轉變",
+          "en": "New French Representative Frédéric Laplanche Marks Third Posting in Taiwan, Praises 30 Years of Transformation"
+        },
+        "summary": {
+          "zh": "龐維德於抵任媒體茶敘中以流利中文分享與臺灣逾三十載深厚情緣，並強調臺法在半導體之外的航太、海洋、文化與民主供應鏈合作潛力龐大。",
+          "en": "Speaking fluent Mandarin at his inaugural Taipei press briefing, Laplanche highlighted over 30 years of personal ties to Taiwan and broad France–Taiwan cooperation beyond semiconductors."
+        },
+        "url": "https://news.ltn.com.tw/news/politics/breakingnews/5555796"
+      }
+    ]
+  },
+  "united-kingdom": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1572370666120-d171df6d8473?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "倫敦西敏市白金漢宮維多利亞女王紀念碑與皇家正門景觀",
+          "en": "Buckingham Palace Facade and Victoria Memorial in Central London"
+        },
+        "location": {
+          "zh": "英國倫敦",
+          "en": "London, United Kingdom"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1681981271057-788d86edc6cd?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "蘇格蘭高地（Scottish Highlands）壯麗蒼茫的冰川峽谷與荒原",
+          "en": "Rugged Glens and Sweeping Moorlands of the Scottish Highlands"
+        },
+        "location": {
+          "zh": "蘇格蘭高地",
+          "en": "Scottish Highlands, Scotland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1765305147122-97221be82a58?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "英國百年大學殿堂宏偉的石造階梯與學術人文傳統",
+          "en": "Ornate Historic Stone Staircase and University Architecture in Britain"
+        },
+        "location": {
+          "zh": "牛津／英國大學城",
+          "en": "Historic University Architecture, UK"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1488747279002-c8523379faaa?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "倫敦西敏街頭穿梭的經典紅色雙層巴士與都市脈動",
+          "en": "Iconic Red Double-Decker Bus Moving Through Westminster Streets, London"
+        },
+        "location": {
+          "zh": "倫敦西敏街區",
+          "en": "Westminster, London"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1791637262843-f8d9e2ff624d?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "倫敦傳統酒館（Pub）外信步而過的市民與英倫街頭生活",
+          "en": "Pedestrians Walking Past a Classic Traditional London Pub"
+        },
+        "location": {
+          "zh": "倫敦街區酒館",
+          "en": "London Street, UK"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1561754435-d5288c2c5afa?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "白金漢宮前英國皇家衛隊（King's Guard）典禮儀仗列隊遊行",
+          "en": "Ceremonial Parade of the British Royal Guard Along the Mall, London"
+        },
+        "location": {
+          "zh": "倫敦皇家大道",
+          "en": "The Mall, London"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1763390896467-1ca4a95c6261?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "英式下午茶經典主角——司康餅（Scone）佐凝脂奶油與果醬",
+          "en": "Traditional British Scone Served with Clotted Cream and Strawberry Jam"
+        },
+        "location": {
+          "zh": "英式茶室",
+          "en": "British Tea Room"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1542223092-f995144811d2?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "威爾特郡史前巨石陣（Stonehenge）世界文化遺產巨石環",
+          "en": "Prehistoric Monoliths of Stonehenge on Salisbury Plain"
+        },
+        "location": {
+          "zh": "威爾特郡巨石陣",
+          "en": "Wiltshire, England"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-10-28",
+        "source": "GOV.UK",
+        "title": {
+          "zh": "第八屆臺英能源對話暨第廿一屆臺英再生能源會議舉行",
+          "en": "8th UK-Taiwan Energy Dialogue and 21st UK-Taiwan Renewable Energy Conference"
+        },
+        "summary": {
+          "zh": "臺英官員與產業界於臺北共同召開能源對話與再生能源會議，深化離岸風電、氫能、電網韌性及淨零轉型合作。",
+          "en": "UK and Taiwanese officials and industry leaders convened in Taipei to advance collaboration on offshore wind, hydrogen, grid resilience, and net-zero transition."
+        },
+        "url": "https://www.gov.uk/government/news/8th-uk-taiwan-energy-dialogue-and-21st-uk-taiwan-renewable-energy-conference"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "GOV.UK",
+        "title": {
+          "zh": "英國太空產業代表團訪臺參加 2026 臺灣太空國際年會（TASTI）探索新合作",
+          "en": "UK space delegation explores new partnerships at TASTI 2026"
+        },
+        "summary": {
+          "zh": "英國在台辦事處率英國太空科技與衛星應用代表團參與 TASTI 2026，攜手臺灣產學研拓展低軌衛星與太空供應鏈夥伴關係。",
+          "en": "The British Office Taipei led a UK space industry delegation to TASTI 2026 to forge new bilateral partnerships in satellite communications and space tech supply chains."
+        },
+        "url": "https://www.gov.uk/government/news/uk-space-delegation-explores-new-partnerships-at-tasti-2026"
+      }
+    ]
+  },
+  "germany": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1757860090557-2196e39d3bfb?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "柏林德國國會大廈（Reichstag）透明玻璃穹頂與聯邦國旗",
+          "en": "German Bundestag at the Reichstag Building with Glass Dome and National Flag"
+        },
+        "location": {
+          "zh": "德國柏林",
+          "en": "Berlin, Germany"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1632077839820-9f3e14508cf4?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "巴伐利亞阿爾卑斯山區翠綠森林環抱的國王湖與上湖（Obersee）秘境",
+          "en": "Emerald Alpine Lake Obersee Framed by Forested Peaks in Bavaria"
+        },
+        "location": {
+          "zh": "巴伐利亞上湖",
+          "en": "Obersee, Bavarian Alps"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1744049891509-cd63bed38a80?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "內卡河谷山坡上浪漫主義象徵的百年海德堡古堡（Heidelberg Castle）",
+          "en": "Historic Heidelberg Castle Overlooking the Neckar Valley"
+        },
+        "location": {
+          "zh": "巴登-符騰堡海德堡",
+          "en": "Heidelberg, Germany"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1791565139694-49f98cfc89ca?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "柏林歷史建築群與當代都會交織的首都天際線風貌",
+          "en": "Historic Landmarks and Urban Skyline Across Central Berlin"
+        },
+        "location": {
+          "zh": "柏林市中心",
+          "en": "Berlin, Germany"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1771246282833-a748292657ec?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "不來梅老城石板街道露天咖啡座上休憩交流的德國民眾",
+          "en": "Locals Dining at an Outdoor Cobblestone Café in Historic Bremen"
+        },
+        "location": {
+          "zh": "德國不來梅",
+          "en": "Bremen, Germany"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1544212415-8e3d2a27a944?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "慕尼黑冬日傳統聖誕市集（Christkindlmarkt）熱鬧燈火與人潮",
+          "en": "Festive Crowd Gathering at a Traditional Christmas Market in Munich"
+        },
+        "location": {
+          "zh": "德國慕尼黑",
+          "en": "Munich, Germany"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1766589152300-115ec1d236d4?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "經典德式烤香腸（Bratwurst）佐酸菜與金黃拉格精釀啤酒",
+          "en": "Traditional German Bratwurst Served Alongside a Frothy Pint of Beer"
+        },
+        "location": {
+          "zh": "德國啤酒屋餐桌",
+          "en": "German Biergarten"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1742413567513-c17b71f4d60c?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "施普雷河畔世界遺產「柏林博物館島」博德博物館新巴洛克建築群",
+          "en": "Bode Museum on Berlin's UNESCO-Listed Museum Island Along the Spree"
+        },
+        "location": {
+          "zh": "柏林博物館島",
+          "en": "Museum Island, Berlin"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-12-04",
+        "source": "Taipei Times",
+        "title": {
+          "zh": "德國在台協會處長狄嘉信：德臺關係發展不受中國左右",
+          "en": "Germany’s ties with Taiwan not up to China, representative says"
+        },
+        "summary": {
+          "zh": "德國在台協會處長狄嘉信於台灣外國記者聯誼會演說指出，德國依據自身國家利益發展對臺關係，臺海和平與穩定牽動歐洲與全球安全。",
+          "en": "German Institute Taipei Director General Karsten Tietz stated at the TFCC that Berlin develops ties with Taiwan according to German interests and emphasized Taiwan Strait peace for European security."
+        },
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/04/2003868882"
+      },
+      {
+        "date": "2026-09-15",
+        "source": "Focus Taiwan",
+        "title": {
+          "zh": "台積電德國德勒斯登 ESMC 晶圓廠舉行上樑典禮 建廠進度如期推進",
+          "en": "Construction of TSMC fab in Germany on track: ESMC president"
+        },
+        "summary": {
+          "zh": "台積電與博世、英飛凌、恩智浦合資的歐洲半導體製造公司（ESMC）在德國德勒斯登舉行新廠上樑典禮，展現臺德半導體供應鏈合作重大里程碑。",
+          "en": "ESMC—jointly owned by TSMC, Bosch, Infineon, and NXP—held a topping-out ceremony for its Dresden semiconductor fab, confirming construction remains on schedule."
+        },
+        "url": "https://focustaiwan.tw/business/202609150007"
+      }
+    ]
+  },
+  "netherlands": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1633976067869-1eb482034701?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "橫跨新馬斯河的鹿特丹現代建築地標「伊拉斯謨大橋」（天鵝橋）",
+          "en": "Iconic Cable-Stayed Erasmus Bridge Spanning the Nieuwe Maas in Rotterdam"
+        },
+        "location": {
+          "zh": "荷蘭鹿特丹",
+          "en": "Rotterdam, Netherlands"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1620415629284-975004d37752?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "荷蘭低地翠綠圩田草原與潔淨風力發電風機天際線",
+          "en": "Modern Wind Turbines Across Lush Green Dutch Polder Countryside"
+        },
+        "location": {
+          "zh": "荷蘭圩田平原",
+          "en": "Dutch Polder Countryside"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1694990844510-b89036d2d5cb?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "鹿特丹大膽前衛的荷蘭建築美學代表「方塊屋」（Cube Houses）",
+          "en": "Avant-Garde Yellow Cube Houses Architectural Landmark in Rotterdam"
+        },
+        "location": {
+          "zh": "鹿特丹方塊屋",
+          "en": "Kubuswoningen, Rotterdam"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1767794346664-c47169211c60?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "「自行車王國」荷蘭街頭騎乘單車穿越建築群的日常景致",
+          "en": "Cyclists Riding Through Historic Dutch City Streets"
+        },
+        "location": {
+          "zh": "荷蘭市區街頭",
+          "en": "Dutch City Street"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1752401984784-74bb3b095745?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "荷蘭傳統乳酪市集上挑選高達與艾登起司的在地居民與旅人",
+          "en": "Locals and Visitors Shopping at a Traditional Dutch Cheese Market"
+        },
+        "location": {
+          "zh": "荷蘭起司市集",
+          "en": "Dutch Cheese Market"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1651439237844-d087850eb6e7?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "春季限定的庫肯霍夫（Keukenhof）鬱金香花卉嘉年華庭園倒影",
+          "en": "Spring Blossoms and Reflecting Pond at the Keukenhof Flower Gardens"
+        },
+        "location": {
+          "zh": "利瑟庫肯霍夫公園",
+          "en": "Keukenhof, Lisse"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1588166416994-84d7bd77733e?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "荷蘭國民點心——夾入濃郁肉桂焦糖醬的傳統酥脆煎餅（Stroopwafel）",
+          "en": "Traditional Dutch Caramel-Filled Stroopwafels"
+        },
+        "location": {
+          "zh": "荷蘭傳統市集",
+          "en": "Dutch Bakery"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1726947802757-e39936f68483?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "展現十八世紀治水智慧的世界遺產「小孩堤防」（Kinderdijk）風車群",
+          "en": "Historic Kinderdijk Windmills and Water-Management Canals (UNESCO)"
+        },
+        "location": {
+          "zh": "南荷蘭省小孩堤防",
+          "en": "Kinderdijk, Netherlands"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-04-23",
+        "source": "Liberty Times (自由時報)",
+        "title": {
+          "zh": "荷蘭駐台代表浦樂施：樂見台荷雙邊藉軟實力深化連結",
+          "en": "Dutch Representative Bas Pulles: Pleased to See Taiwan-Netherlands Ties Deepened Through Soft Power"
+        },
+        "summary": {
+          "zh": "荷蘭在台辦事處代表浦樂施主持 2026 年荷蘭國王節酒會表示，荷蘭為臺灣在歐盟重要經貿夥伴，雙方透過文化、音樂與科技交流持續深化夥伴關係。",
+          "en": "Hosting the 2026 King's Day reception in Taipei, Netherlands Office Taipei Representative Bas Pulles praised robust bilateral trade and cultural soft-power exchanges."
+        },
+        "url": "https://news.ltn.com.tw/news/politics/breakingnews/5413586"
+      },
+      {
+        "date": "2026-12-10",
+        "source": "Liberty Times (自由時報)",
+        "title": {
+          "zh": "荷蘭國會高票通過友台動議！台荷將深化半導體合作",
+          "en": "Dutch Parliament Overwhelmingly Passes Pro-Taiwan Motion to Deepen Semiconductor and Trade Ties"
+        },
+        "summary": {
+          "zh": "荷蘭國會眾議院以 136 票對 13 票高票通過友台動議，敦促荷蘭政府推動歐盟與臺灣洽簽貿易及投資協定，強化臺荷半導體供應鏈韌性。",
+          "en": "The Dutch House of Representatives voted 136–13 in favor of urging the Dutch government to back an EU-Taiwan trade and investment pact and strengthen semiconductor supply-chain resilience."
+        },
+        "url": "https://news.ltn.com.tw/news/politics/breakingnews/5669356"
+      }
+    ]
+  },
+  "belgium": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1605778336698-32cb3463a089?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "比利時法蘭德斯地區宏偉的哥德與新文藝復興歷史地標建築",
+          "en": "Historic Flemish Architectural Landmark in Antwerp and Ghent, Belgium"
+        },
+        "location": {
+          "zh": "比利時法蘭德斯",
+          "en": "Flanders, Belgium"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1599493459511-56be9d41db69?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "比利時南部瓦隆大區「阿登森林」（Ardennes）蒼翠丘陵與密林景觀",
+          "en": "Lush Rolling Woodlands of the Ardennes Forest in Southern Belgium"
+        },
+        "location": {
+          "zh": "瓦隆阿登森林",
+          "en": "Ardennes Forest, Belgium"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1572452422090-0ab99ce32553?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "舉世聞名的比利時精品手工巧克力工藝與可可風味文化",
+          "en": "Artisanal Belgian Chocolate Bars Celebrating Belgium's Confectionery Heritage"
+        },
+        "location": {
+          "zh": "比利時手工巧克力坊",
+          "en": "Belgian Chocolatier"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522420534349-36aacf7bc7f0?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "有軌電車軌道貫穿的首都布魯塞爾城市街道與建築風貌",
+          "en": "Urban Tramway Street and Historic Facades in Brussels, Belgium"
+        },
+        "location": {
+          "zh": "布魯塞爾街區",
+          "en": "Brussels, Belgium"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1648668953838-fc4ae3131420?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "騎著單車穿梭在比利時古城山形牆街巷中的在地居民日常",
+          "en": "Locals Cycling Past Historic Belgian Gabled Houses on Cobblestone Streets"
+        },
+        "location": {
+          "zh": "比利時歷史城區",
+          "en": "Historic Belgian Street"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1577045629710-8e0bd30c1a03?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "比利時博姆（Boom）全球指標電音盛會「明日世界」（Tomorrowland）炫麗煙火",
+          "en": "Spectacular Fireworks Illuminating the Tomorrowland Music Festival in Boom, Belgium"
+        },
+        "location": {
+          "zh": "安特衛普省博姆",
+          "en": "Boom, Belgium"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1563009390-639e10013c92?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "現烤外酥內軟的布魯塞爾鬆餅佐新鮮草莓、鮮奶油與糖粉",
+          "en": "Freshly Baked Brussels Waffles Topped with Strawberries and Whipped Cream"
+        },
+        "location": {
+          "zh": "比利時布魯塞爾",
+          "en": "Brussels, Belgium"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1612172683652-99c5154ff26b?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "名列世界文化遺產的「布魯日歷史中心」靜謐運河與中世紀磚屋",
+          "en": "Quiet Medieval Canals and Brick Facades of the UNESCO Historic Centre of Bruges"
+        },
+        "location": {
+          "zh": "西法蘭德斯布魯日",
+          "en": "Bruges, Belgium"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-02-13",
+        "source": "MOFA R.O.C. (Taiwan)",
+        "title": {
+          "zh": "比利時五黨聯合政府施政協議首度納入友臺與關切臺海和平文字 外交部表示誠摯歡迎",
+          "en": "MOFA welcomes Taiwan-friendly statements in coalition agreement of new Belgian government"
+        },
+        "summary": {
+          "zh": "比利時總理德韋弗領導的新聯合政府施政協議首度明確強調維持臺海和平穩定現狀與深化歐臺投資連結，獲我外交部誠摯肯定。",
+          "en": "MOFA welcomed landmark language in Belgium's five-party coalition pact under PM Bart De Wever underscoring cross-strait stability and investment ties."
+        },
+        "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1330&s=119128"
+      },
+      {
+        "date": "2026-09-10",
+        "source": "Radio Taiwan International (RTI)",
+        "title": {
+          "zh": "2026 臺歐晶片創新論壇（TECIF）於比利時安特衛普隆重揭幕",
+          "en": "Taiwan-Europe chip forum kicks off in Belgium"
+        },
+        "summary": {
+          "zh": "國研院台灣半導體研究中心（TSRI）攜手比利時微電子中心（imec）於安特衛普舉辦第三屆 TECIF 論壇，匯聚逾三百名產官學研領袖共商先進封裝與矽光子技術。",
+          "en": "TSRI and Belgium's imec co-hosted the 3rd Taiwan-Europe Chip Innovation Forum in Antwerp with over 300 leaders advancing silicon photonics and heterogeneous integration."
+        },
+        "url": "https://www.rti.org.tw/en/news?uid=3&pid=231151"
+      }
+    ]
+  },
+  "italy": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1567163864479-bbe438ea1024?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "比薩奇蹟廣場上舉世聞名的白色大理石建築奇觀「比薩斜塔」",
+          "en": "The Iconic White Marble Leaning Tower of Pisa in Tuscany, Italy"
+        },
+        "location": {
+          "zh": "托斯卡尼比薩",
+          "en": "Pisa, Italy"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1783443611804-660cc04cee08?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "托斯卡尼綿延起伏的金色丘陵、絲柏樹列與鄉間蜿蜒小徑",
+          "en": "Rolling Tuscan Hills Lined with Cypress Trees Along a Winding Country Road"
+        },
+        "location": {
+          "zh": "托斯卡尼奧爾恰谷",
+          "en": "Val d'Orcia, Tuscany"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1775416344086-57d62a01d2f1?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "佛羅倫斯富麗堂皇的文藝復興藝術畫廊天頂壁畫與典藏珍品",
+          "en": "Grand Renaissance Art Gallery with Ornate Frescoed Ceilings in Florence"
+        },
+        "location": {
+          "zh": "佛羅倫斯美術館",
+          "en": "Florence, Italy"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1730438446730-042a6d7aec68?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "行駛於義大利設計之都米蘭歷史街道上的經典有軌電車",
+          "en": "Classic Streetcar Traveling Along a Historic Boulevard in Milan"
+        },
+        "location": {
+          "zh": "義大利米蘭",
+          "en": "Milan, Italy"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1767289069429-c5b425594a40?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "南義港城拿坡里充滿煙火氣息與熱情喊價聲的傳統街頭漁市場",
+          "en": "Lively Open-Air Neighborhood Fish Market in Coastal Naples, Italy"
+        },
+        "location": {
+          "zh": "義大利拿坡里",
+          "en": "Naples, Italy"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1763844598102-5ecbdcdc461b?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "威尼斯嘉年華（Carnevale di Venezia）華麗神祕的手工面具與節慶盛裝",
+          "en": "Ornate Traditional Masquerade Mask at the Venice Carnival"
+        },
+        "location": {
+          "zh": "義大利威尼斯",
+          "en": "Venice, Italy"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "義式窯烤瑪格麗特披薩（拿坡里披薩製作技藝入列 UNESCO 無形文化遺產）",
+          "en": "Wood-Fired Italian Pizza with Fresh Basil and Melted Mozzarella"
+        },
+        "location": {
+          "zh": "拿坡里／義大利",
+          "en": "Naples, Italy"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1745418928142-c870e5981238?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "佛羅倫斯歷史中心（UNESCO 世界遺產）聖母百花聖殿宏偉紅磚圓頂",
+          "en": "Brunelleschi's Dome on the Cathedral of Santa Maria del Fiore in Historic Florence"
+        },
+        "location": {
+          "zh": "佛羅倫斯歷史中心",
+          "en": "Historic Centre of Florence"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-09-01",
+        "source": "Office of the President (ROC)",
+        "title": {
+          "zh": "總統接見義大利參議院副議長錢特納奧一行",
+          "en": "President Lai Meets Italian Senate Vice President Gian Marco Centinaio"
+        },
+        "summary": {
+          "zh": "賴清德總統接見義大利參議院副議長錢特納奧率領的國會議員訪團（駐臺代表龍博文陪同），強調臺義在半導體、航太及經貿韌性的深化合作。",
+          "en": "President Lai Ching-te welcomed an Italian parliamentary delegation led by Senate Vice President Gian Marco Centinaio alongside Representative Marco Lombardi, highlighting tech and supply-chain ties."
+        },
+        "url": "https://www.president.gov.tw/News/8819"
+      },
+      {
+        "date": "2026-09-12",
+        "source": "Taipei Times",
+        "title": {
+          "zh": "蕭美琴副總統出席義大利文托泰內歐洲自由民主論壇",
+          "en": "Taiwan has right to make friends despite Chinese pressure: VP Hsiao"
+        },
+        "summary": {
+          "zh": "副總統蕭美琴與外交部長林佳龍赴義大利文托泰內出席歐洲自由民主大會，與義大利及歐洲多國政要對話，展現臺義與歐洲民主夥伴的密切互動。",
+          "en": "Vice President Hsiao Bi-khim attended the Ventotene European Conference for Freedom and Democracy in Italy alongside European and Italian lawmakers, reinforcing democratic solidarity."
+        },
+        "url": "https://www.taipeitimes.com/News/front/archives/2026/09/12/2003862215"
+      }
+    ]
+  }
+}

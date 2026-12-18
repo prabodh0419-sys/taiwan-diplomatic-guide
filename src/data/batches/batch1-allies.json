@@ -1,0 +1,1371 @@
+[
+  {
+    "id": "paraguay",
+    "isoCode": "PY",
+    "name": { "zh": "巴拉圭", "en": "Paraguay" },
+    "officialName": { "zh": "巴拉圭共和國", "en": "Republic of Paraguay" },
+    "region": { "id": "americas", "zh": "美洲", "en": "Americas" },
+    "flagColors": ["#D52B1E", "#FFFFFF", "#0038A8"],
+    "diplomaticStatus": {
+      "type": "ally",
+      "label": { "zh": "正式邦交國", "en": "Formal Diplomatic Ally" },
+      "establishedYear": 1957,
+      "establishedDate": "1957-07-12",
+      "missionName": {
+        "zh": "巴拉圭共和國駐華大使館",
+        "en": "Embassy of the Republic of Paraguay in the R.O.C. (Taiwan)"
+      },
+      "address": {
+        "zh": "臺北市士林區天母西路 62 巷 9-1 號 7 樓",
+        "en": "7F, No. 9-1, Lane 62, Tianmu W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2873-6310",
+      "website": "https://embapartwroc.com.tw",
+      "services": [
+        { "zh": "領事與護照業務", "en": "Consular & Passport Services" },
+        { "zh": "臺巴科技大學教育合作", "en": "Taiwan-Paraguay Polytechnic (UPTP)" },
+        { "zh": "農畜牛肉與能源貿易媒合", "en": "Beef, Agri-Food & Energy Trade" },
+        { "zh": "公衛醫療與文化交流", "en": "Healthcare & Cultural Exchange" }
+      ]
+    },
+    "tagline": {
+      "zh": "中華民國在南美洲最堅實的邦交盟邦，攜手創辦「臺巴科技大學」並共享優質牛肉與經貿情誼。",
+      "en": "Taiwan's steadfast South American ally—co-founding UPTP Polytechnic University and expanding beef, tech, and industrial ties."
+    },
+    "summary": {
+      "zh": "巴拉圭共和國位於南美洲心臟地帶，自 1957 年與中華民國正式建交近七十年來邦誼穩固。雙方合作指標涵蓋國立臺巴科技大學（UPTP）人才培育、醫療資訊系統建置，以及巴拉圭冷凍牛肉與芝麻大量輸臺的經貿往來。",
+      "en": "Situated at the heart of South America, Paraguay has maintained diplomatic ties with the R.O.C. since 1957. Bilateral milestones include the joint Taiwan–Paraguay Polytechnic University (UPTP), health-tech digitization, and thriving Paraguayan beef and sesame exports to Taiwan."
+    },
+    "tags": [
+      { "zh": "臺巴科大 UPTP", "en": "UPTP University" },
+      { "zh": "南美心臟友邦", "en": "South American Ally" },
+      { "zh": "伊泰普水電", "en": "Clean Hydropower" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1708007736300-89c16fa57b40?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "亞松森市區歷史建築與熱帶棕櫚街景",
+          "en": "Historic Architecture Framed by Palm Trees in Asunción"
+        },
+        "location": { "zh": "首都亞松森", "en": "Asunción, Paraguay" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1655775130751-981a0e343d6f?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "亞松森現代都市天際線與河濱城市風貌",
+          "en": "Urban Skyline and Architecture of Asunción"
+        },
+        "location": { "zh": "亞松森市中心", "en": "Downtown Asunción" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1655775130766-a9a07c6071f2?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "鳥瞰亞松森城市綠地與巴拉圭河畔地景",
+          "en": "Aerial View of Asunción's Urban Landscape"
+        },
+        "location": { "zh": "巴拉圭河畔", "en": "Asunción Riverfront" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "南美洲中部內陸國家，東接巴西、南及西南鄰阿根廷、西北接玻利維亞",
+          "en": "Landlocked nation in central South America bordered by Brazil, Argentina, and Bolivia"
+        },
+        "area": { "zh": "406,752 平方公里（約臺灣 11 倍大）", "en": "406,752 km² (~11x size of Taiwan)" },
+        "climate": {
+          "zh": "亞熱帶至熱帶氣候，巴拉圭河以東濕潤綠意盎然，以西查科地區較為乾燥",
+          "en": "Subtropical humid east and semi-arid Gran Chaco plains in the west"
+        },
+        "capital": { "zh": "亞松森", "en": "Asunción" }
+      },
+      "demographics": {
+        "population": { "zh": "約 690 萬人", "en": "Approx. 6.9 Million" },
+        "ethnicGroups": {
+          "zh": "高達 95% 以上為西班牙裔與瓜拉尼原住民融合的麥士蒂索族群，另有德裔、日裔與臺僑社群",
+          "en": "Over 95% Mestizo (Spanish–Guaraní heritage), plus Indigenous, European, Japanese & Taiwanese communities"
+        },
+        "officialLanguages": {
+          "zh": "西班牙語與瓜拉尼語（雙官方語言，美洲極罕見全民通用原住民語之國家）",
+          "en": "Spanish & Guaraní (Co-official languages spoken nationwide)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 450 億美元", "en": "Approx. US$45 Billion" },
+        "mainIndustries": {
+          "zh": "水力發電（全球最大乾淨電能出口國之一）、優質牛肉畜牧、大豆、玉米、芝麻與汽車線束加工",
+          "en": "Hydroelectricity (Itaipu Dam), beef ranching, soybeans, corn, sesame, and maquila manufacturing"
+        },
+        "currency": { "zh": "巴拉圭瓜拉尼 (PYG)", "en": "Paraguayan Guaraní (PYG)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺巴簽署《經濟合作協定》（ECA），巴拉圭已成為臺灣前三大冷凍牛肉進口來源國，雙方亦聯手培育「臺巴科技大學」工程人才",
+          "en": "Under the Taiwan–Paraguay ECA, Paraguay is a top beef supplier to Taiwan while co-operating the Taiwan–Paraguay Polytechnic University (UPTP)"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "卡庫佩聖母朝聖節（Caacupé，12 月 8 日）與巴拉圭獨立紀念日（5 月 14–15 日）",
+          "en": "Virgen de Caacupé Pilgrimage (Dec 8) & Independence Day (May 14–15)"
+        },
+        "cuisine": {
+          "zh": "國菜起司玉米糕（Sopa Paraguaya，竟為固體糕點！）、木薯麵包（Chipa）與冰泡馬黛茶（Tereré）",
+          "en": "Sopa Paraguaya (savory cornbread), Chipa cheese bread, grilled beef, and iced Tereré herbal tea"
+        },
+        "worldHeritage": {
+          "zh": "拉聖蒂西馬特立尼達德巴拉那與塔瓦蘭圭耶穌會傳教團遺址",
+          "en": "Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangue (UNESCO)"
+        },
+        "funFact": {
+          "zh": "巴拉圭國旗是全球少數「正反兩面圖案不同」的國旗；國民全年隨身攜帶冷水壺飲用「Tereré」冰馬黛茶消暑敘舊",
+          "en": "One of the world's very few national flags with different obverse and reverse emblems, and famous for iced Tereré tea culture"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "特命全權大使", "en": "Ambassador Extraordinary and Plenipotentiary" },
+      "name": { "zh": "傅達耀", "en": "H.E. Darío Filártiga Ruiz Díaz" },
+      "initials": "DF",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 8 月抵臺並於 9 月 12 日向賴清德總統呈遞到任國書",
+        "en": "Arrived Aug 2025; presented credentials to President Lai Ching-te on Sep 12, 2025"
+      },
+      "education": {
+        "zh": "法學士（執業律師），專攻刑事法學與政治學研究並曾任大學講師",
+        "en": "Lawyer (Abogado) with specialization in Law, Penal Sciences & Political Science; former University Lecturer"
+      },
+      "careerTimeline": [
+        {
+          "period": "1998–2000s",
+          "role": {
+            "zh": "曾任巴拉圭駐日本大使館參事及駐歐盟與比利時大使館公使",
+            "en": "Counselor at the Embassy of Paraguay in Japan and Minister at Paraguay's Mission to the EU & Belgium"
+          }
+        },
+        {
+          "period": "國內政務",
+          "role": {
+            "zh": "歷任巴拉圭內政部部長秘書及國家社會保險局（IPS）董事會主席",
+            "en": "Secretary to the Minister of the Interior & President of the Social Security Institute (IPS) Board"
+          }
+        },
+        {
+          "period": "2013–2018",
+          "role": {
+            "zh": "擔任巴拉圭總統府部長級政治顧問並長期擔任紅黨（ANR）核心領導幹部",
+            "en": "Minister Political Advisor to the Presidency under President Horacio Cartes & ANR First Vice President"
+          }
+        },
+        {
+          "period": "2025.09–現今",
+          "role": {
+            "zh": "奉貝尼亞總統派任駐中華民國（臺灣）特命全權大使，推動臺巴科大、科技與農產合作",
+            "en": "Appointed Ambassador to the R.O.C. (Taiwan) by President Peña, advancing UPTP, tech & trade"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "belize",
+    "isoCode": "BZ",
+    "name": { "zh": "貝里斯", "en": "Belize" },
+    "officialName": { "zh": "貝里斯", "en": "Belize" },
+    "region": { "id": "americas", "zh": "美洲", "en": "Americas" },
+    "flagColors": ["#171696", "#D90F19", "#FFFFFF"],
+    "diplomaticStatus": {
+      "type": "ally",
+      "label": { "zh": "正式邦交國", "en": "Formal Diplomatic Ally" },
+      "establishedYear": 1989,
+      "establishedDate": "1989-10-13",
+      "missionName": {
+        "zh": "貝里斯駐華大使館",
+        "en": "Embassy of Belize in the R.O.C. (Taiwan)"
+      },
+      "address": {
+        "zh": "臺北市士林區天母西路 62 巷 9 號 11 樓",
+        "en": "11F, No. 9, Lane 62, Tianmu W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2876-0894",
+      "website": "https://embassyofbelizetaiwan.org/",
+      "services": [
+        { "zh": "領事與簽證服務", "en": "Consular & Visa Services" },
+        { "zh": "臺貝 ECA 貿易與白蝦可可推廣", "en": "Taiwan-Belize ECA & Agri-Trade" },
+        { "zh": "婦女賦權與中小企業合作", "en": "Women's Empowerment & MSMEs" },
+        { "zh": "留臺獎學金與文化交流", "en": "Scholarships & Cultural Exchange" }
+      ]
+    },
+    "tagline": {
+      "zh": "中美洲唯一英語官方語國家，擁有世界第二大堡礁與「大藍洞」，並與臺灣簽署經濟合作協定。",
+      "en": "Central America's English-speaking Caribbean gem—home to the Great Blue Hole and bound to Taiwan by an ECA."
+    },
+    "summary": {
+      "zh": "貝里斯東臨加勒比海、西接馬雅雨林，是中美洲與大英國協交會的生態瑰寶。自 1989 年建交以來，臺貝雙方在《經濟合作協定》（ECA）、城市防災、婦女創業賦權及公共衛生領域交流極為緊密。",
+      "en": "Bridging Central America's Maya rainforest and the Caribbean Sea, Belize established diplomatic ties with Taiwan in 1989. Both nations enjoy strong partnership under their Economic Cooperation Agreement (ECA), women's empowerment programs, and public health cooperation."
+    },
+    "tags": [
+      { "zh": "大藍洞堡礁", "en": "Barrier Reef" },
+      { "zh": "臺貝 ECA", "en": "Taiwan-Belize ECA" },
+      { "zh": "政大校友大使", "en": "NCCU Alumni Envoy" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1585541115293-82dcce3d1a1b?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "安伯格里斯島加勒比海蔚藍海岸與搖曳椰林",
+          "en": "Caribbean Coastline and Palm Trees at Ambergris Caye, Belize"
+        },
+        "location": { "zh": "安伯格里斯島", "en": "Ambergris Caye, Belize" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1533690117405-12bd19ce56e3?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "霍普金斯沿海紅樹林生態水道獨木舟體驗",
+          "en": "Kayaking Through Mangrove Lagoons in Hopkins, Belize"
+        },
+        "location": { "zh": "霍普金斯海岸", "en": "Hopkins, Belize" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1585535877166-87b59972c58a?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "聖伊格納西奧小鎮熱帶木屋與慢活人文街景",
+          "en": "Charming Wooden Architecture in San Ignacio, Belize"
+        },
+        "location": { "zh": "聖伊格納西奧", "en": "San Ignacio, Belize" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "中美洲東北部加勒比海沿岸，北鄰墨西哥、西與南接瓜地馬拉",
+          "en": "Northeastern Central America on the Caribbean Sea, bordering Mexico and Guatemala"
+        },
+        "area": { "zh": "22,966 平方公里（約臺灣面積三分之二）", "en": "22,966 km² (~2/3 the size of Taiwan)" },
+        "climate": {
+          "zh": "熱帶氣候，受加勒比海貿易風調節，森林與海洋生態覆蓋率極高",
+          "en": "Tropical climate moderated by Caribbean sea breezes with rich rainforest & reef ecosystems"
+        },
+        "capital": { "zh": "貝爾莫潘（最大商業港市為貝里斯市）", "en": "Belmopan (Largest city: Belize City)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 41.5 萬人", "en": "Approx. 415,000" },
+        "ethnicGroups": {
+          "zh": "麥士蒂索人、克里奧爾人（Creole）、馬雅原住民、加里富納族及臺僑與門諾社群",
+          "en": "Mestizo, Creole, Maya, Garifuna, Mennonite & vibrant Taiwanese-Belizean communities"
+        },
+        "officialLanguages": {
+          "zh": "英語（中美洲唯一官方語言為英語之國家），亦通行西班牙語與克里奧爾語",
+          "en": "English (sole English-official nation in Central America), Spanish & Belizean Kriol"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 33 億美元", "en": "Approx. US$3.3 Billion" },
+        "mainIndustries": {
+          "zh": "生態潛水與馬雅遺址觀光、蔗糖、柑橘、白蝦水產養殖與精品可可",
+          "en": "Eco-tourism & diving, sugarcane, citrus, aquaculture shrimp, and craft cacao"
+        },
+        "currency": { "zh": "貝里斯元 (BZD，與美元 2:1 固定匯率)", "en": "Belize Dollar (BZD, pegged 2:1 to USD)" },
+        "taiwanTradeHighlight": {
+          "zh": "《臺貝經濟合作協定》（ECA）於 2022 年正式生效，大幅降低冷凍白蝦、龍蝦、蔗糖及可可輸臺關稅",
+          "en": "The Taiwan–Belize ECA (effective 2022) cuts tariffs on Belizean shrimp, lobster, sugar, cacao & hot sauces"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "聖喬治島日（9 月 10 日）、貝里斯獨立日（9 月 21 日）與加里富納定居日",
+          "en": "St. George's Caye Day (Sep 10), Independence Day (Sep 21) & Garifuna Settlement Day"
+        },
+        "cuisine": {
+          "zh": "椰漿紅豆飯配燉雞（Rice & Beans）、油炸麵團（Fry Jacks）與辣味胡蘿蔔木瓜辣椒醬（Marie Sharp's）",
+          "en": "Coconut Rice & Beans with stewed chicken, Fry Jacks, and iconic habanero hot sauces"
+        },
+        "worldHeritage": {
+          "zh": "貝里斯堡礁保護系統（世界第二大珊瑚堡礁，包含著名的「大藍洞」）",
+          "en": "Belize Barrier Reef Reserve System (UNESCO, home to the Great Blue Hole)"
+        },
+        "funFact": {
+          "zh": "國旗中央繪有伐木工人與紅木樹圖案，也是全球少數同時呈現兩位不同膚色人物的國旗，象徵多元族群共存",
+          "en": "Its national flag depicts two woodcutters of different heritages beside a mahogany tree, symbolizing multicultural unity"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "特命全權大使", "en": "Ambassador Extraordinary and Plenipotentiary" },
+      "name": { "zh": "梅凱瑟", "en": "H.E. Katherine Vanessa Meighan" },
+      "initials": "KM",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 8 月抵臺，9 月 12 日向賴清德總統呈遞到任國書（國立政治大學 IMBA 校友）",
+        "en": "Arrived Aug 2025; presented credentials to President Lai on Sep 12, 2025 (NCCU IMBA alumna)"
+      },
+      "education": {
+        "zh": "美國聖克拉拉大學經濟與政治學士、臺灣國立政治大學（NCCU）國際經營管理碩士（IMBA，國合會獎學金生）",
+        "en": "B.A. Economics & Political Science (Santa Clara Univ.); IMBA (National Chengchi Univ., Taipei, TaiwanICDF Scholar)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2003–2005",
+          "role": {
+            "zh": "獲國合會（TaiwanICDF）獎學金赴臺就讀國立政治大學 IMBA 課程，深度認識臺灣",
+            "en": "Studied in Taipei at NCCU's IMBA program as a TaiwanICDF scholarship recipient"
+          }
+        },
+        {
+          "period": "產業歷練",
+          "role": {
+            "zh": "深耕貝里斯公私部門商業流程委外（BPO）、人力資源與經貿投資推廣（BELTRAIDE）",
+            "en": "Led BPO, HR, and investment promotion initiatives across Belize's public & private sectors"
+          }
+        },
+        {
+          "period": "商會領袖",
+          "role": {
+            "zh": "先後出任貝里斯扶輪社社長及貝里斯商工總會（BCCI）會長，力推中小企業與女性創業",
+            "en": "President of the Rotary Club of Belize & President of the Belize Chamber of Commerce & Industry (BCCI)"
+          }
+        },
+        {
+          "period": "2025.09–現今",
+          "role": {
+            "zh": "以「臺灣校友」身分重返臺北出任貝里斯駐華特命全權大使，拓展臺貝 ECA 商機",
+            "en": "Returned to Taipei as Ambassador of Belize to Taiwan, expanding ECA trade and cultural bonds"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "haiti",
+    "isoCode": "HT",
+    "name": { "zh": "海地", "en": "Haiti" },
+    "officialName": { "zh": "海地共和國", "en": "Republic of Haiti" },
+    "region": { "id": "americas", "zh": "美洲", "en": "Americas" },
+    "flagColors": ["#00209F", "#D21034", "#FFFFFF"],
+    "diplomaticStatus": {
+      "type": "ally",
+      "label": { "zh": "正式邦交國", "en": "Formal Diplomatic Ally" },
+      "establishedYear": 1956,
+      "establishedDate": "1956-04-25",
+      "missionName": {
+        "zh": "海地共和國駐華大使館",
+        "en": "Embassy of the Republic of Haiti in the R.O.C. (Taiwan)"
+      },
+      "address": {
+        "zh": "臺北市士林區天母西路 62 巷 9-1 號 8 樓",
+        "en": "8F, No. 9-1, Lane 62, Tianmu W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2876-6718",
+      "website": "https://ambassadehaiti-taiwan.com/",
+      "services": [
+        { "zh": "領事與護照換發", "en": "Consular & Passport Services" },
+        { "zh": "農糧水稻與能源合作", "en": "Rice Agro-Tech & Grid Cooperation" },
+        { "zh": "臺海獎學金與高教連結", "en": "Scholarships & Academic Ties" },
+        { "zh": "海地旅臺社群支援", "en": "Haitian Diaspora Support" }
+      ]
+    },
+    "tagline": {
+      "zh": "全球首個獨立的黑人共和國，與中華民國建交七十載，攜手推展稻作農技與電力建設。",
+      "en": "World's first independent Black republic—celebrating 70 years of diplomatic ties with Taiwan in 2026."
+    },
+    "summary": {
+      "zh": "海地於 1804 年成為拉丁美洲首個獨立國家，並自 1956 年與中華民國正式建交。2026 年適逢臺海建交 70 週年，雙方長期合作涵蓋稻米糧食增產、太陽能與電網改善、公衛醫療及青年獎學金計畫。",
+      "en": "The first independent nation of Latin America (1804), Haiti established diplomatic relations with the R.O.C. in 1956—marking its 70th anniversary in 2026 alongside long-running Taiwan cooperation in rice cultivation, solar energy, healthcare, and scholarships."
+    },
+    "tags": [
+      { "zh": "建交七十週年", "en": "70th Anniversary 2026" },
+      { "zh": "加勒比海明珠", "en": "Caribbean History" },
+      { "zh": "稻米農技合作", "en": "Rice Agro-Tech" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1590375049580-4efd9d8909cc?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "俯瞰太子港濱海山丘與加勒比海灣區景致",
+          "en": "Coastal Hillside Overlooking Port-au-Prince Bay, Haiti"
+        },
+        "location": { "zh": "海地太子港", "en": "Port-au-Prince, Haiti" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1546812730-42e54824f802?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "太子港街頭鮮明色彩與堅韌的在地社區日常",
+          "en": "Vibrant Street Life and Community in Port-au-Prince"
+        },
+        "location": { "zh": "太子港街區", "en": "Port-au-Prince Street" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1488265333142-353a12931ee9?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "海地山城聚落與遠方連綿的加勒比海山脈",
+          "en": "Hillside Community and Mountain Backdrop in Haiti"
+        },
+        "location": { "zh": "海地山城", "en": "Haitian Highlands" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "加勒比海大安地列斯群島伊斯帕尼奧拉島西部三分之一，東與多明尼加共和國相鄰",
+          "en": "Western third of Hispaniola Island in the Caribbean Sea, sharing a border with the Dominican Republic"
+        },
+        "area": { "zh": "27,750 平方公里（群山連綿，泰諾語原意即「多山之地」）", "en": "27,750 km² (Name means 'Land of High Mountains' in Taíno)" },
+        "climate": {
+          "zh": "熱帶氣候，沿海終年溫暖，山區夜間涼爽",
+          "en": "Tropical Caribbean climate with warm coasts and cooler mountain valleys"
+        },
+        "capital": { "zh": "太子港", "en": "Port-au-Prince" }
+      },
+      "demographics": {
+        "population": { "zh": "約 1,180 萬人", "en": "Approx. 11.8 Million" },
+        "ethnicGroups": {
+          "zh": "約 95% 為非裔海地人，其餘為混血及歐亞裔社群",
+          "en": "Approx. 95% Afro-Haitian heritage, alongside mixed-heritage and small Euro/Asian minorities"
+        },
+        "officialLanguages": {
+          "zh": "海地克里奧爾語（Kreyòl Ayisyen）與法語（雙官方語言）",
+          "en": "Haitian Creole (Kreyòl Ayisyen) & French"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 240 億美元", "en": "Approx. US$24 Billion" },
+        "mainIndustries": {
+          "zh": "成衣紡織加工、熱帶農業（芒果、咖啡、可可、香根草精油）、建材與僑匯經濟",
+          "en": "Apparel assembly, agriculture (mangoes, coffee, cacao, vetiver essential oil) & remittances"
+        },
+        "currency": { "zh": "海地古德 (HTG)", "en": "Haitian Gourde (HTG)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣駐海地農技團長年協助阿蒂博尼特河谷稻米良種繁殖，並支援太子港電網升級與太陽能再生能源建置",
+          "en": "Taiwan's technical mission supports rice seed multiplication in the Artibonite Valley, solar power & hospital cooperation"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "海地獨立日暨南瓜湯日（1 月 1 日）、雅克梅勒嘉年華（Jacmel Carnival）",
+          "en": "Haitian Independence Day & Soup Joumou Tradition (Jan 1) and Jacmel Carnival"
+        },
+        "cuisine": {
+          "zh": "象徵獨立自由的「南瓜濃湯」（Soup Joumou，入列 UNESCO 無形文化遺產）、香辣醃菜 Pikliz 與炸芭蕉",
+          "en": "Soup Joumou (UNESCO Heritage independence soup), Pikliz spicy slaw, and Griot crispy pork"
+        },
+        "worldHeritage": {
+          "zh": "國家歷史公園（拉費里耶爾城堡、聖蘇西宮殿與拉米爾遺跡）",
+          "en": "National History Park — Citadel Laferrière, Sans Souci Palace & Ramiers (UNESCO)"
+        },
+        "funFact": {
+          "zh": "1804 年 1 月 1 日透過奴隸解放革命成功建國，為全球第一個廢除奴隸制度並獨立的黑人共和國",
+          "en": "Established in 1804 as the world's first free Black republic and the first independent nation in Latin America & the Caribbean"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "特命全權大使", "en": "Ambassador Extraordinary and Plenipotentiary" },
+      "name": { "zh": "潘恩", "en": "H.E. Roudy Stanley Penn" },
+      "initials": "RP",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Roudy_Stanley_PENN.jpg?width=500",
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 9 月再任駐華大使並呈遞國書（曾於 2021–2024 年擔任駐華大使）",
+        "en": "Reappointed for a 2nd term in Taipei; presented credentials on Sep 9, 2025 (1st term: 2021–2024)"
+      },
+      "education": {
+        "zh": "海地高等經濟政治法律學院（ISSEPJ）政治學士、義大利比薩聖安娜高等研究院選舉與行政碩士",
+        "en": "Licence in Political Science (ISSEPJ Haiti); Master in Electoral Policy & Administration (Scuola Superiore Sant'Anna, Italy)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2009–2014",
+          "role": {
+            "zh": "進入海地婦女權益部任職，並於 2010 年震災後發起青年公民參政運動與專書著述",
+            "en": "Worked in the Ministry for Women's Rights; co-founded civic youth movements and authored a book on youth politics"
+          }
+        },
+        {
+          "period": "2015–2017",
+          "role": {
+            "zh": "出任海地臨時選舉委員會（CEP）發言人，隨後創辦 PoliticoTech 政治顧問機構",
+            "en": "Spokesperson for Haiti's Provisional Electoral Council (CEP) and founder of PoliticoTech"
+          }
+        },
+        {
+          "period": "2021–2024",
+          "role": {
+            "zh": "首度出任海地駐中華民國（臺灣）特命全權大使，並獲頒大綬景星勳章",
+            "en": "First term as Ambassador of Haiti to Taiwan (2021–2024); awarded the Taiwan Star Medal"
+          }
+        },
+        {
+          "period": "2025.09–現今",
+          "role": {
+            "zh": "二度奉派駐華大使，並於 2026 年共同主持臺海建交七十週年紀念慶典",
+            "en": "Serving second ambassadorship in Taipei, co-hosting the 70th anniversary of Taiwan–Haiti ties in 2026"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "saint-kitts-and-nevis",
+    "isoCode": "KN",
+    "name": { "zh": "聖克里斯多福及尼維斯", "en": "Saint Kitts & Nevis" },
+    "officialName": { "zh": "聖克里斯多福及尼維斯聯邦", "en": "Federation of Saint Christopher and Nevis" },
+    "region": { "id": "americas", "zh": "美洲", "en": "Americas" },
+    "flagColors": ["#009E49", "#CE1126", "#FCD116"],
+    "diplomaticStatus": {
+      "type": "ally",
+      "label": { "zh": "正式邦交國", "en": "Formal Diplomatic Ally" },
+      "establishedYear": 1983,
+      "establishedDate": "1983-10-09",
+      "missionName": {
+        "zh": "聖克里斯多福及尼維斯駐華大使館",
+        "en": "Embassy of Saint Christopher and Nevis in the R.O.C. (Taiwan)"
+      },
+      "address": {
+        "zh": "臺北市士林區天母西路 62 巷 9-1 號 5 樓",
+        "en": "5F, No. 9-1, Lane 62, Tianmu W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2873-3252",
+      "website": "https://www.mofa.gov.kn",
+      "services": [
+        { "zh": "領事與護照業務", "en": "Consular & Passport Services" },
+        { "zh": "再生能源與氣候韌性合作", "en": "Renewable Energy & Climate Resilience" },
+        { "zh": "慢性病防治與公衛交流", "en": "Healthcare & NCD Prevention" },
+        { "zh": "留臺獎學金與青年志工", "en": "Scholarships & Youth Programs" }
+      ]
+    },
+    "tagline": {
+      "zh": "美洲國土最小的雙島聯邦國度，1983 年獨立當年即與我建交，現任駐華大使為銘傳與北醫校友。",
+      "en": "Smallest sovereign federation in the Americas—Taiwan's ally since 1983, led in Taipei by a fluent Mandarin-speaking alumnus."
+    },
+    "summary": {
+      "zh": "聖克里斯多福及尼維斯由聖克里斯多福與尼維斯兩座火山島組成，1983 年獨立建國不久即與中華民國建交。雙方在智慧農業、慢性病防治、海岸生態保育及高教獎學金方面緊密合作，多位克國領袖與外交官皆曾負笈臺灣。",
+      "en": "Comprising two volcanic Caribbean islands, Saint Kitts and Nevis established diplomatic relations with Taiwan shortly after its 1983 independence. Bilateral cooperation spans climate-smart agriculture, chronic disease prevention, coastal conservation, and Taiwan scholarships."
+    },
+    "tags": [
+      { "zh": "雙島聯邦友邦", "en": "Twin-Island Ally" },
+      { "zh": "獨立建交 1983", "en": "Allies Since 1983" },
+      { "zh": "中文流利校友大使", "en": "Taiwan Alumni Envoy" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1723828461451-24626f4c4939?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "聖克里斯多福島蒼翠熱帶火山峰巒地貌",
+          "en": "Lush Volcanic Mountain Peaks of Saint Kitts"
+        },
+        "location": { "zh": "聖克里斯多福島", "en": "Saint Kitts" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1645402180516-04de478b1e7b?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "首都巴士底海濱大道與搖曳椰林風光",
+          "en": "Coastal Road Lined with Palms in Basseterre"
+        },
+        "location": { "zh": "首都巴士底", "en": "Basseterre, St. Kitts" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1668904965834-9f4d23f20caa?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "巴士底灣岸建築與連綿熱帶山丘天際線",
+          "en": "Mountain Backdrop Overlooking Basseterre"
+        },
+        "location": { "zh": "巴士底海灣", "en": "Basseterre Bay" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "東加勒比海背風群島（Leeward Islands）雙島聯邦國家，隔 3 公里窄海峽相望",
+          "en": "Twin-island federation in the Eastern Caribbean's Leeward Islands, separated by The Narrows channel"
+        },
+        "area": { "zh": "261 平方公里（美洲領土與人口最小的主權國家）", "en": "261 km² (Smallest sovereign state in the Americas)" },
+        "climate": {
+          "zh": "熱帶海洋性氣候，全年陽光溫暖、貿易風吹拂",
+          "en": "Tropical maritime climate tempered by constant northeast trade winds"
+        },
+        "capital": { "zh": "巴士底", "en": "Basseterre" }
+      },
+      "demographics": {
+        "population": { "zh": "約 4.8 萬人", "en": "Approx. 48,000" },
+        "ethnicGroups": {
+          "zh": "非裔加勒比族群為主（逾 90%），另有印裔、歐裔及多元僑民社群",
+          "en": "Predominantly Afro-Caribbean (>90%), with Indo-Caribbean and European minorities"
+        },
+        "officialLanguages": {
+          "zh": "英語（官方語言），民間亦通行克里奧爾方言",
+          "en": "English (official) & Kittitian Creole"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 11 億美元", "en": "Approx. US$1.1 Billion" },
+        "mainIndustries": {
+          "zh": "高端郵輪與精品度假觀光、離岸金融與投資移民服務、電子元件組裝與永續農業",
+          "en": "Luxury & cruise tourism, citizenship-by-investment & financial services, light electronics & agriculture"
+        },
+        "currency": { "zh": "東加勒比元 (XCD)", "en": "Eastern Caribbean Dollar (XCD)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣長期協助推動代謝性慢性病防治、固體廢棄物回收及氣候韌性農業，並提供逾百名克國青年獎學金赴臺深造",
+          "en": "Taiwan partners on chronic-disease healthcare, recycling management, climate-smart farming, and over 100 university scholarships"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "聖克里斯多福音樂節（St. Kitts Music Festival）與年終糖城嘉年華（Sugar Mas）",
+          "en": "St. Kitts Music Festival & Sugar Mas National Carnival"
+        },
+        "cuisine": {
+          "zh": "燉鹹鱈魚配綠芭蕉椰汁（Saltfish & Dumplings）、羊水湯（Goat Water）與蘭姆酒調飲",
+          "en": "Stewed Saltfish with Dumplings & Breadfruit, Goat Water stew, and spiced Caribbean rum"
+        },
+        "worldHeritage": {
+          "zh": "硫磺山要塞國家公園（Brimstone Hill Fortress，有「加勒比直布羅陀」之稱）",
+          "en": "Brimstone Hill Fortress National Park (UNESCO — the 'Gibraltar of the West Indies')"
+        },
+        "funFact": {
+          "zh": "尼維斯島為美國開國元勳暨首任財長亞歷山大·漢彌爾頓（Alexander Hamilton）的出生地，現任駐華大使范東亞更是在臺求學六年的中文通",
+          "en": "Nevis is the birthplace of U.S. Founding Father Alexander Hamilton, and its current Ambassador to Taiwan studied in Taipei for 6 years"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "特命全權大使", "en": "Ambassador Extraordinary and Plenipotentiary" },
+      "name": { "zh": "范東亞", "en": "H.E. Donya Lynex Francis" },
+      "initials": "DF",
+      "photoUrl": null,
+      "arrivalYear": 2022,
+      "arrivalDetail": {
+        "zh": "2022 年 11 月向蔡英文總統呈遞到任國書（銘傳大學與臺北醫學大學雙校友）",
+        "en": "Presented credentials to President Tsai Ing-wen in Nov 2022 (Ming Chuan & TMU Taipei alumnus)"
+      },
+      "education": {
+        "zh": "臺灣銘傳大學新聞與大眾傳播學士、臺北醫學大學全球衛生暨發展碩士（國合會獎學金生，通曉流利中文）",
+        "en": "B.A. Journalism & Mass Comm. (Ming Chuan Univ., Taipei); M.Sc. Global Health (Taipei Medical Univ.) — fluent Mandarin"
+      },
+      "careerTimeline": [
+        {
+          "period": "2008–2010",
+          "role": {
+            "zh": "任職聖克里斯多福及尼維斯教育界擔任教師",
+            "en": "Educator at Epworth/Maurice Hillier Memorial Junior School in Saint Kitts"
+          }
+        },
+        {
+          "period": "2010–2016",
+          "role": {
+            "zh": "獲國合會獎學金赴臺就學六年，先後取得銘傳大學學士與臺北醫學大學碩士學位",
+            "en": "Studied six years in Taipei via TaiwanICDF scholarships at Ming Chuan University & Taipei Medical University"
+          }
+        },
+        {
+          "period": "2016–2022",
+          "role": {
+            "zh": "返國擔任聖克里斯多福及尼維斯總理府新聞官暨傳播專家",
+            "en": "Served as Press Officer / Communications Specialist in the Office of the Prime Minister"
+          }
+        },
+        {
+          "period": "2022.11–現今",
+          "role": {
+            "zh": "出任駐華特命全權大使，以流利中文推動教育、國際青年志工與雙邊文化交流",
+            "en": "Ambassador to Taiwan, championing youth volunteerism, public health & educational ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "saint-lucia",
+    "isoCode": "LC",
+    "name": { "zh": "聖露西亞", "en": "Saint Lucia" },
+    "officialName": { "zh": "聖露西亞", "en": "Saint Lucia" },
+    "region": { "id": "americas", "zh": "美洲", "en": "Americas" },
+    "flagColors": ["#66CCFF", "#FCD116", "#121212"],
+    "diplomaticStatus": {
+      "type": "ally",
+      "label": { "zh": "正式邦交國", "en": "Formal Diplomatic Ally" },
+      "establishedYear": 1984,
+      "establishedDate": "1984-05-07 (2007-04-30 復交)",
+      "missionName": {
+        "zh": "聖露西亞駐華大使館",
+        "en": "Embassy of Saint Lucia in the R.O.C. (Taiwan)"
+      },
+      "address": {
+        "zh": "臺北市士林區天母西路 62 巷 9 號 6 樓",
+        "en": "6F, No. 9, Lane 62, Tianmu W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2872-0950",
+      "website": "https://www.sluembassy.tw",
+      "services": [
+        { "zh": "領事與護照業務", "en": "Consular & Passport Services" },
+        { "zh": "農業產銷與香蕉品質提升", "en": "Agri-Tech & Banana Sector Support" },
+        { "zh": "資通訊數位政府合作", "en": "ICT & Smart Governance Cooperation" },
+        { "zh": "獎學金與青年創業賦權", "en": "Scholarships & Youth Entrepreneurship" }
+      ]
+    },
+    "tagline": {
+      "zh": "加勒比海雙峰「皮通山」奇景所在，人均諾貝爾獎得主密度名列世界前茅的文學與海洋友邦。",
+      "en": "Caribbean home of the UNESCO Pitons and two Nobel laureates—a vibrant ally in ICT, agriculture, and youth innovation."
+    },
+    "summary": {
+      "zh": "聖露西亞以世界遺產雙火山峰「皮通山」（Pitons）享譽全球，1984 年首度與中華民國建交並於 2007 年恢復全面邦誼。近年臺露在資通訊數位治理、香蕉與蔬菜產銷輔導、青年創業及高教獎學金合作深獲肯定。",
+      "en": "Famed for the UNESCO-listed twin volcanic Pitons, Saint Lucia first forged ties with Taiwan in 1984 and resumed full diplomatic relations in 2007. Bilateral programs span ICT e-governance, sustainable banana farming, youth entrepreneurship, and scholarships."
+    },
+    "tags": [
+      { "zh": "皮通雙峰世界遺產", "en": "The Pitons" },
+      { "zh": "兩位諾貝爾得主", "en": "Nobel Laureates" },
+      { "zh": "數位與農技合作", "en": "ICT & Agro-Tech" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1706645616928-1902d9a6b929?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "世界遺產皮通山（The Pitons）雙火山尖峰與加勒比海",
+          "en": "Iconic Twin Peaks of the Pitons Rising Above the Caribbean Sea"
+        },
+        "location": { "zh": "蘇弗里耶爾皮通山", "en": "The Pitons, Soufrière" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1724219214421-66ac6b5c5a06?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "蘇弗里耶爾海灣與翠綠熱帶山城全景",
+          "en": "Coastal Town and Lush Terrain of Soufrière, Saint Lucia"
+        },
+        "location": { "zh": "蘇弗里耶爾海灣", "en": "Soufrière Bay" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1605288132419-1aa5e25475b2?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "俯瞰山海交會的度假屋與遠方皮通山剪影",
+          "en": "Hillside Vistas Overlooking the Pitons and Ocean"
+        },
+        "location": { "zh": "聖露西亞西岸", "en": "West Coast, Saint Lucia" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "東加勒比海向風群島（Windward Islands）火山島國，北鄰法屬馬丁尼克、南接聖文森",
+          "en": "Volcanic island state in the Eastern Caribbean's Windward Islands between Martinique and Saint Vincent"
+        },
+        "area": { "zh": "617 平方公里（約兩個臺北市大小）", "en": "617 km²" },
+        "climate": {
+          "zh": "熱帶海洋性氣候，東北信風吹拂舒爽，雨季集中在 6 至 11 月",
+          "en": "Tropical maritime climate cooled by northeast trade winds"
+        },
+        "capital": { "zh": "卡斯翠", "en": "Castries" }
+      },
+      "demographics": {
+        "population": { "zh": "約 18 萬人", "en": "Approx. 180,000" },
+        "ethnicGroups": {
+          "zh": "非裔聖露西亞人為主（約 85%），另有混血與印裔社群",
+          "en": "Predominantly Afro-Saint Lucian (~85%), alongside mixed-heritage and Indo-Saint Lucian communities"
+        },
+        "officialLanguages": {
+          "zh": "英語（官方語言），民間普遍使用帶有法語詞彙的聖露西亞克里奧爾語（Kwéyòl）",
+          "en": "English (official) & Saint Lucian French Creole (Kwéyòl)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 25 億美元", "en": "Approx. US$2.5 Billion" },
+        "mainIndustries": {
+          "zh": "蜜月與郵輪觀光旅遊業、香蕉與熱帶蔬果農業、可可巧克力和小型製造業",
+          "en": "Luxury & honeymoon tourism, bananas & tropical produce, estate cacao, and light manufacturing"
+        },
+        "currency": { "zh": "東加勒比元 (XCD)", "en": "Eastern Caribbean Dollar (XCD)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣技術團協助提升香蕉產銷抗災能力、培育青年創業基金，並推動智慧社區資通訊與蘭姆酒等特色產品展售",
+          "en": "Taiwan supports climate-resilient banana farming, ICT smart governance, youth entrepreneurship funds & local craft exports"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "聖露西亞爵士與藝術節（Saint Lucia Jazz & Arts Festival）及十月克里奧爾遺產月（Jounen Kwéyòl）",
+          "en": "Saint Lucia Jazz & Arts Festival and Jounen Kwéyòl (Creole Heritage Day)"
+        },
+        "cuisine": {
+          "zh": "國菜綠芭蕉配醃漬鹹鱈魚（Green Fig & Saltfish）、可可茶（Cocoa Tea）與香料烤魚",
+          "en": "Green Fig & Saltfish (national dish), spiced Cocoa Tea, and Creole grilled snapper"
+        },
+        "worldHeritage": {
+          "zh": "皮通山管理區（Pitons Management Area — 雙火山錐地標，並列聖露西亞國旗意象）",
+          "en": "Pitons Management Area (UNESCO World Natural Heritage, depicted on the national flag)"
+        },
+        "funFact": {
+          "zh": "不足 20 萬人口卻孕育出 2 位諾貝爾獎得主（經濟學家路易斯爵士與詩人德瑞克·沃克特），人均諾貝爾獎得主比例高居全球第二",
+          "en": "With ~180,000 people, Saint Lucia produced two Nobel laureates (Sir Arthur Lewis & Derek Walcott)—one of the highest per-capita rates in the world"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "特命全權大使", "en": "Ambassador Extraordinary and Plenipotentiary" },
+      "name": { "zh": "勞勃·路易斯博士", "en": "H.E. Dr. Robert Kennedy Lewis" },
+      "initials": "RL",
+      "photoUrl": null,
+      "arrivalYear": 2022,
+      "arrivalDetail": {
+        "zh": "2022 年 5 月向蔡英文總統呈遞到任國書（曾任聖露西亞教育部長，並曾兼任駐華使節團團長）",
+        "en": "Presented credentials in May 2022 (former Minister for Education & Dean of the Diplomatic Corps in Taiwan)"
+      },
+      "education": {
+        "zh": "英國數學教育碩士、紐西蘭奧塔哥大學（University of Otago）數學教育哲學博士（2005）",
+        "en": "Master's in Mathematics Education (UK); Ph.D. in Mathematics Education (Univ. of Otago, New Zealand, 2005)"
+      },
+      "careerTimeline": [
+        {
+          "period": "1990s–2011",
+          "role": {
+            "zh": "投身中等學校數學教育逾 15 年，並擔任國家數學考試命題與閱卷督導官",
+            "en": "Over 15 years as secondary mathematics educator and National Examinations supervisor"
+          }
+        },
+        {
+          "period": "國會與內閣",
+          "role": {
+            "zh": "當選卡斯翠南區國會眾議員，並出任聖露西亞教育部長推動師資與課程改革",
+            "en": "Elected Member of Parliament (Castries South) and served as Minister for Education of Saint Lucia"
+          }
+        },
+        {
+          "period": "2022.05–現今",
+          "role": {
+            "zh": "出任聖露西亞第三任駐華特命全權大使，並曾擔任駐華使節團團長強化臺露高教與文化連結",
+            "en": "3rd Ambassador of Saint Lucia to Taiwan & Dean of the Diplomatic Corps, advancing education & culture"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "saint-vincent-and-the-grenadines",
+    "isoCode": "VC",
+    "name": { "zh": "聖文森及格瑞那丁", "en": "Saint Vincent & the Grenadines" },
+    "officialName": { "zh": "聖文森及格瑞那丁", "en": "Saint Vincent and the Grenadines" },
+    "region": { "id": "americas", "zh": "美洲", "en": "Americas" },
+    "flagColors": ["#00267F", "#FCD116", "#009E60"],
+    "diplomaticStatus": {
+      "type": "ally",
+      "label": { "zh": "正式邦交國", "en": "Formal Diplomatic Ally" },
+      "establishedYear": 1981,
+      "establishedDate": "1981-08-15",
+      "missionName": {
+        "zh": "聖文森及格瑞那丁駐華大使館",
+        "en": "Embassy of Saint Vincent and the Grenadines in the R.O.C. (Taiwan)"
+      },
+      "address": {
+        "zh": "臺北市士林區天母西路 62 巷 9-1 號 6 樓",
+        "en": "6F, No. 9-1, Lane 62, Tianmu W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2877-1609",
+      "website": "https://www.svgembassytw.com",
+      "services": [
+        { "zh": "領事與護照業務", "en": "Consular & Passport Services" },
+        { "zh": "婦女創業與微額信貸支持", "en": "Women's Empowerment & Microfinance" },
+        { "zh": "農業畜牧與智慧防救災", "en": "Agro-Tech & Disaster Resilience" },
+        { "zh": "留臺學生與校友聯繫", "en": "Taiwan Scholarship Alumni Network" }
+      ]
+    },
+    "tagline": {
+      "zh": "電影《神鬼奇航》取景地的「格瑞那丁珍珠群島」，與我建交四十五載，新任大使為臺灣獎學金傑出校友。",
+      "en": "Pearl of the Caribbean and filming backdrop of Pirates of the Caribbean—Taiwan's ally since 1981."
+    },
+    "summary": {
+      "zh": "聖文森及格瑞那丁由主島聖文森與 32 座格瑞那丁珊瑚礁島嶼組成，1981 年建交至今邦誼堅定。雙邊合作聚焦公共衛生、農業畜牧技術、災害防救、婦女賦權與青年教育，2026 年更迎來曾獲我教育部「全球傑出留臺校友獎」的新任駐華大使。",
+      "en": "Spanning volcanic Saint Vincent and the 32 idyllic Grenadine islands, the country has maintained unbroken diplomatic ties with Taiwan since 1981. Cooperation encompasses public health, agriculture, disaster resilience, women's empowerment, and Taiwan scholarships."
+    },
+    "tags": [
+      { "zh": "格瑞那丁群島", "en": "The Grenadines" },
+      { "zh": "1981 年建交", "en": "Allies Since 1981" },
+      { "zh": "傑出留臺校友大使", "en": "Taiwan Alumni Envoy" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1653730442000-c1514b290be3?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "格瑞那丁群島托巴哥礁（Tobago Cays）潔白沙灘與碧藍礁湖",
+          "en": "White Sand Beach and Turquoise Lagoon at Tobago Cays, Grenadines"
+        },
+        "location": { "zh": "托巴哥礁國家公園", "en": "Tobago Cays, Grenadines" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1629629139905-a900d3252d1d?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "貝基亞島（Bequia）純淨帆船海灣與熱帶山丘",
+          "en": "Coastal Bay and Lush Hills of Bequia Island"
+        },
+        "location": { "zh": "貝基亞島", "en": "Bequia, St. Vincent & Grenadines" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1588503707075-7e319b4eeaca?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "加勒比海微風輕拂下的熱帶白沙海灣與碧綠海岸（加勒比海岸意象）",
+          "en": "Turquoise Caribbean Coastline and White Sand Shoreline"
+        },
+        "location": { "zh": "加勒比海岸", "en": "Caribbean Coast" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "東加勒比海向風群島島鏈，北接聖露西亞、南鄰格瑞那達，涵蓋主島與 32 座島礁",
+          "en": "Island chain in the Eastern Caribbean's Windward Islands comprising Saint Vincent and 32 Grenadine cays"
+        },
+        "area": { "zh": "389 平方公里", "en": "389 km²" },
+        "climate": {
+          "zh": "熱帶海洋性氣候，全年舒適溫暖，地形涵蓋活火山與珊瑚環礁",
+          "en": "Tropical marine climate spanning volcanic rainforest peaks and coral-ringed cays"
+        },
+        "capital": { "zh": "金石城", "en": "Kingstown" }
+      },
+      "demographics": {
+        "population": { "zh": "約 10.1 萬人", "en": "Approx. 101,000" },
+        "ethnicGroups": {
+          "zh": "非裔為主（約 66%），另有混血族群、東印度裔及加勒比原住民（Kalinago）",
+          "en": "Predominantly Afro-Vincentian (~66%), mixed heritage, East Indian & indigenous Kalinago"
+        },
+        "officialLanguages": {
+          "zh": "英語（官方語言）與聖文森克里奧爾語",
+          "en": "English (official) & Vincentian Creole"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 11.5 億美元", "en": "Approx. US$1.15 Billion" },
+        "mainIndustries": {
+          "zh": "遊艇帆船與精品島嶼觀光、香蕉、葛粉（全球最大產地）、根莖作物與漁業",
+          "en": "Yachting & island tourism, bananas, arrowroot (world's leading producer), root crops & fisheries"
+        },
+        "currency": { "zh": "東加勒比元 (XCD)", "en": "Eastern Caribbean Dollar (XCD)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣駐聖文森技術團與醫療團隊協助強化香蕉與蔬果種苗、水產養殖、電子化戶政與火山災害預警合作",
+          "en": "Taiwan assists with agricultural resilience, aquaculture, e-governance digitization, public health & disaster monitoring"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "文森馬斯嘉年華（Vincy Mas，六月底至七月初）與貝基亞復活節帆船賽",
+          "en": "Vincy Mas Carnival (June–July) & Bequia Easter Regatta"
+        },
+        "cuisine": {
+          "zh": "國菜烤麵包果配酥炸傑克魚（Roasted Breadfruit & Fried Jackfish）、葛粉餅乾與Callaloo 蔬菜湯",
+          "en": "Roasted Breadfruit & Fried Jackfish (national dish), arrowroot biscuits & Callaloo soup"
+        },
+        "worldHeritage": {
+          "zh": "格瑞那丁群島自然地景與蘇弗里耶爾火山生態保護區（UNESCO 預備名錄），亦設有西半球最古老植物園（1765）",
+          "en": "Grenadines Island Group & La Soufrière Volcano; home to the Western Hemisphere's oldest botanical garden (1765)"
+        },
+        "funFact": {
+          "zh": "好萊塢大片《神鬼奇航》曾於主島瓦利拉布灣及托巴哥礁實景拍攝；國旗上的三顆綠色菱形鑽石象徵「格瑞那丁的寶石」",
+          "en": "Filming location for 'Pirates of the Caribbean'; the three green diamonds on its flag form a 'V' symbolizing 'Gems of the Antilles'"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "特命全權大使", "en": "Ambassador Extraordinary and Plenipotentiary" },
+      "name": { "zh": "姜康特", "en": "H.E. Kenton Xavier Chance" },
+      "initials": "KC",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 5 月 28 日向賴清德總統呈遞到任國書（銘傳大學學碩士、傑出留臺校友獎得主）",
+        "en": "Presented credentials to President Lai Ching-te on May 28, 2026 (Ming Chuan Univ. alumnus)"
+      },
+      "education": {
+        "zh": "臺灣銘傳大學新聞與大眾傳播學士、國際事務碩士（2006 年起獲臺灣獎學金來臺深造）",
+        "en": "B.A. Journalism & Mass Comm. and M.A. International Affairs (Ming Chuan Univ., Taipei — 2006 Taiwan Scholar)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2006–2010s",
+          "role": {
+            "zh": "獲中華民國政府臺灣獎學金赴臺就讀銘傳大學，先後完成大學與碩士學業",
+            "en": "Came to Taipei on a Taiwan Scholarship, earning B.A. and Master's degrees at Ming Chuan University"
+          }
+        },
+        {
+          "period": "新聞資歷",
+          "role": {
+            "zh": "聖文森知名資深新聞記者，創辦並擔任獨立媒體《iWitness News》執行總編輯",
+            "en": "Prominent Vincentian journalist; founder and Executive Editor of independent outlet iWitness News"
+          }
+        },
+        {
+          "period": "2022",
+          "role": {
+            "zh": "榮獲中華民國教育部「全球傑出留臺校友獎」殊榮",
+            "en": "Honored with Taiwan Ministry of Education's Global Outstanding Taiwan Alumni Award"
+          }
+        },
+        {
+          "period": "2026.05–現今",
+          "role": {
+            "zh": "接任聖文森及格瑞那丁駐華特命全權大使，推動青年教育、農技及公衛醫療合作",
+            "en": "Appointed Ambassador to Taiwan in 2026, deepening educational, agro-tech & healthcare ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "marshall-islands",
+    "isoCode": "MH",
+    "name": { "zh": "馬紹爾群島", "en": "Marshall Islands" },
+    "officialName": { "zh": "馬紹爾群島共和國", "en": "Republic of the Marshall Islands" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#003893", "#DD7500", "#FFFFFF"],
+    "diplomaticStatus": {
+      "type": "ally",
+      "label": { "zh": "正式邦交國", "en": "Formal Diplomatic Ally" },
+      "establishedYear": 1998,
+      "establishedDate": "1998-11-20",
+      "missionName": {
+        "zh": "馬紹爾群島共和國駐華大使館",
+        "en": "Embassy of the Republic of the Marshall Islands in the R.O.C. (Taiwan)"
+      },
+      "address": {
+        "zh": "臺北市士林區天母西路 62 巷 9-1 號 4 樓",
+        "en": "4F, No. 9-1, Lane 62, Tianmu W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2873-4884",
+      "website": "https://www.rmiembassytw.com",
+      "services": [
+        { "zh": "領事與護照業務", "en": "Consular & Passport Services" },
+        { "zh": "南島語族文化交流", "en": "Austronesian Cultural Exchange" },
+        { "zh": "氣候韌性與潔淨能源合作", "en": "Climate Resilience & Solar Energy" },
+        { "zh": "衛生醫療與獎學金事務", "en": "Healthcare & Scholarships" }
+      ]
+    },
+    "tagline": {
+      "zh": "橫跨 29 座珊瑚環礁的中太平洋海洋友邦，與臺灣共享南島語族血脈與氣候正義對話。",
+      "en": "Central Pacific nation of 29 coral atolls—sharing Austronesian heritage, climate advocacy, and healthcare ties with Taiwan."
+    },
+    "summary": {
+      "zh": "馬紹爾群島共和國由太平洋上 29 座珊瑚環礁與 5 座離島構成，自 1998 年與中華民國建交以來邦誼篤睦。臺灣除駐有技術團與衛生中心外，雙方亦透過南島文化節慶、潔淨太陽能與抗氣候變遷基金緊密協作。",
+      "en": "Spanning 29 coral atolls and 5 islands in the Central Pacific, the Marshall Islands established ties with Taiwan in 1998. Both nations collaborate on Austronesian cultural exchange, solar energy, medical centers, and climate resilience."
+    },
+    "tags": [
+      { "zh": "珊瑚環礁國度", "en": "Coral Atolls" },
+      { "zh": "南島語族夥伴", "en": "Austronesian Kin" },
+      { "zh": "氣候變遷倡議", "en": "Climate Advocacy" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1540241880478-90663bd35be9?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "馬紹爾群島比基尼環礁潔白沙灘與清澈潟湖",
+          "en": "White Sand Lagoon Beach at Bikini Atoll, Marshall Islands"
+        },
+        "location": { "zh": "比基尼環礁", "en": "Bikini Atoll, RMI" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1597512301992-f199b83a06da?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "瓜加林環礁海濱搖曳的椰子樹與熱帶晴空",
+          "en": "Tropical Palms on Roi-Namur Beach, Kwajalein Atoll"
+        },
+        "location": { "zh": "瓜加林環礁", "en": "Kwajalein Atoll, RMI" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1512615228-78951ef305f9?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "馬紹爾群島靜謐海灣的金黃日落剪影",
+          "en": "Golden Sunset Silhouette Over a Marshall Islands Lagoon"
+        },
+        "location": { "zh": "太平洋海灣", "en": "Marshall Islands Lagoon" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "中太平洋密克羅尼西亞群島東部，由「日出」拉塔克（Ratak）與「日落」拉利克（Ralik）兩道珊瑚礁島鏈組成",
+          "en": "Eastern Micronesia in the Central Pacific across the parallel Ratak (Sunrise) and Ralik (Sunset) chains"
+        },
+        "area": { "zh": "陸地面積 181 平方公里（海域專屬經濟區遼闊達 210 萬平方公里）", "en": "181 km² land area (with >2.1 million km² ocean EEZ)" },
+        "climate": {
+          "zh": "熱帶海洋性氣候，平均氣溫約 27–30°C，平均海拔僅約 2 公尺",
+          "en": "Warm tropical marine climate averaging 28°C across low-lying coral atolls"
+        },
+        "capital": { "zh": "馬久羅", "en": "Majuro" }
+      },
+      "demographics": {
+        "population": { "zh": "約 4.2 萬人", "en": "Approx. 42,000" },
+        "ethnicGroups": {
+          "zh": "馬紹爾原住民（約 92%，屬南島語族密克羅尼西亞支）與少數外籍社群",
+          "en": "Marshallese Austronesian majority (~92%) and small international communities"
+        },
+        "officialLanguages": {
+          "zh": "馬紹爾語（Kajin M̧ajeļ）與英語",
+          "en": "Marshallese & English"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 2.8 億美元", "en": "Approx. US$280 Million" },
+        "mainIndustries": {
+          "zh": "遠洋鮪魚漁業執照與加工、全球前三大船舶註冊國業務、椰乾及公共服務",
+          "en": "Tuna fisheries & transshipment, international ship registry (world's top 3), copra & services"
+        },
+        "currency": { "zh": "美元 (USD)", "en": "United States Dollar (USD)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣雙和醫院長期支援馬國醫療與糖尿病防治，雙方並合作推進太陽能微電網、農畜技術及臺馬高層直飛包機與漁業合作",
+          "en": "Taiwan's Shuang Ho Hospital supports healthcare; technical teams advance solar energy, agro-tech, and Pacific fisheries"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "憲法日（5 月 1 日）、傳統獨木舟節（Waan Aelõñ in Majel）與漁民節",
+          "en": "Constitution Day (May 1), Traditional Outrigger Canoe Festival & Fishermen's Day"
+        },
+        "cuisine": {
+          "zh": "椰漿燉海魚、烤麵包果（Mā）、露兜樹果實與熱帶生魚沙拉",
+          "en": "Coconut-simmered reef fish, roasted breadfruit, pandanus fruit & fresh sashimi"
+        },
+        "worldHeritage": {
+          "zh": "比基尼環礁核試驗場遺址（UNESCO 世界遺產，見證冷戰核武歷史與和平反思）",
+          "en": "Bikini Atoll Nuclear Test Site (UNESCO World Heritage Site)"
+        },
+        "funFact": {
+          "zh": "古代馬紹爾航海家以椰葉葉脈編織出世界獨一無二的「海浪棒圖」（Stick Charts），不靠羅盤即可感應海浪折射跨海航行",
+          "en": "Ancient Marshallese navigators crafted ingenious coconut-frond 'Stick Charts' to read ocean swell refractions between distant atolls"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "特命全權大使", "en": "Ambassador Extraordinary and Plenipotentiary" },
+      "name": { "zh": "卡蒂爾", "en": "H.E. Anjanette Kattil" },
+      "initials": "AK",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anjanette_Kattil_(cropped).jpg?width=500",
+      "arrivalYear": 2023,
+      "arrivalDetail": {
+        "zh": "2023 年 8 月 30 日向蔡英文總統呈遞到任國書（曾任駐華副館長與馬國外交部次長）",
+        "en": "Presented credentials to President Tsai Ing-wen on Aug 30, 2023 (former Foreign Secretary of RMI)"
+      },
+      "education": {
+        "zh": "美國夏威夷楊百翰大學（BYU–Hawaii）暨猶他州韋伯州立大學企業管理學位",
+        "en": "Business Management Studies at Brigham Young University–Hawaii & Weber State University (USA)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2005–2015",
+          "role": {
+            "zh": "2005 年加入馬紹爾群島外交部，歷練七任政府外交政策與多邊事務",
+            "en": "Career diplomat at the RMI Ministry of Foreign Affairs since 2005 across seven administrations"
+          }
+        },
+        {
+          "period": "2016–2019",
+          "role": {
+            "zh": "派駐馬紹爾群島駐華大使館擔任副館長，並多次兼任臨時代辦",
+            "en": "Deputy Chief of Mission & multiple-term Chargé d'Affaires ad interim at the RMI Embassy in Taipei"
+          }
+        },
+        {
+          "period": "2020–2023",
+          "role": {
+            "zh": "升任馬紹爾群島外交暨貿易部常任次長（Secretary of Foreign Affairs and Trade）",
+            "en": "Permanent Secretary of Foreign Affairs and Trade of the Republic of the Marshall Islands"
+          }
+        },
+        {
+          "period": "2023.08–現今",
+          "role": {
+            "zh": "出任馬紹爾群島駐華特命全權大使，力推氣候韌性、南島文化及衛生教育合作",
+            "en": "Ambassador to Taiwan, championing climate resilience, Austronesian heritage & health/education ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "tuvalu",
+    "isoCode": "TV",
+    "name": { "zh": "吐瓦魯", "en": "Tuvalu" },
+    "officialName": { "zh": "吐瓦魯國", "en": "Tuvalu" },
+    "region": { "id": "asia-pacific", "zh": "亞太", "en": "Asia-Pacific" },
+    "flagColors": ["#5B97B1", "#FCD116", "#012169"],
+    "diplomaticStatus": {
+      "type": "ally",
+      "label": { "zh": "正式邦交國", "en": "Formal Diplomatic Ally" },
+      "establishedYear": 1979,
+      "establishedDate": "1979-09-19",
+      "missionName": {
+        "zh": "吐瓦魯國駐華大使館",
+        "en": "Embassy of Tuvalu in the R.O.C. (Taiwan)"
+      },
+      "address": {
+        "zh": "臺北市士林區天母西路 62 巷 9-1 號 9 樓",
+        "en": "9F, No. 9-1, Lane 62, Tianmu W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2876-7606",
+      "website": "https://www.facebook.com/EmbassyofTuvaluinTaiwan",
+      "services": [
+        { "zh": "領事與護照業務", "en": "Consular & Passport Services" },
+        { "zh": "氣候調適與海岸防護合作", "en": "Climate Adaptation & Coastal Defense" },
+        { "zh": "衛生醫療與漁業交流", "en": "Healthcare & Pacific Fisheries" },
+        { "zh": "留臺學生事務支援", "en": "Tuvaluan Student Support" }
+      ]
+    },
+    "tagline": {
+      "zh": "臺灣在太平洋建交最久的邦交友邦（1979 年建交），以「.tv」網域與全球氣候正義發聲聞名。",
+      "en": "Taiwan's longest-standing Pacific ally (since 1979)—famed globally for climate advocacy and the '.tv' domain."
+    },
+    "summary": {
+      "zh": "吐瓦魯位於南太平洋波利尼西亞區域，由 9 座環礁與珊瑚島組成，自 1979 年起與中華民國維持超過四十五年的深厚邦交，是我國在太平洋歷史最悠久的友邦。雙方密切合作推動海岸調適、再生能源、醫療轉診與漁業永續。",
+      "en": "Located in Polynesia, Tuvalu spans 9 coral islands and atolls and has been Taiwan's longest-standing Pacific diplomatic ally since 1979. Both nations work closely on coastal climate adaptation, solar energy, medical referrals, and sustainable fisheries."
+    },
+    "tags": [
+      { "zh": "太平洋最久友邦", "en": "Pacific Ally Since 1979" },
+      { "zh": ".tv 頂級網域", "en": ".tv Domain" },
+      { "zh": "氣候調適先鋒", "en": "Climate Frontline" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1710209327618-ac03d2d6c34a?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "中南太平洋環狀珊瑚礁與湛藍潟湖空拍景致（太平洋環礁意象）",
+          "en": "Aerial View of a Pacific Ring-Shaped Coral Atoll and Lagoon"
+        },
+        "location": { "zh": "太平洋珊瑚環礁", "en": "Pacific Coral Atoll" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1738762932370-468a90e0ff68?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "波利尼西亞清澈碧藍海域與熱帶海岸風情（南太平洋海域意象）",
+          "en": "Crystal-Clear Polynesian Lagoon Waters in the South Pacific"
+        },
+        "location": { "zh": "波利尼西亞海域", "en": "Polynesian Lagoon" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1734343470199-dcef3f2104af?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "熱帶島嶼椰影沙灘與太平洋清透浪花（南島海岸意象）",
+          "en": "Palm-Lined Turquoise Pacific Coastline"
+        },
+        "location": { "zh": "南太平洋島嶼海岸", "en": "South Pacific Coast" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "南太平洋波利尼西亞西部群島國，約位於夏威夷與澳洲正中點",
+          "en": "Polynesian island state in the South Pacific roughly halfway between Hawaii and Australia"
+        },
+        "area": { "zh": "26 平方公里（世界領土第四小國，由 9 座島群構成；國旗 9 顆星象徵 9 座島嶼）", "en": "26 km² (4th smallest country; 9 stars on its flag represent its 9 islands)" },
+        "climate": {
+          "zh": "熱帶海洋性氣候，受海平面上升威脅最深，極度重視海岸防護與氣候韌性",
+          "en": "Tropical marine climate; low-lying atolls at the frontline of global sea-level rise"
+        },
+        "capital": { "zh": "富納富提", "en": "Funafuti" }
+      },
+      "demographics": {
+        "population": { "zh": "約 11,000 人", "en": "Approx. 11,000" },
+        "ethnicGroups": {
+          "zh": "波利尼西亞裔吐瓦魯人佔絕大多數（逾 96%）",
+          "en": "Predominantly Polynesian Tuvaluan (>96%)"
+        },
+        "officialLanguages": {
+          "zh": "吐瓦魯語（Te Ggana Tuvalu）與英語",
+          "en": "Tuvaluan & English"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 6,500 萬美元", "en": "Approx. US$65 Million" },
+        "mainIndustries": {
+          "zh": "遠洋鮪魚入漁權執照、網際網路「.tv」頂級國碼網域授權收入、郵票發行與椰乾",
+          "en": "Tuna fishing licenses, '.tv' internet domain royalties, philately, and copra"
+        },
+        "currency": { "zh": "吐瓦魯元 / 澳幣 (TVD / AUD)", "en": "Tuvaluan Dollar / Australian Dollar (AUD)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣長期派遣農技團協助蔬菜水耕與堆肥自給、支援馬偕紀念醫院醫療團隊及共同投資富納富提海岸調適工程",
+          "en": "Taiwan supports hydroponic farming, Mackay Memorial Hospital medical missions, solar energy, and Funafuti coastal adaptation"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "吐瓦魯獨立日（10 月 1 日）與傳統社區大廳聚會「Fatele」歌舞慶典",
+          "en": "Tuvalu Independence Day (Oct 1) & Fatele Traditional Song-and-Dance Gatherings"
+        },
+        "cuisine": {
+          "zh": "芋頭（Pulaka）、麵包果、椰子蟹、新鮮鮪魚與椰漿燉菜（Palusami）",
+          "en": "Pulaka swamp taro, breadfruit, coconut crab, fresh tuna & Palusami coconut-wrapped greens"
+        },
+        "worldHeritage": {
+          "zh": "富納富提海洋保護區（Funafuti Conservation Area，完整珊瑚礁、海龜與海鳥棲地）",
+          "en": "Funafuti Marine Conservation Area (pristine coral reefs, sea turtles & seabirds)"
+        },
+        "funFact": {
+          "zh": "吐瓦魯的國家網域名稱剛好是「.tv」，成為全球串流與影音媒體（如 Twitch.tv）爭相採用的黃金網域，更是國庫重要收益來源",
+          "en": "Its assigned country code top-level domain '.tv' became a prized global asset for television and streaming platforms (like Twitch.tv)"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "特命全權大使", "en": "Ambassador Extraordinary and Plenipotentiary" },
+      "name": { "zh": "法莉莉", "en": "H.E. Lily Tangisia Faavae" },
+      "initials": "LF",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 2 月呈遞國書副本並於 4 月 8 日向賴清德總統呈遞到任國書",
+        "en": "Arrived Feb 2025; presented formal credentials to President Lai Ching-te on Apr 8, 2025"
+      },
+      "education": {
+        "zh": "澳洲國立大學（ANU）公共政策碩士（2018，獲澳洲獎學金赴澳深造）",
+        "en": "Master of Public Policy (2018), Australian National University (ANU), Australia Awards Scholar"
+      },
+      "careerTimeline": [
+        {
+          "period": "公職深耕",
+          "role": {
+            "zh": "於吐瓦魯政府體系累積多年公共政策規劃、衛生健康與社會福利治理經驗",
+            "en": "Senior Tuvaluan civil servant in public policy, health systems, and social welfare governance"
+          }
+        },
+        {
+          "period": "部會首長級",
+          "role": {
+            "zh": "歷任吐瓦魯衛生暨社會福利部副常任秘書及常任秘書（Permanent Secretary）",
+            "en": "Served as Deputy Secretary and Permanent Secretary of Tuvalu's Ministry of Health and Social Welfare"
+          }
+        },
+        {
+          "period": "國際發聲",
+          "role": {
+            "zh": "代表吐瓦魯出席世界衛生大會（WHA）等國際會議，堅定支持臺灣有意義參與國際組織",
+            "en": "Represented Tuvalu at the World Health Assembly (WHA), staunchly advocating Taiwan's inclusion"
+          }
+        },
+        {
+          "period": "2025.04–現今",
+          "role": {
+            "zh": "出任吐瓦魯國駐華特命全權大使，強化臺吐氣候調適、公衛醫療及漁業合作",
+            "en": "Ambassador of Tuvalu to Taiwan, strengthening climate adaptation, public health & fisheries ties"
+          }
+        }
+      ]
+    }
+  }
+]

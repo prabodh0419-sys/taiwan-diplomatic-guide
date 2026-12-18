@@ -1,0 +1,1210 @@
+{
+  "new-zealand": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1573055604471-f6a74790b297?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "晴空下高聳矗立的奧克蘭天空塔（Sky Tower）地標建築",
+          "en": "Auckland Sky Tower Rising Against a Bright Sky"
+        },
+        "location": {
+          "zh": "奧克蘭天空塔",
+          "en": "Sky Tower, Auckland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1655476284454-ca64e462532d?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "南阿爾卑斯山脈最高峰奧拉基／庫克山（Aoraki / Mount Cook）雪峰壯景",
+          "en": "Snow-Capped Peaks of Aoraki / Mount Cook in the Southern Alps"
+        },
+        "location": {
+          "zh": "庫克山國家公園",
+          "en": "Aoraki / Mount Cook National Park"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1756149126185-141a88e9b136?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "陶波湖礦灣（Mine Bay）岩壁上極具代表性的毛利傳統石雕圖騰",
+          "en": "Traditional Māori Rock Carvings Above Lake Taupō at Mine Bay"
+        },
+        "location": {
+          "zh": "北島陶波湖",
+          "en": "Mine Bay, Lake Taupō"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1589871973318-9ca1258faa5d?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "空拍俯瞰首都威靈頓港灣都會天際線與碧藍海港",
+          "en": "Aerial View of Wellington Harbor and City Skyline"
+        },
+        "location": {
+          "zh": "威靈頓港灣",
+          "en": "Wellington Harbor"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1634348414701-2c9478445f35?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "基督城河畔市集（Riverside Market）熱鬧的在地市民日常與街景",
+          "en": "Everyday Local Life at Christchurch's Riverside Market"
+        },
+        "location": {
+          "zh": "南島基督城",
+          "en": "Riverside Market, Christchurch"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1719820390502-e0823fcc739d?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "南半球澄澈夜空下的星宿銀河——象徵毛利新年「瑪塔里基」（Matariki）星團升起",
+          "en": "Clear Southern Night Sky Honoring Matariki, the Māori New Year Star Cluster"
+        },
+        "location": {
+          "zh": "紐西蘭南島星空保護區",
+          "en": "New Zealand Night Sky"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "鮮嫩香草爐烤紐西蘭羔羊排——展現世界級草飼畜牧與飲食工藝",
+          "en": "Herb-Crusted Roast New Zealand Lamb Showcasing Pasture-Raised Culinary Craft"
+        },
+        "location": {
+          "zh": "紐西蘭餐桌風味",
+          "en": "New Zealand Culinary Table"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1661501718094-bf8f008366aa?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "世界自然遺產「蒂瓦希波烏納穆」西南紐西蘭米爾福德峽灣冰川奇景",
+          "en": "Milford Sound Within Te Wahipounamu UNESCO World Heritage Area"
+        },
+        "location": {
+          "zh": "蒂瓦希波烏納穆遺產區",
+          "en": "Te Wahipounamu, South Island"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-06-08",
+        "source": "MOFA R.O.C. (Taiwan)",
+        "title": {
+          "zh": "外交部歡迎紐西蘭與澳洲總理發表聯合聲明重申支持臺海和平穩定",
+          "en": "MOFA Welcomes Joint Statement by Australian and New Zealand Prime Ministers Affirming Taiwan Strait Peace"
+        },
+        "summary": {
+          "zh": "外交部長林佳龍高度肯定紐西蘭總理盧克森與澳洲總理艾班尼斯會晤後重申反對片面改變現狀、支持臺海和平穩定的立場。",
+          "en": "Foreign Minister Lin Chia-lung welcomed the June 2026 joint statement by NZ PM Christopher Luxon and Australian PM Anthony Albanese affirming the importance of cross-strait peace and stability."
+        },
+        "url": "https://en.mofa.gov.tw/News_Content.aspx?n=95&s=120286"
+      },
+      {
+        "date": "2026-09-24",
+        "source": "MOFA R.O.C. (Taiwan)",
+        "title": {
+          "zh": "外交部感謝紐西蘭等印太與歐洲理念相近國家聯大期間聲援臺海和平",
+          "en": "MOFA Welcomes Joint Statement by Indo-Pacific and European Nations Supporting Taiwan Strait Peace"
+        },
+        "summary": {
+          "zh": "紐西蘭與多國於聯合國大會期間發表聯合聲明支持臺海和平穩定，持續強化雙邊安全對話與《臺紐 ANZTEC》架構下之經貿互動。",
+          "en": "New Zealand joined Indo-Pacific and European partners during UNGA week in reaffirming support for Taiwan Strait stability alongside ongoing ANZTEC trade engagement."
+        },
+        "url": "https://en.mofa.gov.tw/News_Content.aspx?n=95&s=123412"
+      }
+    ]
+  },
+  "india": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "晨曦金色光輝籠罩下的阿格拉泰姬瑪哈陵（Taj Mahal）經典剪影",
+          "en": "Taj Mahal Bathed in Golden Sunrise Light in Agra"
+        },
+        "location": {
+          "zh": "北方邦阿格拉",
+          "en": "Agra, Uttar Pradesh"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1736099513064-dc772ccc1d81?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "喀拉拉邦迴水區（Kerala Backwaters）椰林環繞的寧靜水道與傳統木船",
+          "en": "Palm-Lined Canal and Traditional Boat in the Kerala Backwaters"
+        },
+        "location": {
+          "zh": "喀拉拉邦迴水區",
+          "en": "Kerala Backwaters, India"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1793311095145-953642751809?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "印度春季灑紅節（Holi）繽紛彩粉飛揚的歡慶文化場景",
+          "en": "Vibrant Colors and Joyous Celebrations During India's Holi Festival"
+        },
+        "location": {
+          "zh": "印度灑紅節慶典",
+          "en": "Holi Celebration, India"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1767340524828-aa454cd7b070?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "孟買（Mumbai）街頭熱鬧市集攤販與都會日常脈動",
+          "en": "Bustling Street Market Stalls and Urban Pulse in Mumbai"
+        },
+        "location": {
+          "zh": "馬哈拉施特拉邦孟買",
+          "en": "Mumbai, India"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1779518080552-7c15d1d64e54?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "印度傳統街市攤商與親切真摯的人文日常神情",
+          "en": "Indian Street Vendor and Everyday Community Portrait"
+        },
+        "location": {
+          "zh": "印度傳統街市",
+          "en": "Local Street Market, India"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1793354854692-d47461501867?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "印度排燈節（Diwali）點亮千盞傳統陶土油燈（Diyas）祈福光明",
+          "en": "Glowing Clay Oil Lamps (Diyas) Celebrating Diwali, the Festival of Lights"
+        },
+        "location": {
+          "zh": "印度排燈節",
+          "en": "Diwali Celebration, India"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1789994405563-b372d9a270c2?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "香氣四溢的印度香料咖哩、印度香飯（Biryani）與傳統塔利套餐",
+          "en": "Spiced Indian Curry, Fragrant Biryani, and Traditional Thali Platter"
+        },
+        "location": {
+          "zh": "印度料理饗宴",
+          "en": "Traditional Indian Cuisine"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1736228077317-59b5c1689a18?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "卡納塔克邦世界遺產「亨比古蹟群」（Hampi）——維查耶納伽羅帝國巨石神廟遺跡",
+          "en": "Ancient Vijayanagara Stone Temple Ruins at Hampi UNESCO World Heritage Site"
+        },
+        "location": {
+          "zh": "卡納塔克邦亨比",
+          "en": "Hampi, Karnataka"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-08-28",
+        "source": "Ministry of Finance, R.O.C. (Taiwan)",
+        "title": {
+          "zh": "臺印於班加羅爾簽署公共財政合作瞭解備忘錄深化雙邊制度連結",
+          "en": "Taiwan and India Sign Public Finance Cooperation MOU in Bengaluru"
+        },
+        "summary": {
+          "zh": "我國駐印度代表處與印方代表於 2026 年 8 月底在印度科技重鎮班加羅爾簽署公共財政合作備忘錄，強化雙邊經貿投資與財稅交流基礎。",
+          "en": "Taiwan and India formalized an MOU on Public Finance Cooperation in Bengaluru in August 2026 to deepen fiscal dialogue alongside expanding bilateral trade and tech investment."
+        },
+        "url": "https://www.mof.gov.tw/eng/singlehtml/f48d645f190244b98144b6e22f2b3fc2?cntId=d0b90e6db65e442fae9ff3f69fc8b556"
+      },
+      {
+        "date": "2026-12-01",
+        "source": "MOFA R.O.C. (Taiwan)",
+        "title": {
+          "zh": "外交部長林佳龍出席臺北—新德里直飛航線開航儀式開啟臺印交流新頁",
+          "en": "Foreign Minister Lin Attends Taipei–Delhi Flight Route Launch Ceremony"
+        },
+        "summary": {
+          "zh": "長榮航空復飛臺北—新德里直航，外交部長林佳龍與印度台北協會會長德寧瀚共同見證，大幅便利雙邊科技產業、商務與觀光往來。",
+          "en": "Foreign Minister Lin Chia-lung and ITA Director General Ninad Deshpande celebrated the launch of direct Taipei–Delhi flights, boosting semiconductor, business, and tourism connectivity."
+        },
+        "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1328&s=120756"
+      }
+    ]
+  },
+  "indonesia": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1604999333679-b86d54738315?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "峇里島布拉坦湖畔經典浮水神廟（Pura Ulun Danu Bratan）建築倒影",
+          "en": "Pura Ulun Danu Bratan Lakeside Temple Complex in Bali"
+        },
+        "location": {
+          "zh": "峇里島布拉坦湖",
+          "en": "Lake Bratan, Bali"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1530172202330-0b30ddcfc7b5?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "東爪哇婆羅摩火山（Mount Bromo）破曉雲海與火山口日出奇觀",
+          "en": "Sunrise Over Mount Bromo Volcanic Caldera in East Java"
+        },
+        "location": {
+          "zh": "東爪哇婆羅摩火山",
+          "en": "Mount Bromo, East Java"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1761516659497-8478e39d2b26?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "聯合國無形文化遺產——印尼傳統蠟染布（Batik）繁複典雅的幾何花紋工藝",
+          "en": "Intricate Traditional Indonesian Batik Wax-Resist Dyed Textile"
+        },
+        "location": {
+          "zh": "印尼爪哇蠟染工藝",
+          "en": "Java Batik Heritage, Indonesia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1772987973470-480c187665c6?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "首都雅加達晴空下摩天大樓林立的現代都會天際線",
+          "en": "Modern High-Rise Skyline of Jakarta Under a Clear Sky"
+        },
+        "location": {
+          "zh": "印尼首都雅加達",
+          "en": "Jakarta, Indonesia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1622572771591-6ca7813cc39d?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "中爪哇沙拉笛加街頭傳統小吃攤與居民親切交流的日常景象",
+          "en": "Locals Gathering Around a Street Food Stall in Salatiga, Central Java"
+        },
+        "location": {
+          "zh": "中爪哇沙拉笛加",
+          "en": "Salatiga, Central Java"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1544576537-af9fca3f5aa5?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "峇里島夜幕火光中震撼人心的傳統「凱卡克火舞」（Kecak）祭典表演",
+          "en": "Dramatic Nighttime Balinese Kecak Fire Dance Ceremony"
+        },
+        "location": {
+          "zh": "峇里島烏魯瓦圖",
+          "en": "Uluwatu, Bali"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1663861622943-d21bb13f414f?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "印尼國民飲食代表——香料米飯（Nasi）配搭傳統南洋風味配菜",
+          "en": "Traditional Indonesian Nasi Rice Dish with Savory Accompaniments"
+        },
+        "location": {
+          "zh": "印尼傳統餐桌",
+          "en": "Indonesian Cuisine"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1781080005895-f8c532a91e60?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "日惹世界文化遺產「普蘭巴南印度教神廟群」（Prambanan）高聳石雕佛塔",
+          "en": "Ancient Stone Spires of Prambanan Temple Compounds UNESCO Site"
+        },
+        "location": {
+          "zh": "日惹普蘭巴南",
+          "en": "Prambanan, Yogyakarta"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-08-21",
+        "source": "Taiwan Today",
+        "title": {
+          "zh": "觀光署率團赴印尼雅加達與泗水推廣穆斯林友善旅遊深化臺印交流",
+          "en": "Tourism Administration Promotes Muslim-Friendly Taiwan Travel in Indonesia"
+        },
+        "summary": {
+          "zh": "交通部觀光署於 2026 年 8 月率領臺灣旅遊業者赴印尼雅加達及泗水舉辦觀光推廣會，聚焦清真認證旅宿與文化體驗，拓展印尼來臺旅客市場。",
+          "en": "Taiwan's Tourism Administration led an industry delegation to Jakarta and Surabaya in August 2026 to spotlight Taiwan's Muslim-friendly hospitality and inbound travel experiences."
+        },
+        "url": "https://taiwantoday.tw/AMP/6/285761"
+      },
+      {
+        "date": "2026-12-13",
+        "source": "Focus Taiwan",
+        "title": {
+          "zh": "賴清德總統與印尼代表艾吏福出席央廣四語文化音樂節 肯定在臺印尼社群貢獻",
+          "en": "President Lai Joins KDEI Head at RTI Multicultural Festival Honoring Southeast Asian Communities"
+        },
+        "summary": {
+          "zh": "賴清德總統與 KDEI 代表艾吏福共同出席自由廣場央廣四語文化音樂美食節，現場體驗印尼傳統竹筒樂器安格隆並向廣大印尼移工與新住民致謝。",
+          "en": "President Lai Ching-te and KDEI Taipei Head Arif Sulistiyo celebrated Indonesian heritage and contributions of migrant workers and new residents at RTI's 4-language cultural festival."
+        },
+        "url": "https://focustaiwan.tw/culture/202612130005"
+      }
+    ]
+  },
+  "malaysia": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1796842329674-e9e936f6f024?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "吉隆坡城中城公園（KLCC Park）水岸綠意與現代摩天建築地標",
+          "en": "KLCC Park Waterfront Reflecting Kuala Lumpur's Modern Landmark Towers"
+        },
+        "location": {
+          "zh": "吉隆坡城中城",
+          "en": "KLCC, Kuala Lumpur"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1646977890367-696ce08eb1e2?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "馬來西亞蒼翠連綿的高原茶園與古老熱帶雨林山嵐景致",
+          "en": "Lush Emerald Highlands and Misty Tropical Rainforest in Malaysia"
+        },
+        "location": {
+          "zh": "馬來西亞高地雨林",
+          "en": "Malaysian Highlands"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1740707590908-14e4aaa4852a?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "吉隆坡茨廠街（Petaling Street）色彩繽紛的歷史店屋與多元華人街區文化",
+          "en": "Vibrant Heritage Shophouses and Cultural Signage Along Petaling Street"
+        },
+        "location": {
+          "zh": "吉隆坡茨廠街",
+          "en": "Petaling Street, Kuala Lumpur"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1741682739945-62a0e4cd62cf?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "雲層之下吉隆坡當代住宅與商業高樓交織的都會天際線",
+          "en": "Contemporary Urban Skyline and High-Rise Neighborhoods in Kuala Lumpur"
+        },
+        "location": {
+          "zh": "吉隆坡都會區",
+          "en": "Kuala Lumpur, Malaysia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1689198920834-1d3e5627b9a2?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "吉隆坡街市巷弄間人潮絡繹不絕的庶民生活與美食市集",
+          "en": "Bustling Street Market Life and Everyday Crowd in Kuala Lumpur"
+        },
+        "location": {
+          "zh": "吉隆坡街頭市集",
+          "en": "Kuala Lumpur Street Market"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1517450659053-39970f79481a?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "馬來西亞大寶森節（Thaipusam）盛大虔誠的色彩遊行與多元宗教慶典",
+          "en": "Vibrant Crowds and Devotional Processions During Malaysia's Thaipusam Festival"
+        },
+        "location": {
+          "zh": "馬來西亞大寶森節",
+          "en": "Thaipusam Celebration, Malaysia"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "馬來西亞國民早午餐經典——香氣濃郁的椰漿飯（Nasi Lemak）配參巴辣醬",
+          "en": "Traditional Malaysian Nasi Lemak Breakfast Plate with Fragrant Rice and Sambal"
+        },
+        "location": {
+          "zh": "馬來西亞傳統美食",
+          "en": "Malaysian Heritage Cuisine"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1796305256547-e31174c376d7?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "世界文化遺產馬六甲河畔色彩斑斕的歷史海峽店屋與殖民建築群",
+          "en": "Historic Waterfront Shophouses Along the Malacca River in UNESCO-Listed Melaka"
+        },
+        "location": {
+          "zh": "馬六甲歷史古城",
+          "en": "Historic Melaka"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-08-18",
+        "source": "MOFA R.O.C. (Taiwan)",
+        "title": {
+          "zh": "外交部嚴正駁斥馬來西亞首相安華涉臺不當言論 重申互不隸屬立場",
+          "en": "MOFA strongly refutes false claims regarding Taiwan's sovereignty made by Malaysian PM"
+        },
+        "summary": {
+          "zh": "針對馬來西亞首相安華受訪提及涉臺錯誤論點，外交部於 2026 年 8 月表達嚴正關切並駁斥，重申中華民國臺灣為主權獨立國家且籲雙方續務實交往。",
+          "en": "Taiwan's MOFA issued a formal rebuttal in August 2026 rejecting remarks on Taiwan sovereignty while underscoring Taiwan's commitment to pragmatic regional engagement."
+        },
+        "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1328&s=122926"
+      },
+      {
+        "date": "2026-10-07",
+        "source": "Ministry of Foreign Affairs Malaysia (MFTC Taipei)",
+        "title": {
+          "zh": "馬來西亞友誼及貿易中心於臺北舉辦 2026 馬來西亞日慶祝酒會",
+          "en": "MFTC Taipei Hosts Malaysia Day Celebration 2026 Highlighting Top Trade Ties"
+        },
+        "summary": {
+          "zh": "新任首席代表黃奕瑞於臺北主持馬來西亞日酒會，指出臺灣已躍升為馬來西亞第四大貿易夥伴，雙方將持續深化教育、清真與電子供應鏈合作。",
+          "en": "President Bong Yik Jui hosted Malaysia Day 2026 in Taipei, noting Taiwan has become Malaysia's 4th-largest trading partner across electronics, halal commerce, and education."
+        },
+        "url": "https://www.kln.gov.my/web/twn_taipei/home/-/asset_publisher/g0Z3/content/malaysia-day-celebration-2026"
+      }
+    ]
+  },
+  "philippines": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1560804445-edc0a0fbbc2e?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "馬尼拉黎剎公園（Rizal Park）莊嚴矗立的菲律賓國父黎剎紀念碑",
+          "en": "José Rizal National Monument Standing in Rizal Park, Manila"
+        },
+        "location": {
+          "zh": "馬尼拉黎剎公園",
+          "en": "Rizal Park, Manila"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1553195029-754fbd369560?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "長灘島（Boracay）清澈漸層的碧藍海域與熱帶群島白沙海岸線",
+          "en": "Turquoise Tropical Waters and White Sand Shoreline of Boracay"
+        },
+        "location": {
+          "zh": "阿克蘭省長灘島",
+          "en": "Boracay Island, Philippines"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1750015818641-566e07d3681b?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "色彩鮮豔、手繪圖騰獨具巧思的菲律賓街頭文化象徵「吉普尼」（Jeepney）",
+          "en": "Colorful Hand-Painted Jeepney, Iconic Symbol of Philippine Street Culture"
+        },
+        "location": {
+          "zh": "菲律賓街頭交通文化",
+          "en": "Manila Street Culture"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1526731955462-f6085f39e742?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "大馬尼拉馬卡蒂（Makati）金融商業區現代摩天樓與都會脈動",
+          "en": "Modern High-Rise Business District Skyline of Metro Manila"
+        },
+        "location": {
+          "zh": "大馬尼拉馬卡蒂",
+          "en": "Makati, Metro Manila"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1764783909173-b6b24b92be0b?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "菲律賓傳統街頭市集中充滿活力與人情味的在地商販與市民日常",
+          "en": "Lively Local Market Vendors and Everyday Life in the Philippines"
+        },
+        "location": {
+          "zh": "菲律賓在地市場",
+          "en": "Local Market, Philippines"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1581513118044-696c147c1a66?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "宿霧聖嬰節（Sinulog Festival）華麗舞衣、鼓樂齊鳴的熱鬧街頭遊行",
+          "en": "Vibrant Street Dance and Costumes at Cebu's Sinulog Festival"
+        },
+        "location": {
+          "zh": "宿霧市聖嬰節",
+          "en": "Sinulog Festival, Cebu"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1695712641569-05eee7b37b6d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "caption": {
+          "zh": "木桌上盛裝的傳統菲律賓風味家常佳餚與豐盛餐桌文化",
+          "en": "Traditional Filipino Savory Dish Plated on a Rustic Wooden Table"
+        },
+        "location": {
+          "zh": "菲律賓餐桌美食",
+          "en": "Filipino Culinary Table"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1668769927267-fa8ab44fea6e?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "菲律賓巴洛克教堂群（Baroque Churches of the Philippines）——見證跨海文化交融的歷史石砌教堂",
+          "en": "Historic Stone Columns of a Spanish-Era Church Representing the UNESCO Baroque Churches"
+        },
+        "location": {
+          "zh": "馬尼拉歷史石砌教堂",
+          "en": "Historic Manila Church"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-08-06",
+        "source": "Focus Taiwan",
+        "title": {
+          "zh": "2026 年共 147 名菲律賓學生獲頒臺灣政府獎學金 創歷年新高紀錄",
+          "en": "Record 147 Filipinos Awarded Taiwan Scholarships in 2026"
+        },
+        "summary": {
+          "zh": "駐菲律賓代表處於馬卡蒂頒發 2026–2027 學年度臺灣獎學金，共計 147 名菲籍學子獲獎創下歷史新高，展現臺菲高教與青年交流蓬勃成長。",
+          "en": "A record 147 Filipino students received Taiwan government scholarships for 2026–2027 out of over 1,000 applicants, underscoring deepening Taiwan–Philippines academic ties."
+        },
+        "url": "https://focustaiwan.tw/society/202608060018"
+      },
+      {
+        "date": "2026-10-11",
+        "source": "Focus Taiwan",
+        "title": {
+          "zh": "菲律賓駐臺機構於內湖啟用全球最大海外菲籍移工服務中心",
+          "en": "Philippines opens largest OFW service center in Taipei, eyes expansion"
+        },
+        "summary": {
+          "zh": "菲律賓移工部與馬尼拉經濟文化辦事處（MECO）於 2026 年 10 月在臺北內湖啟用全球規模最大海外菲工服務中心，提供職訓、福利與社群照護。",
+          "en": "The Philippines inaugurated its largest global Overseas Filipino Worker (OFW) service hub in Taipei's Neihu District in October 2026 to bolster training and welfare services."
+        },
+        "url": "https://focustaiwan.tw/society/202610110008"
+      }
+    ]
+  },
+  "thailand": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1562602833-0f4ab2fc46e3?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "金碧輝煌的曼谷大皇宮（Grand Palace）玉佛寺尖塔與傳統泰式屋簷工藝",
+          "en": "Golden Spires and Ornate Roofs of Bangkok's Grand Palace"
+        },
+        "location": {
+          "zh": "曼谷大皇宮",
+          "en": "Grand Palace, Bangkok"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1708108877522-d48d53edf999?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "泰國翠綠山林與熱帶石灰岩自然保護區壯麗景致",
+          "en": "Lush Tropical Mountains and Limestone Landscapes in Thailand"
+        },
+        "location": {
+          "zh": "泰國熱帶山林",
+          "en": "Northern & Southern Highlands, Thailand"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1763128062815-91867d84367b?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "泰北清邁夜空中萬盞天燈齊飛祈福的「水燈天燈節」（Yi Peng）奇景",
+          "en": "Glowing Sky Lanterns Rising Over Chiang Mai During Yi Peng"
+        },
+        "location": {
+          "zh": "泰北清邁",
+          "en": "Chiang Mai, Thailand"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1795412288095-9152eed01660?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "夕陽餘暉映照下的曼谷現代都會摩天大樓天際線",
+          "en": "Golden Hour Aerial View of Bangkok's Modern Skyscraper Skyline"
+        },
+        "location": {
+          "zh": "曼谷現代都會區",
+          "en": "Bangkok Skyline"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1510382844537-64b45768cacf?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "曼谷街頭市集熱鬧繁忙的在地攤販與市民生活剪影",
+          "en": "Bustling Bangkok Street Market Vendors and Everyday Local Life"
+        },
+        "location": {
+          "zh": "曼谷街頭市集",
+          "en": "Bangkok Street Market"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1775527798469-2714ade488c0?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "caption": {
+          "zh": "入列 UNESCO 無形文化遺產的泰國新年「宋干潑水節」（Songkran）歡慶人潮",
+          "en": "Joyful Crowds Celebrating Songkran, Thailand's UNESCO-Listed Water Festival"
+        },
+        "location": {
+          "zh": "泰國宋干節慶典",
+          "en": "Songkran Festival, Thailand"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1637806930600-37fa8892069d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "caption": {
+          "zh": "色彩誘人、酸辣鮮香的經典泰式料理擺盤呈現",
+          "en": "Traditional Thai Culinary Dish Plated on a Wooden Table"
+        },
+        "location": {
+          "zh": "泰國街頭美食",
+          "en": "Thai Gastronomy"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1768745266768-4484a8bc7609?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "世界文化遺產「大城歷史古城」（Ayutthaya）紅磚佛塔與古都遺跡",
+          "en": "Ancient Brick Stupas and Ruins at the Historic City of Ayutthaya UNESCO Site"
+        },
+        "location": {
+          "zh": "大城府歷史公園",
+          "en": "Ayutthaya Historical Park"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-07-17",
+        "source": "MOFA R.O.C. (Taiwan)",
+        "title": {
+          "zh": "外交部宣布續延長泰國、汶萊及菲律賓國民來臺試辦免簽證措施一年",
+          "en": "MOFA Extends Trial Visa-Free Entry for Thailand, Brunei, and the Philippines Through July 2027"
+        },
+        "summary": {
+          "zh": "外交部宣布自 2026 年 8 月 1 日起至 2027 年 7 月 31 日止，持續延長泰國、汶萊及菲律賓旅客來臺免簽優惠，活絡雙邊觀光與商貿交流。",
+          "en": "Taiwan's MOFA extended its trial visa-free entry program for nationals of Thailand, Brunei, and the Philippines for another year from August 1, 2026 through July 31, 2027."
+        },
+        "url": "https://www.mofa.gov.tw/News_Content.aspx?n=95&s=124422"
+      },
+      {
+        "date": "2026-12-04",
+        "source": "MOFA R.O.C. (Taiwan)",
+        "title": {
+          "zh": "外交部常務次長葛葆萱出席 2026 泰王國國慶酒會 見證臺泰貿易突破 270 億美元",
+          "en": "Vice Foreign Minister Ger Attends 2026 Thailand National Day Reception as Bilateral Trade Tops US$27B"
+        },
+        "summary": {
+          "zh": "葛葆萱次長與泰國貿易經濟辦事處代表文那隆共同出席泰王國國慶酒會，雙方強調在 AI 伺服器與印刷電路板（PCB）赴泰設廠帶動下，臺泰經貿關係持續創高。",
+          "en": "Vice FM Ger Bau-shuan and TTEO Director Narong Boonsatheanwong celebrated booming Taiwan–Thailand ties at the 2026 National Day reception, driven by PCB and AI supply-chain investments."
+        },
+        "url": "https://www.mofa.gov.tw/News_Content.aspx?n=95&s=124846"
+      }
+    ]
+  },
+  "vietnam": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1607087837349-7629766440cd?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "胡志明市林蔭大道盡頭莊嚴典雅的歷史地標「統一宮」（Independence Palace）",
+          "en": "Independence Palace Framed by Tree-Lined Boulevards in Ho Chi Minh City"
+        },
+        "location": {
+          "zh": "胡志明市統一宮",
+          "en": "Independence Palace, Ho Chi Minh City"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1780468125981-02c920493ea7?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "北越沙壩（Sapa）山谷層疊翠綠的高山梯田與雲霧風光",
+          "en": "Emerald Mountain Rice Terraces and Mist in Sapa, Northern Vietnam"
+        },
+        "location": {
+          "zh": "老街省沙壩",
+          "en": "Sapa, Northern Vietnam"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1767257718960-e019e4f2deab?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "會安古鎮經典黃牆木門與高掛街頭的彩色絲綢燈籠街景",
+          "en": "Iconic Mustard-Yellow Heritage Walls and Silk Lanterns in Hoi An"
+        },
+        "location": {
+          "zh": "廣南省會安古鎮",
+          "en": "Hoi An Ancient Town"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1778057522022-46fac1de4f5c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "法式殖民古典風格與現代都會交會的胡志明市市政廳廣場街景",
+          "en": "Ho Chi Minh City Hall and Bustling Urban Plaza"
+        },
+        "location": {
+          "zh": "胡志明市中心",
+          "en": "Ho Chi Minh City"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1765031842240-e1835ca60e59?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "越南街頭傳統早市裡熙來攘往的攤販與市民生活日常",
+          "en": "Everyday Street Market Life and Local Vendors in Vietnam"
+        },
+        "location": {
+          "zh": "越南傳統街市",
+          "en": "Street Market, Vietnam"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1732272985625-9f299e043ae9?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "夜幕低垂時綻放萬千色彩的「會安燈籠節」（Hoi An Lantern Festival）傳統工藝燈海",
+          "en": "Illuminated Colorful Silk Lanterns During the Hoi An Lantern Festival"
+        },
+        "location": {
+          "zh": "會安古鎮夜市",
+          "en": "Hoi An Lantern Festival"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1777828831189-333dd10e5970?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "融合香草、鮮肉與酥脆香氣的越南國民經典美食（河粉與越式法國麵包文化）",
+          "en": "Authentic Vietnamese Culinary Heritage Featuring Aromatic Herbs and Savory Dishes"
+        },
+        "location": {
+          "zh": "越南傳統小吃",
+          "en": "Vietnamese Cuisine"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1758487892397-688ea7102b47?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "caption": {
+          "zh": "世界文化遺產「順化古都建築群」（Huế Imperial City）阮朝皇城宮殿群",
+          "en": "Imperial Citadel and Historic Palace Architecture of Huế UNESCO World Heritage Site"
+        },
+        "location": {
+          "zh": "承天順化省皇城",
+          "en": "Imperial City of Huế"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-07-19",
+        "source": "Focus Taiwan",
+        "title": {
+          "zh": "臺灣醫衛聯盟赴河內舉辦國際癌症照護會議 深化臺越智慧醫療合作",
+          "en": "Taiwan Medical Alliance Expands Vietnam Ties with Cancer Care Conference in Hanoi"
+        },
+        "summary": {
+          "zh": "臺灣多家醫療機構與越南合作夥伴於 2026 年 7 月在河內舉行癌症照護與智慧醫療國際研討會，持續擴大新南向醫療人才培訓與臨床交流。",
+          "en": "Taiwanese medical centers and Vietnamese hospital partners convened a joint cancer care and smart healthcare conference in Hanoi in July 2026 to deepen clinical training and cooperation."
+        },
+        "url": "https://focustaiwan.tw/society/202607190006"
+      },
+      {
+        "date": "2026-09-04",
+        "source": "Taiwan Today / MOFA R.O.C. (Taiwan)",
+        "title": {
+          "zh": "外交部次長葛葆萱出席駐台北越南辦事處第 81 週年國慶酒會",
+          "en": "Vice Foreign Minister Ger Attends Vietnam's 81st National Day Reception in Taipei"
+        },
+        "summary": {
+          "zh": "外交部常務次長葛葆萱應駐台北越南經濟文化辦事處代表潘喬鍾邀請出席越南國慶酒會，肯定臺越在經貿投資、高教留學與新住民連結上的強勁動能。",
+          "en": "Vice FM Ger Bau-shuan joined VECO Taipei Representative Phan Kiều Chung to mark Vietnam's National Day, underscoring thriving bilateral trade, student mobility, and community ties."
+        },
+        "url": "https://taiwantoday.tw/news.php?unit=2&post=206531"
+      }
+    ]
+  },
+  "brunei": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1709808971464-ec04e2775715?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "汶萊白色清真寺與閃耀金頂的伊斯蘭建築地標",
+          "en": "Iconic white Islamic mosque crowned with a gleaming golden dome in Brunei"
+        },
+        "location": {
+          "zh": "斯里巴加灣市（汶萊）",
+          "en": "Bandar Seri Begawan, Brunei"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1772380943533-d2284cb080df?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "婆羅洲茂密熱帶雨林中蜿蜒流淌的靜謐河道",
+          "en": "Calm river winding through lush tropical rainforest trees in Borneo"
+        },
+        "location": {
+          "zh": "婆羅洲熱帶雨林",
+          "en": "Borneo Rainforest"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1709808971485-cdeab8325ea0?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "甘榜阿逸水上村落與行駛於汶萊河上的傳統木船",
+          "en": "Traditional river boat cruising past the stilt houses of Kampong Ayer"
+        },
+        "location": {
+          "zh": "甘榜阿逸（汶萊）",
+          "en": "Kampong Ayer, Brunei"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1777858344918-ee54fb902d23?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "晨霧繚繞下的斯里巴加灣市城市天際線與皇家清真寺建築輪廓",
+          "en": "Golden Morning Haze Over Bandar Seri Begawan's Royal Mosque and Skyline"
+        },
+        "location": {
+          "zh": "汶萊首都城區",
+          "en": "Bandar Seri Begawan"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1783952716768-a4bc69115828?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "東南亞馬來文化圈夜間燈火通明的庶民美食夜市與熱絡人潮",
+          "en": "Illuminated Night Market Stalls and Local Community Gathering in Maritime Southeast Asia"
+        },
+        "location": {
+          "zh": "加東夜市（Gadong）文化意象",
+          "en": "Gadong-Style Night Market"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1590146757941-486a0c8385ec?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "開齋節（Hari Raya）期間伊斯蘭社群齊聚清真寺祈福共慶的莊嚴節慶景象",
+          "en": "Muslim Community Gathering at the Mosque for Hari Raya Festive Prayers"
+        },
+        "location": {
+          "zh": "汶萊開齋節慶典",
+          "en": "Hari Raya Celebration, Brunei"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1696385793103-71f51f6fd3b7?fm=jpg&q=60&w=3000&auto=format&fit=crop",
+        "caption": {
+          "zh": "炭火炙烤的馬來風味沙嗲（Satay）肉串佐傳統花生醬與清真香料",
+          "en": "Grilled Malay Chicken Satay Skewers Served with Traditional Accompaniments"
+        },
+        "location": {
+          "zh": "汶萊清真美食",
+          "en": "Brunei Halal Cuisine"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1768700532319-b590898ae9c0?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "深藏於婆羅洲翠綠原始熱帶雨林中的傳統木造高腳屋建築——呼應烏魯淡布蓉與甘榜阿逸文化生態",
+          "en": "Traditional Borneo Wooden Stilt House Surrounded by Lush Tropical Rainforest"
+        },
+        "location": {
+          "zh": "婆羅洲熱帶雨林高腳屋",
+          "en": "Borneo Rainforest Heritage"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-07-17",
+        "source": "Bureau of Consular Affairs (BOCA), MOFA",
+        "title": {
+          "zh": "領事事務局公告續延長汶萊國民來臺 14 天試辦免簽證入境措施至 2027 年 7 月",
+          "en": "BOCA Extends Trial Visa-Free Entry for Brunei Nationals Through July 2027"
+        },
+        "summary": {
+          "zh": "外交部領事事務局公告自 2026 年 8 月 1 日至 2027 年 7 月 31 日止，持續延長汶萊旅客來臺 14 天免簽證待遇，深化臺汶雙邊觀光與民間互訪。",
+          "en": "Taiwan's Bureau of Consular Affairs extended its 14-day trial visa-free entry program for Bruneian passport holders from August 1, 2026 through July 31, 2027."
+        },
+        "url": "https://www.boca.gov.tw/cp-220-8253-ff790-2.html"
+      },
+      {
+        "date": "2026-11-27",
+        "source": "Taipei Economic and Cultural Office in Brunei Darussalam",
+        "title": {
+          "zh": "駐汶萊代表處出席汶萊特殊教育協會（FITRAH）30 週年慶祝暨社區關懷活動",
+          "en": "TECO in Brunei Attends 30th Anniversary Celebration of Special Education Association FITRAH"
+        },
+        "summary": {
+          "zh": "駐汶萊代表處積極參與汶萊當地公益與教育交流，出席特殊教育協會 30 週年活動並持續推廣臺汶教育獎學金與人道社群合作。",
+          "en": "TECO in Brunei Darussalam participated in FITRAH's 30th anniversary celebration, strengthening Taiwan-Brunei community outreach and educational goodwill."
+        },
+        "url": "https://www.roc-taiwan.org/bn/post/22243.html"
+      }
+    ]
+  }
+}

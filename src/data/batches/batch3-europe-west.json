@@ -1,0 +1,1722 @@
+[
+  {
+    "id": "european-union",
+    "isoCode": "EU",
+    "name": { "zh": "歐洲聯盟", "en": "European Union" },
+    "officialName": { "zh": "歐洲聯盟", "en": "European Union" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#003399", "#FFCC00", "#FFFFFF"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 2003,
+      "establishedDate": "2003-03-10",
+      "missionName": {
+        "zh": "歐洲經貿辦事處",
+        "en": "European Economic and Trade Office (EETO)"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 16 樓 1603 室（國貿大樓）",
+        "en": "Suite 1603, 16F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2757-7211",
+      "website": "https://www.eeas.europa.eu/delegations/taiwan_en",
+      "services": [
+        { "zh": "歐臺經貿貿易與數位政策對話", "en": "EU-Taiwan Trade & Digital Dialogue" },
+        { "zh": "歐洲教育展與伊拉斯莫斯獎學金", "en": "Erasmus+ & Study in Europe" },
+        { "zh": "淨零碳排與離岸風電合作", "en": "Green Deal & Offshore Wind" },
+        { "zh": "歐洲文化節與公共外交", "en": "Europe Day & Cultural Diplomacy" }
+      ]
+    },
+    "tagline": {
+      "zh": "臺灣最大外人直接投資來源方（27 個歐盟成員國整合體），在半導體、綠能轉型與數位法規深度協作。",
+      "en": "Taiwan's #1 source of foreign direct investment—uniting 27 EU member states in green transition, tech, and shared values."
+    },
+    "summary": {
+      "zh": "歐洲經貿辦事處（EETO）由歐盟執委會於 2003 年在臺設立，代表 27 個會員國推進歐臺在半導體、碳邊境調整（CBAM）、人權對話、錯假訊息防制及伊拉斯莫斯高教交流等全方位夥伴關係，歐盟亦長年穩居臺灣最大外資來源。",
+      "en": "Opened by the European Commission in 2003, EETO represents the 27-member European Union in Taiwan—anchoring Europe's role as Taiwan's top cumulative FDI source while deepening digital, climate, and academic ties."
+    },
+    "tags": [
+      { "zh": "臺灣最大外資來源", "en": "Top FDI Source" },
+      { "zh": "綠色新政與數位", "en": "Green Deal & Digital" },
+      { "zh": "27 國單一市場", "en": "27-Nation Single Market" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1709240235273-ad1ebd0b22bf?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "史特拉斯堡歐洲議會大樓廣場前飄揚的歐盟十二星藍旗",
+          "en": "EU Flags Flying Outside the European Parliament in Strasbourg"
+        },
+        "location": { "zh": "史特拉斯堡歐洲議會", "en": "Strasbourg, France" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1713982522771-0bafacffadef?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "伊爾河畔歐洲議會現代玻璃帷幕建築群",
+          "en": "Glass Architecture of the European Parliament Along the River"
+        },
+        "location": { "zh": "歐盟議會河畔", "en": "European Quarter" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1636054354252-24ad442320f0?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "歐盟立法機構圓頂大廳與跨國民主合作象徵",
+          "en": "European Parliament Dome Architecture"
+        },
+        "location": { "zh": "歐洲議會建築", "en": "European Parliament" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "橫跨歐洲大陸 27 個成員國之政治與經濟聯盟，北起極圈芬蘭、南至地中海塞浦路斯",
+          "en": "Supranational union of 27 European member states spanning from the Arctic to the Mediterranean"
+        },
+        "area": { "zh": "4,233,255 平方公里（27 個會員國總面積）", "en": "4,233,255 km² (Combined 27 member states)" },
+        "climate": {
+          "zh": "涵蓋北歐亞寒帶、西歐溫帶海洋性、中歐大陸性與南歐地中海型多元氣候",
+          "en": "Subarctic north, maritime west, continental central, and Mediterranean south"
+        },
+        "capital": { "zh": "布魯塞爾（執委會與理事會主要駐地）／史特拉斯堡（歐洲議會）", "en": "Brussels (de facto HQ) & Strasbourg (Parliament)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 4 億 4,900 萬人", "en": "Approx. 449 Million" },
+        "ethnicGroups": {
+          "zh": "多元融合之歐洲各民族與文化社群（格言：「多元一體 United in Diversity」）",
+          "en": "Diverse European peoples & cultures guided by the motto 'United in Diversity'"
+        },
+        "officialLanguages": {
+          "zh": "24 種平等並列之歐盟官方語言（英語、法語、德語為常用工作語）",
+          "en": "24 official working languages across 27 member states"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 19.4 兆美元（全球三大單一消費市場之一）", "en": "Approx. US$19.4 Trillion (World's largest single market)" },
+        "mainIndustries": {
+          "zh": "先進製造、精密機械、綠能減碳、半導體設備、製藥生技、航太與現代服務業",
+          "en": "Advanced machinery, green tech, semiconductor equipment, pharma, aerospace & services"
+        },
+        "currency": { "zh": "歐元 (EUR，歐元區 20 國使用) 及部分會員國本幣", "en": "Euro (EUR, used by 20 Eurozone states)" },
+        "taiwanTradeHighlight": {
+          "zh": "歐盟長年為臺灣最大外商直接投資（FDI）來源方，在離岸風電與《歐洲晶片法案》供應鏈合作成果豐碩",
+          "en": "Taiwan's #1 cumulative FDI source, leading offshore wind energy investments and EU Chips Act supply-chain dialogue"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "歐洲日（Europe Day，5 月 9 日）與年度「歐洲文化之都」（European Capital of Culture）",
+          "en": "Europe Day (May 9) & Annual European Capitals of Culture"
+        },
+        "cuisine": {
+          "zh": "匯聚歐陸頂級起司、葡萄酒、橄欖油、手工烘焙與各國地理標示保護（PDO/PGI）美食",
+          "en": "World-renowned wines, artisan cheeses, olive oils, pastries & protected regional cuisines"
+        },
+        "worldHeritage": {
+          "zh": "歐盟 27 國境內合計擁有超過 400 處聯合國教科文組織世界遺產",
+          "en": "Over 400 UNESCO World Heritage Sites across the 27 member states"
+        },
+        "funFact": {
+          "zh": "歐盟為歷史上唯一在主權國家並存之下實現跨國單一市場、統一貨幣「歐元」及申根區免邊檢通行的超國家聯盟，更於 2012 年獲頒諾貝爾和平獎",
+          "en": "Awarded the 2012 Nobel Peace Prize for uniting Europe in peace, borderless Schengen travel, and a single currency"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "歐洲經貿辦事處處長", "en": "Head of Office, European Economic and Trade Office" },
+      "name": { "zh": "谷力哲", "en": "Lutz Güllner" },
+      "initials": "LG",
+      "photoUrl": null,
+      "arrivalYear": 2024,
+      "arrivalDetail": {
+        "zh": "2024 年 9 月 1 日就任歐洲經貿辦事處處長",
+        "en": "Assumed office as Head of EETO in Taipei on Sep 1, 2024"
+      },
+      "education": {
+        "zh": "德國柏林自由大學（Freie Universität Berlin）暨法國巴黎政治學院（Sciences Po）政治學與國際關係學位",
+        "en": "Political Science & International Relations (Free University of Berlin & Sciences Po Paris)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2009–2010",
+          "role": {
+            "zh": "擔任歐盟外交與安全政策高級代表（艾希頓）發言人",
+            "en": "Spokesperson for the EU High Representative for Foreign Affairs and Security Policy"
+          }
+        },
+        {
+          "period": "2013–2017",
+          "role": {
+            "zh": "任歐盟執委會貿易總署歐美貿易策略副組長及傳播處長",
+            "en": "Deputy Head of EU–US Trade Strategy & Head of Communication, DG Trade, European Commission"
+          }
+        },
+        {
+          "period": "2017–2024",
+          "role": {
+            "zh": "出任歐盟對外事務部（EEAS）策略傳播與資訊分析處處長，主導反制外國資訊操弄與認知作戰",
+            "en": "Head of Division for Strategic Communications & Information Analysis at EEAS (countering disinformation)"
+          }
+        },
+        {
+          "period": "2024.09–現今",
+          "role": {
+            "zh": "就任歐洲經貿辦事處處長，推動歐臺貿易投資、數位韌性、能源轉型與高教互動",
+            "en": "Head of EETO Taipei, advancing EU–Taiwan trade, digital resilience, green energy & cultural ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "united-kingdom",
+    "isoCode": "GB",
+    "name": { "zh": "英國", "en": "United Kingdom" },
+    "officialName": { "zh": "大不列顛暨北愛爾蘭聯合王國", "en": "United Kingdom of Great Britain and Northern Ireland" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#012169", "#C8102E", "#FFFFFF"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1993,
+      "establishedDate": "1993-10-01",
+      "missionName": {
+        "zh": "英國在台辦事處",
+        "en": "British Office Taipei"
+      },
+      "address": {
+        "zh": "臺北市信義區松高路 9-11 號 26 樓（統一國際大樓）",
+        "en": "26F, No. 9-11, Songgao Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 8758-2088",
+      "website": "https://www.gov.uk/world/organisations/british-office-taipei",
+      "services": [
+        { "zh": "英國公民領務與護照協助", "en": "British Consular Services" },
+        { "zh": "臺英提升貿易夥伴關係 (ETP)", "en": "Enhanced Trade Partnership (ETP)" },
+        { "zh": "離岸風電與淨零創新合作", "en": "Offshore Wind & Net-Zero Tech" },
+        { "zh": "英國教育留學與青年交流", "en": "Chevening, Study UK & Youth Mobility" }
+      ]
+    },
+    "tagline": {
+      "zh": "全球金融科技與離岸風電先驅，與臺灣簽署《提升貿易夥伴關係協議》（ETP）開啟雙邊經貿新章。",
+      "en": "Global finance, offshore wind, and research leader—bound with Taiwan by the landmark Enhanced Trade Partnership (ETP)."
+    },
+    "summary": {
+      "zh": "英國在台辦事處前身為 1993 年設立的英國貿易文化辦事處，2015 年正式更名。臺英於 2023 年簽署創紀錄的《提升貿易夥伴關係協議》（ETP），並在離岸風電開發、化合物半導體、雙語教育及文創戲劇領域成果豐碩。",
+      "en": "Established in 1993 and renamed British Office Taipei in 2015, the mission drives the UK–Taiwan Enhanced Trade Partnership (ETP)—spanning offshore wind engineering, compound semiconductors, fintech, and higher education."
+    },
+    "tags": [
+      { "zh": "臺英 ETP 夥伴協議", "en": "UK-Taiwan ETP" },
+      { "zh": "離岸風電與金融", "en": "Offshore Wind & Fintech" },
+      { "zh": "倫敦蘇格蘭文化", "en": "London & Scotland" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1512734099960-65a682cbfe2b?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "泰晤士河畔西敏橋與英國國會大廈伊莉莎白塔（大笨鐘）",
+          "en": "Big Ben and Westminster Bridge Over the River Thames, London"
+        },
+        "location": { "zh": "英國倫敦西敏區", "en": "Westminster, London" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1547626805-7160e859d86a?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "暮色燈火下的倫敦塔橋（Tower Bridge）經典雙塔與泰晤士河倒影",
+          "en": "Tower Bridge Illuminated at Dusk Over the River Thames, London"
+        },
+        "location": { "zh": "倫敦塔橋", "en": "Tower Bridge, London" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1673816759893-a43486e0a12b?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "蘇格蘭愛丁堡城堡居高臨下俯瞰歷史石造老城天際線",
+          "en": "Edinburgh Castle Overlooking Scotland's Historic Skyline"
+        },
+        "location": { "zh": "蘇格蘭愛丁堡", "en": "Edinburgh, Scotland" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "西歐大不列顛島與愛爾蘭島東北部（含英格蘭、蘇格蘭、威爾斯與北愛爾蘭）",
+          "en": "Island nation off northwestern Europe uniting England, Scotland, Wales, and Northern Ireland"
+        },
+        "area": { "zh": "243,610 平方公里（約臺灣 6.8 倍大）", "en": "243,610 km² (~6.8x size of Taiwan)" },
+        "climate": {
+          "zh": "溫帶海洋性氣候，受北大西洋暖流調節，冬暖夏涼且綠意盎然",
+          "en": "Temperate maritime climate moderated by the Gulf Stream"
+        },
+        "capital": { "zh": "倫敦", "en": "London" }
+      },
+      "demographics": {
+        "population": { "zh": "約 6,850 萬人", "en": "Approx. 68.5 Million" },
+        "ethnicGroups": {
+          "zh": "英格蘭、蘇格蘭、威爾斯與北愛爾蘭住民，並融合大英國協與全球多元移民社群",
+          "en": "English, Scottish, Welsh, Northern Irish & diverse Commonwealth and global communities"
+        },
+        "officialLanguages": {
+          "zh": "英語（並保障威爾斯語與蘇格蘭蓋爾語之地區官方地位）",
+          "en": "English (with regional recognition of Welsh & Scottish Gaelic)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 3.6 兆美元（全球第六大、G7 金融與科研大國）", "en": "Approx. US$3.6 Trillion (G7 Financial & Research Hub)" },
+        "mainIndustries": {
+          "zh": "全球金融服務、離岸風電與淨零科技、製藥生醫、航太、文創設計與高等教育",
+          "en": "Financial services, offshore wind, pharmaceuticals, aerospace, creative industries & higher education"
+        },
+        "currency": { "zh": "英鎊 (GBP)", "en": "British Pound Sterling (GBP)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺英簽署《提升貿易夥伴關係》（ETP）為歐洲首例，聚焦數位貿易、再生能源與投資，且臺灣赴英留學生人數長年名列歐洲第一",
+          "en": "ETP is Taiwan's first structured bilateral trade framework in Europe; the UK is also Taiwan's #1 European destination for university students"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "愛丁堡國際藝穗節（Edinburgh Fringe）、溫布頓網球錦標賽與格拉斯頓伯里音樂節",
+          "en": "Edinburgh Festival Fringe, Wimbledon Championships & Glastonbury Festival"
+        },
+        "cuisine": {
+          "zh": "炸魚薯條（Fish & Chips）、英式下午茶與司康、週日烤肉（Sunday Roast）與蘇格蘭威士忌",
+          "en": "Fish & Chips, Afternoon Tea & Scones, Sunday Roast & Scotch Whisky"
+        },
+        "worldHeritage": {
+          "zh": "倫敦塔、巨石陣（Stonehenge）、愛丁堡新舊城與邱園皇家植物園等 35 處遺產",
+          "en": "35 UNESCO Sites including Tower of London, Stonehenge, Edinburgh Old Town & Kew Gardens"
+        },
+        "funFact": {
+          "zh": "倫敦擁有全球歷史最悠久的地鐵系統（1863 年通車）；英國更孕育出牛津、劍橋大學，以及莎士比亞、披頭四與哈利波特等跨世代文化經典",
+          "en": "Home to the world's oldest metro (1863), Oxford and Cambridge, Shakespeare, The Beatles, and Harry Potter"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "英國在台辦事處代表", "en": "Representative, British Office Taipei" },
+      "name": { "zh": "包瓊郁", "en": "Ruth Bradley-Jones MBE" },
+      "initials": "RB",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 2 月就任英國在台辦事處代表（2023 年獲頒大英帝國員佐勳章 MBE）",
+        "en": "Assumed office as Representative in Feb 2025 (Awarded MBE in 2023)"
+      },
+      "education": {
+        "zh": "牛津大學哲學政治與經濟（PPE）學士（2002）、劍橋大學社會創新碩士（2018）",
+        "en": "B.A. in Philosophy, Politics & Economics (Univ. of Oxford); Master's in Social Innovation (Univ. of Cambridge)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2007–2011 / 2021–2022",
+          "role": {
+            "zh": "兩度派駐英國駐緬甸大使館，先後擔任政治官及副館長",
+            "en": "Served twice at the British Embassy in Myanmar as Political Officer and Deputy Head of Mission"
+          }
+        },
+        {
+          "period": "多邊與外派",
+          "role": {
+            "zh": "歷任駐衣索比亞移徙組長兼駐吉布地代表、英國駐歐盟代表團及伊朗核談判策略團隊",
+            "en": "Served in Ethiopia (Representative to Djibouti), UK Representation to the EU & Iran nuclear talks team"
+          }
+        },
+        {
+          "period": "2022–2024",
+          "role": {
+            "zh": "擔任英國外交發展部（FCDO）東北亞暨太平洋司副司長（主責朝鮮半島與日本政策）並獲頒 MBE 勳章",
+            "en": "Deputy Head of North East Asia & Pacific Dept. at FCDO; awarded MBE for diversity & inclusion"
+          }
+        },
+        {
+          "period": "2025.02–現今",
+          "role": {
+            "zh": "就任英國在台辦事處代表，推展臺英 ETP 經貿、淨零綠能、晶片研發及雙語教育合作",
+            "en": "Representative of British Office Taipei, advancing UK-Taiwan ETP, net-zero, tech & education links"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "germany",
+    "isoCode": "DE",
+    "name": { "zh": "德國", "en": "Germany" },
+    "officialName": { "zh": "德意志聯邦共和國", "en": "Federal Republic of Germany" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#121212", "#DD0000", "#FFCE00"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 2000,
+      "establishedDate": "2000-02-01",
+      "missionName": {
+        "zh": "德國在台協會",
+        "en": "German Institute Taipei"
+      },
+      "address": {
+        "zh": "臺北市信義區信義路五段 7 號 33 樓（台北 101 大樓）",
+        "en": "33F, No. 7, Sec. 5, Xinyi Rd., Xinyi Dist., Taipei (Taipei 101)"
+      },
+      "phone": "(02) 8722-2800",
+      "website": "https://taipei.diplo.de/tw-zh-tw",
+      "services": [
+        { "zh": "赴德申根簽證與領務", "en": "Schengen Visas & Consular Affairs" },
+        { "zh": "臺德半導體與工業 4.0 合作", "en": "Semiconductors & Industry 4.0" },
+        { "zh": "德累斯頓設廠與司法互助", "en": "ESMC Dresden & Legal Cooperation" },
+        { "zh": "DAAD 學術交流與打工度假", "en": "DAAD Scholarships & Youth Mobility" }
+      ]
+    },
+    "tagline": {
+      "zh": "歐洲最大經濟體與「工業 4.0」發源地，與臺灣在德累斯頓晶圓廠、精密機械及司法互助全面升溫。",
+      "en": "Europe's largest economy and Industry 4.0 pioneer—partnering with Taiwan on Dresden's ESMC semiconductor fab and precision tech."
+    },
+    "summary": {
+      "zh": "德國在台協會設於台北 101 大樓，統籌德臺外交、領務、文化與科技交流。德國為臺灣在歐洲最大貿易夥伴，隨台積電合資赴德累斯頓（ESMC）興建晶圓廠，雙方在半導體供應鏈、再生能源與人才培育合作更臻緊密。",
+      "en": "Headquartered in Taipei 101 since 2000, the German Institute Taipei anchors Taiwan's largest European trading relationship—highlighted by ESMC's Dresden semiconductor fab, mechanical engineering, clean energy, and DAAD academic exchange."
+    },
+    "tags": [
+      { "zh": "歐洲最大貿易夥伴", "en": "Top EU Trade Partner" },
+      { "zh": "德累斯頓晶圓廠", "en": "ESMC Dresden Fab" },
+      { "zh": "工業 4.0 與哲學", "en": "Industry 4.0" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1776114780996-faa97fc1730d?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "柏林布蘭登堡門（Brandenburg Gate）新古典主義歷史凱旋門",
+          "en": "Brandenburg Gate Standing at the Heart of Berlin"
+        },
+        "location": { "zh": "德國柏林", "en": "Berlin, Germany" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1485465053475-dd55ed3894b9?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "巴伐利亞阿爾卑斯山巒間如童話般的新天鵝堡",
+          "en": "Neuschwanstein Castle Nestled in the Bavarian Alps"
+        },
+        "location": { "zh": "巴伐利亞新天鵝堡", "en": "Bavaria, Germany" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1489910339994-ce69e94e4856?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "萊茵河畔的世界遺產科隆大教堂雙尖塔哥德建築奇觀",
+          "en": "Gothic Twin Spires of Cologne Cathedral on the Rhine"
+        },
+        "location": { "zh": "北萊茵科隆", "en": "Cologne, Germany" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "中歐心臟地帶，與九個鄰國接壤（歐盟鄰國最多），北臨北海與波羅的海、南倚阿爾卑斯山",
+          "en": "Central Europe bordering nine neighbors, stretching from the North/Baltic Seas to the Alps"
+        },
+        "area": { "zh": "357,592 平方公里（約臺灣 10 倍大）", "en": "357,592 km² (~10x size of Taiwan)" },
+        "climate": {
+          "zh": "溫帶海洋性與大陸性過渡氣候，四季分明且森林覆蓋全國三分之一面積",
+          "en": "Temperate seasonal climate with one-third of the country covered by forests"
+        },
+        "capital": { "zh": "柏林", "en": "Berlin" }
+      },
+      "demographics": {
+        "population": { "zh": "約 8,470 萬人（歐盟人口最多國家）", "en": "Approx. 84.7 Million (Most populous EU nation)" },
+        "ethnicGroups": {
+          "zh": "德意志民族為主體，並融合來自土耳其、歐盟各國及亞洲的廣大移民社群",
+          "en": "German majority alongside large Turkish, European, and Asian international communities"
+        },
+        "officialLanguages": {
+          "zh": "德語（歐盟母語使用人數最多之語言）",
+          "en": "German (most widely spoken native language in the EU)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 4.7 兆美元（歐洲第一大、全球第三大經濟體）", "en": "Approx. US$4.7 Trillion (World's 3rd largest economy)" },
+        "mainIndustries": {
+          "zh": "汽車製造、精密工業機械、化工醫藥、光學儀器（蔡司）、再生能源與隱形冠軍中小企業",
+          "en": "Automotive, precision engineering, chemicals/pharma, optics (ZEISS), renewables & 'Mittelstand' champions"
+        },
+        "currency": { "zh": "歐元 (EUR)", "en": "Euro (EUR)" },
+        "taiwanTradeHighlight": {
+          "zh": "德國長期為臺灣在歐洲最大貿易夥伴，台積電攜手博世、英飛凌、恩智浦於薩克森邦德累斯頓合資設立 ESMC 晶圓廠（總投資逾百億歐元）",
+          "en": "Taiwan's #1 European trading partner; TSMC, Bosch, Infineon & NXP are jointly building the landmark ESMC fab in Dresden"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "慕尼黑啤酒節（Oktoberfest）、柏林國際影展（Berlinale）與冬日聖誕市集文化",
+          "en": "Munich Oktoberfest, Berlin International Film Festival & Traditional Christmas Markets"
+        },
+        "cuisine": {
+          "zh": "千餘種德國香腸（Bratwurst）、豬腳酸菜、扭結麵包（Brezel）與精釀啤酒（《啤酒純淨法》）",
+          "en": "Bratwurst sausages, pork knuckle & sauerkraut, Brezel pretzels, and Reinheitsgebot craft beers"
+        },
+        "worldHeritage": {
+          "zh": "科隆大教堂、魏瑪包浩斯建築、柏林博物館島與亞琛大教堂等 54 處世界遺產",
+          "en": "54 UNESCO Sites including Cologne Cathedral, Bauhaus Sites, Museum Island & Aachen"
+        },
+        "funFact": {
+          "zh": "德國擁有超過 20,000 座古堡與 300 餘種正式註冊麵包；更是古典音樂巨擘巴哈、貝多芬與思想家康德、愛因斯坦的誕生之地",
+          "en": "Home to over 20,000 castles, 300+ varieties of artisanal bread, and icons like Bach, Beethoven, Kant, and Einstein"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "德國在台協會處長", "en": "Director General, German Institute Taipei" },
+      "name": { "zh": "狄嘉信", "en": "Karsten Tietz" },
+      "initials": "KT",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karsten_Tietz_Foto.jpg?width=500",
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 8 月就任德國在台協會處長（兼具國際經貿法與外交資歷）",
+        "en": "Assumed office as Director General in Taipei in Aug 2025"
+      },
+      "education": {
+        "zh": "德國漢堡大學法學（兩次國家司法考試）、美國杜克大學法學院法學碩士（LL.M.）",
+        "en": "Law State Examinations (Univ. of Hamburg); LL.M. (Duke University School of Law, USA)"
+      },
+      "careerTimeline": [
+        {
+          "period": "1995–2000",
+          "role": {
+            "zh": "曾任漢堡邦議會最年輕議員及安聯集團（Allianz）董事會助理，2000 年加入德國外交部",
+            "en": "Youngest member of Hamburg State Parliament; Executive Assistant at Allianz AG; joined German MFA (2000)"
+          }
+        },
+        {
+          "period": "2002–2018",
+          "role": {
+            "zh": "歷任駐曼谷大使館領務組長、駐舊金山新聞文化組長及德國駐香港副總領事",
+            "en": "Served in Bangkok, San Francisco (Cultural/Press Head) and as Deputy Consul General in Hong Kong"
+          }
+        },
+        {
+          "period": "2018–2025",
+          "role": {
+            "zh": "出任德國外交部國際民商經貿稅法處處長及聯邦外交部職工委員會主席",
+            "en": "Head of International Economic, Trade & Tax Law Division and Chairman of the MFA Staff Council"
+          }
+        },
+        {
+          "period": "2025.08–現今",
+          "role": {
+            "zh": "就任德國在台協會處長，推進臺德半導體投資、法律合作與氣候教育對話",
+            "en": "Director General of German Institute Taipei, advancing semiconductor investments & bilateral ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "netherlands",
+    "isoCode": "NL",
+    "name": { "zh": "荷蘭", "en": "Netherlands" },
+    "officialName": { "zh": "荷蘭王國", "en": "Kingdom of the Netherlands" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#AE1C28", "#FFFFFF", "#21468B"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1981,
+      "establishedDate": "1981-01-01",
+      "missionName": {
+        "zh": "荷蘭在台辦事處",
+        "en": "Netherlands Office Taipei (NLOT)"
+      },
+      "address": {
+        "zh": "臺北市信義區松高路 1 號 13 樓之 2（遠雄金融中心）",
+        "en": "13F-2, No. 1, Songgao Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 8758-7200",
+      "website": "https://www.nlot.org.tw/",
+      "services": [
+        { "zh": "荷臺半導體微影設備生態交流", "en": "Semiconductor Lithography & Tech" },
+        { "zh": "海事工程離岸風電與循環經濟", "en": "Offshore Wind & Circular Economy" },
+        { "zh": "智慧溫室農業與鬱金香合作", "en": "Agri-Tech & Horticulture" },
+        { "zh": "領務簽證與駐臺荷僑服務", "en": "Consular & Dutch Community Care" }
+      ]
+    },
+    "tagline": {
+      "zh": "全球極紫外光（EUV）微影機與智慧農業霸主，與臺灣共同構築不可替代的半導體命運共同體。",
+      "en": "Global titan of EUV semiconductor lithography and agri-tech—forming an indispensable tech partnership with Taiwan."
+    },
+    "summary": {
+      "zh": "荷蘭在台辦事處自 1981 年成立並於 2020 年正式正名。荷蘭是臺灣對歐投資與歐洲對臺投資最活躍的核心夥伴之一——擁有艾司摩爾（ASML）、飛利浦與海事工程巨擘，與臺灣晶圓產業和離岸風電緊密相依。",
+      "en": "Operating since 1981 and renamed Netherlands Office Taipei in 2020, the mission oversees one of Taiwan's most vital tech partnerships—linking Dutch giants like ASML and NXP with Taiwan's fabs, offshore wind farms, and smart greenhouses."
+    },
+    "tags": [
+      { "zh": "ASML 光刻機重鎮", "en": "ASML & Chips" },
+      { "zh": "智慧農業與風車", "en": "Agri-Tech & Wind" },
+      { "zh": "四百年歷史淵源", "en": "400-Yr Shared History" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "阿姆斯特丹約旦區運河兩岸經典山牆屋與自行車橋樑",
+          "en": "Historic Canal Houses and Bridges in Jordaan, Amsterdam"
+        },
+        "location": { "zh": "阿姆斯特丹運河", "en": "Amsterdam, Netherlands" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1767727655243-26187d57b437?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "贊斯堡（Zaanse Schans）傳統荷蘭風車村落與運河水岸",
+          "en": "Traditional Dutch Windmills and Canal at Zaanse Schans"
+        },
+        "location": { "zh": "北荷蘭省贊斯堡", "en": "Zaanse Schans, Netherlands" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1745874336605-16a877ebea19?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "春季綻放的荷蘭七彩鬱金香花海與傳統木造風車",
+          "en": "Vibrant Tulip Fields Before a Traditional Dutch Windmill"
+        },
+        "location": { "zh": "荷蘭鬱金香花田", "en": "Dutch Flower Fields" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "西歐萊茵河、馬斯河三角洲低地，西與北臨北海、東接德國、南鄰比利時",
+          "en": "Low-lying North Sea coastal delta in Western Europe bordered by Germany and Belgium"
+        },
+        "area": { "zh": "41,850 平方公里（國土約四分之一位於海平面以下，以填海造陸與治水工程舉世聞名）", "en": "41,850 km² (~26% below sea level, famed for land reclamation)" },
+        "climate": {
+          "zh": "溫帶海洋性氣候，冬季溫和、夏季涼爽、常年海風吹拂",
+          "en": "Mild temperate maritime climate with breezy coastal weather"
+        },
+        "capital": { "zh": "阿姆斯特丹（中央政府與王室駐地為海牙 The Hague）", "en": "Amsterdam (Seat of government: The Hague)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 1,800 萬人（世界平均身高最高的國家之一）", "en": "Approx. 18.0 Million (Tallest average height globally)" },
+        "ethnicGroups": {
+          "zh": "荷蘭人為主體（約 75%），融合歐洲、印尼、蘇利南與全球跨國商務社群",
+          "en": "Dutch majority (~75%) alongside Indonesian, Surinamese, European & international communities"
+        },
+        "officialLanguages": {
+          "zh": "荷蘭語（英語普及率逾 90%，位居非英語國家世界前茅）",
+          "en": "Dutch (with >90% English fluency nationwide)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 1.2 兆美元（歐元區第五大經濟體、鹿特丹為歐洲第一大港）", "en": "Approx. US$1.2 Trillion (Home to Port of Rotterdam)" },
+        "mainIndustries": {
+          "zh": "半導體微影設備（ASML 全球獨佔 EUV 市場）、智慧溫室農業（世界第二大農產出口國）、海事風電工程與物流",
+          "en": "EUV semiconductor lithography (ASML), precision greenhouse agri-tech (#2 global agri-exporter), maritime & logistics"
+        },
+        "currency": { "zh": "歐元 (EUR)", "en": "Euro (EUR)" },
+        "taiwanTradeHighlight": {
+          "zh": "荷蘭長年名列臺灣前三大外資來源國；台積電與荷商 ASML 的極紫外光微影設備合作攸關全球先進製程，雙方在離岸風電海事工程亦高度協作",
+          "en": "Top source of FDI in Taiwan; ASML–TSMC collaboration drives global cutting-edge chips alongside Dutch offshore wind engineering"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "國王節（Koningsdag，4 月 27 日全民穿橘色服飾慶祝）與庫肯霍夫鬱金香花季",
+          "en": "King's Day (Apr 27 orange street festival) & Keukenhof Tulip Season"
+        },
+        "cuisine": {
+          "zh": "焦糖煎餅（Stroopwafel）、高達起司（Gouda）、荷式小鬆餅（Poffertjes）與生醃鯡魚",
+          "en": "Stroopwafel caramel waffles, Gouda & Edam cheeses, Poffertjes & fresh herring"
+        },
+        "worldHeritage": {
+          "zh": "阿姆斯特丹運河區、小孩堤防風車群、艾辛加天文館與瓦登海等 13 處遺產",
+          "en": "13 UNESCO Sites including Amsterdam Canals, Kinderdijk Windmills & Wadden Sea"
+        },
+        "funFact": {
+          "zh": "全國自行車數量超過人口總數；17 世紀荷蘭東印度公司（VOC）曾於臺南建立熱蘭遮城（安平古堡），2024 年適逢臺南 400 年歷史交會",
+          "en": "Bicycles outnumber residents in the Netherlands; 17th-century Dutch East India Co. history connects directly to Tainan's Anping Fort (400th anniversary in 2024)"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "荷蘭在台辦事處代表", "en": "Representative, Netherlands Office Taipei" },
+      "name": { "zh": "浦樂施", "en": "Bas Pulles (Bastiaan C. M. Pulles)" },
+      "initials": "BP",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 8 月就任荷蘭在台辦事處代表（兼具外資投資署長、能源轉型署長與駐北京副大使資歷）",
+        "en": "Assumed office as Representative in Aug 2025 (former Deputy Ambassador in Beijing & NFIA Commissioner)"
+      },
+      "education": {
+        "zh": "荷蘭奈耶諾德商業大學（Nyenrode Business University）企業管理學士（1986）",
+        "en": "Bachelor of Business Administration (BBA), Nyenrode Business University, Netherlands"
+      },
+      "careerTimeline": [
+        {
+          "period": "2005–2017",
+          "role": {
+            "zh": "擔任荷蘭經濟部外商投資署（NFIA）署長、出口推廣署署長及企業署（RVO）國際事務長",
+            "en": "Commissioner of Netherlands Foreign Investment Agency (NFIA) & International Director at RVO"
+          }
+        },
+        {
+          "period": "2017–2021",
+          "role": {
+            "zh": "出任荷蘭駐北京大使館副大使（公使），熟悉東亞經貿投資與外交事務",
+            "en": "Deputy Ambassador of the Netherlands to China in Beijing"
+          }
+        },
+        {
+          "period": "2022–2025",
+          "role": {
+            "zh": "出任荷蘭氣候政策暨綠色成長部能源轉型司司長暨萊茵三角洲氫能走廊計畫主任",
+            "en": "Director of Energy Transition & Delta Rhine Corridor, Ministry of Climate Policy & Green Growth"
+          }
+        },
+        {
+          "period": "2025.08–現今",
+          "role": {
+            "zh": "就任荷蘭在台辦事處代表，推動臺荷半導體、綠能氫能、循環經濟與智慧農業合作",
+            "en": "Representative of NLOT Taipei, advancing semiconductors, green energy, circular economy & agri-tech"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "belgium",
+    "isoCode": "BE",
+    "name": { "zh": "比利時", "en": "Belgium" },
+    "officialName": { "zh": "比利時王國", "en": "Kingdom of Belgium" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#121212", "#FDDA24", "#EF3340"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1979,
+      "establishedDate": "1979-01-01",
+      "missionName": {
+        "zh": "比利時台北辦事處",
+        "en": "Belgian Office, Taipei"
+      },
+      "address": {
+        "zh": "臺北市松山區民生東路三段 131 號 6 樓 601 室",
+        "en": "Suite 601, 6F, No. 131, Sec. 3, Minsheng E. Rd., Songshan Dist., Taipei"
+      },
+      "phone": "(02) 2715-1215",
+      "website": "https://taipei.diplomatie.belgium.be/",
+      "services": [
+        { "zh": "赴比簽證與領事服務", "en": "Visas & Consular Affairs" },
+        { "zh": "臺比半導體研發 (imec) 合作", "en": "Semiconductor R&D (imec) Ties" },
+        { "zh": "生技製藥與離岸風電媒合", "en": "Biotech & Offshore Wind Trade" },
+        { "zh": "法蘭德斯與瓦隆文化交流", "en": "Flanders & Wallonia Cultural Links" }
+      ]
+    },
+    "tagline": {
+      "zh": "「歐洲之心」與歐盟總部所在國，擁有世界頂尖微電子研究中心 imec，與臺灣晶片研發合作極為深厚。",
+      "en": "Heart of Europe hosting EU HQ and imec nanoelectronics—deeply intertwined with Taiwan's semiconductor R&D."
+    },
+    "summary": {
+      "zh": "比利時台北辦事處成立於 1979 年，代表比利時三大區域推動對臺外交與經貿科技互動。比利時魯汶大學及世界頂尖微電子研發機構 imec 長期與臺積電、工研院維持戰略夥伴關係，且比商在臺灣離岸風電海事工程貢獻卓著。",
+      "en": "Founded in 1979, the Belgian Office, Taipei bridges Flanders, Wallonia, and Brussels with Taiwan—anchoring decades of nanoelectronics R&D between imec in Leuven and TSMC/ITRI, offshore wind marine engineering, and biotech innovation."
+    },
+    "tags": [
+      { "zh": "微電子中心 imec", "en": "imec Chip R&D" },
+      { "zh": "離岸風電海事", "en": "Offshore Wind" },
+      { "zh": "巧克力與精釀啤酒", "en": "Chocolate & Beer" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1659640861384-babf42d3cbe4?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "「北方威尼斯」布魯日古城運河與中世紀磚石建築倒影",
+          "en": "Medieval Canals and Historic Guildhalls of Bruges"
+        },
+        "location": { "zh": "西法蘭德斯布魯日", "en": "Bruges, Belgium" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1668428202528-bf3d5ed88560?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "世界遺產布魯塞爾大廣場（Grand Place）金碧輝煌的巴洛克行會建築",
+          "en": "Grand Place Historic Guildhalls in Central Brussels"
+        },
+        "location": { "zh": "布魯塞爾大廣場", "en": "Grand Place, Brussels" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1566989899614-42e684f3c4d7?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "布魯塞爾原子球塔（Atomium）——1958 年萬國博覽會經典現代主義地標",
+          "en": "Iconic Atomium Monument in Brussels"
+        },
+        "location": { "zh": "布魯塞爾原子球塔", "en": "Atomium, Brussels" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "西歐十字路口，西臨北海、北接荷蘭、東鄰德國與盧森堡、南接法國",
+          "en": "Crossroads of Western Europe bordered by the North Sea, Netherlands, Germany, Luxembourg, and France"
+        },
+        "area": { "zh": "30,689 平方公里（略小於臺灣）", "en": "30,689 km² (Slightly smaller than Taiwan)" },
+        "climate": {
+          "zh": "溫帶海洋性氣候，冬季溫和、夏季舒爽、四季降水均勻",
+          "en": "Temperate maritime climate with mild winters and cool summers"
+        },
+        "capital": { "zh": "布魯塞爾（兼為歐盟與北約總部所在地）", "en": "Brussels (Seat of EU & NATO)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 1,180 萬人", "en": "Approx. 11.8 Million" },
+        "ethnicGroups": {
+          "zh": "北部荷語區法蘭德斯人（約 58%）、南部法語區瓦隆人（約 32%）及布魯塞爾雙語與德語社群",
+          "en": "Flemish (Dutch-speaking ~58%), Walloon (French-speaking ~32%), German-speaking & Brussels communities"
+        },
+        "officialLanguages": {
+          "zh": "荷蘭語、法語與德語（三種聯邦官方語言）",
+          "en": "Dutch, French & German (three official languages)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 6,600 億美元（貿易依存度極高之歐元區工業國）", "en": "Approx. US$660 Billion" },
+        "mainIndustries": {
+          "zh": "奈米電子研發（imec）、製藥疫苗（Janssen / GSK）、安特衛普鑽石貿易、離岸風電海事工程與化學",
+          "en": "Nanoelectronics R&D (imec), vaccines & pharma, Antwerp diamond hub, offshore wind & chemicals"
+        },
+        "currency": { "zh": "歐元 (EUR)", "en": "Euro (EUR)" },
+        "taiwanTradeHighlight": {
+          "zh": "比利時魯汶微電子研究中心 imec 與台積電及臺灣半導體學研界合作數十年；比商楊德諾（Jan De Nul）亦是臺灣離岸風場重要海事工程夥伴",
+          "en": "imec in Leuven partners closely with TSMC & Taiwan universities on sub-2nm R&D; Belgian marine firms help build Taiwan's offshore wind farms"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "明日世界電子音樂節（Tomorrowland）、布魯塞爾鮮花地毯節與班什嘉年華",
+          "en": "Tomorrowland Music Festival, Brussels Flower Carpet & Carnival of Binche"
+        },
+        "cuisine": {
+          "zh": "比利時手工夾心巧克力（Pralines）、布魯塞爾與列日鬆餅（Waffles）、淡菜配炸薯條與修道院啤酒",
+          "en": "Belgian Pralines chocolate, Brussels & Liège waffles, Moules-Frites & Trappist abbey beers"
+        },
+        "worldHeritage": {
+          "zh": "布魯塞爾大廣場、布魯日歷史中心、法蘭德斯貝居安會院與比利時啤酒文化（UNESCO 無形遺產）",
+          "en": "16 UNESCO Sites (Grand Place, Bruges) plus Belgian Beer Culture (UNESCO Intangible Heritage)"
+        },
+        "funFact": {
+          "zh": "比利時是炸薯條（French Fries 實源自比利時！）、薩克斯風樂器，以及《藍色小精靈》與《丁丁歷險記》漫畫的誕生之地",
+          "en": "Birthplace of Belgian fries, the saxophone, The Smurfs, and The Adventures of Tintin"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "比利時台北辦事處處長", "en": "Director, Belgian Office, Taipei" },
+      "name": { "zh": "馬徹", "en": "Matthieu Baudouin A. Branders" },
+      "initials": "MB",
+      "photoUrl": null,
+      "arrivalYear": 2023,
+      "arrivalDetail": {
+        "zh": "2023 年夏季就任比利時台北辦事處處長",
+        "en": "Assumed office as Director of Belgian Office, Taipei in Summer 2023"
+      },
+      "education": {
+        "zh": "比利時法語魯汶大學（UCLouvain）法學專業背景（入部前曾任執業律師）",
+        "en": "Law background, Université catholique de Louvain (UCLouvain), Belgium (former attorney)"
+      },
+      "careerTimeline": [
+        {
+          "period": "早年法務",
+          "role": {
+            "zh": "曾任執業律師，於沙烏地阿拉伯、馬來西亞及印尼執行跨國商務法律專案",
+            "en": "Practiced as an attorney handling international legal assignments in Saudi Arabia, Malaysia & Indonesia"
+          }
+        },
+        {
+          "period": "亞太與南美",
+          "role": {
+            "zh": "加入比利時聯邦外交外貿部，先後派駐新加坡與巴西外交館處",
+            "en": "Joined Belgian FPS Foreign Affairs; served in diplomatic postings in Singapore and Brazil"
+          }
+        },
+        {
+          "period": "駐日歷練",
+          "role": {
+            "zh": "擔任比利時駐日本東京大使館一等秘書，深耕東亞科技與經貿事務",
+            "en": "First Secretary at the Embassy of Belgium in Tokyo, Japan"
+          }
+        },
+        {
+          "period": "2023–現今",
+          "role": {
+            "zh": "就任比利時台北辦事處處長，積極推動臺比半導體研發、再生能源及循環經濟合作",
+            "en": "Director of Belgian Office, Taipei, championing semiconductor R&D, green energy & circular economy"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "italy",
+    "isoCode": "IT",
+    "name": { "zh": "義大利", "en": "Italy" },
+    "officialName": { "zh": "義大利共和國", "en": "Italian Republic" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#009246", "#FFFFFF", "#CE2B37"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1989,
+      "establishedDate": "1989-09-01",
+      "missionName": {
+        "zh": "義大利經濟貿易文化推廣辦事處",
+        "en": "Italian Economic, Trade and Cultural Promotion Office (IETCPO)"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 18 樓 1808–09 室（國貿大樓）",
+        "en": "Suite 1808–09, 18F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2345-0320",
+      "website": "https://taipei.esteri.it/",
+      "services": [
+        { "zh": "赴義簽證與領務驗證", "en": "Visas & Consular Services" },
+        { "zh": "義臺精密機械時尚與精品貿易", "en": "Machinery, Design & Luxury Trade" },
+        { "zh": "半導體矽晶圓與航太合作", "en": "Semiconductors & Aerospace" },
+        { "zh": "文藝復興藝術展覽與義語推廣", "en": "Arts, Music & Cultural Heritage" }
+      ]
+    },
+    "tagline": {
+      "zh": "擁有全球最多世界遺產的文藝復興搖籃，亦是歐洲工業設計、精密機械與航太強國。",
+      "en": "World leader in UNESCO heritage and Renaissance culture—paired with precision machinery, design, and semiconductor ties with Taiwan."
+    },
+    "summary": {
+      "zh": "義大利經濟貿易文化推廣辦事處（IETCPO）源於 1989 年設立之對臺機構，現與臺灣密切開展精密工具機、矽晶圓製造（如環球晶圓投資義國）、精品時尚、美食文化與米蘭／羅馬直航交流。",
+      "en": "Tracing its Taipei presence to 1989, IETCPO promotes dynamic Italy–Taiwan cooperation spanning machine tools, GlobalWafers' Italian silicon wafer investments, Milan design, gastronomy, and direct air links."
+    },
+    "tags": [
+      { "zh": "世界遺產全球第一", "en": "#1 UNESCO Sites" },
+      { "zh": "精密機械與設計", "en": "Design & Machinery" },
+      { "zh": "美食與歌劇故鄉", "en": "Cuisine & Opera" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "羅馬千年古蹟競技場（Colosseum）夕照與歷史拱門",
+          "en": "The Ancient Roman Colosseum at Golden Hour"
+        },
+        "location": { "zh": "義大利羅馬", "en": "Rome, Italy" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "水都威尼斯大運河與繽紛宮殿拱橋倒影",
+          "en": "Grand Canal and Historic Palazzi in Venice"
+        },
+        "location": { "zh": "威尼斯大運河", "en": "Venice, Italy" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "利古里亞海岸五漁村馬納羅拉（Manarola）懸崖彩色漁村",
+          "en": "Cliffside Village of Manarola in Cinque Terre"
+        },
+        "location": { "zh": "五漁村馬納羅拉", "en": "Cinque Terre, Italy" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "南歐伸入地中海中心的靴形半島，北倚阿爾卑斯山脈，另轄西西里與薩丁尼亞兩大島",
+          "en": "Boot-shaped Mediterranean peninsula bordered by the Alps, including Sicily and Sardinia"
+        },
+        "area": { "zh": "302,073 平方公里（約臺灣 8.4 倍大）", "en": "302,073 km² (~8.4x size of Taiwan)" },
+        "climate": {
+          "zh": "經典地中海型氣候（陽光充沛乾燥夏季與溫和冬季），北部波河平原與阿爾卑斯山區冬季多雪",
+          "en": "Sunny Mediterranean climate across coasts and islands with snowy northern Alps"
+        },
+        "capital": { "zh": "羅馬（金融與時尚設計首都為米蘭）", "en": "Rome (Fashion & finance hub: Milan)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 5,890 萬人", "en": "Approx. 58.9 Million" },
+        "ethnicGroups": {
+          "zh": "義大利人為主體，融合北方拉丁—日耳曼與地中海多元文化，境內亦有龐大亞裔與華裔社群",
+          "en": "Predominantly Italian with rich regional identities and vibrant international communities"
+        },
+        "officialLanguages": {
+          "zh": "義大利語（並具數十種歷史悠久之地方方言）",
+          "en": "Italian"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 2.38 兆美元（歐盟第三大經濟體、G7 成員）", "en": "Approx. US$2.38 Trillion (G7 & EU's 3rd economy)" },
+        "mainIndustries": {
+          "zh": "精密工業機械與包裝設備、奢華精品時尚、汽車航太、食品葡萄酒與文化觀光",
+          "en": "Precision machinery, luxury fashion & automotive, aerospace, fine food/wine & tourism"
+        },
+        "currency": { "zh": "歐元 (EUR)", "en": "Euro (EUR)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣環球晶圓於義國投資矽晶圓先進產線並獲義國與歐盟支持；雙邊在工具機自動化、精品設計與直飛航線交流極盛",
+          "en": "GlobalWafers' major silicon wafer expansion in Italy highlights deep tech ties alongside machine tools, design & direct flights"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "威尼斯面具嘉年華（Carnevale di Venezia）、威尼斯雙年展與影展、米蘭設計週",
+          "en": "Venice Carnival, Venice Biennale & Film Festival, and Milan Design Week"
+        },
+        "cuisine": {
+          "zh": "拿坡里披薩製作技藝（UNESCO 遺產）、義大利麵、提拉米蘇、義式冰淇淋（Gelato）與義式濃縮咖啡",
+          "en": "Neapolitan Pizza (UNESCO Heritage), regional pasta, Tiramisu, Gelato & Espresso culture"
+        },
+        "worldHeritage": {
+          "zh": "共有 60 處聯合國世界遺產（高居世界各國之冠，包含羅馬、佛羅倫斯、威尼斯、龐貝古城等）",
+          "en": "60 UNESCO World Heritage Sites (#1 in the world), incl. Rome, Florence, Venice & Pompeii"
+        },
+        "funFact": {
+          "zh": "文藝復興的發源地，也是世界上最古老大學（波隆那大學 1088 年）、銀行體系、鋼琴、歌劇與現代物理天文（伽利略）的搖籃",
+          "en": "Cradle of the Renaissance, the world's oldest university (Bologna, 1088), opera, the piano, and Galileo's science"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "義大利經濟貿易文化推廣辦事處代表", "en": "Representative, IETCPO Taipei" },
+      "name": { "zh": "龍博文", "en": "Marco Lombardi" },
+      "initials": "ML",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marco_Lombardi%EF%BC%88%E9%BE%8D%E5%8D%9A%E6%96%87%EF%BC%8920241001.jpg?width=500",
+      "arrivalYear": 2024,
+      "arrivalDetail": {
+        "zh": "2024 年 7 月 1 日就任駐臺代表（前任義大利駐坦尚尼亞大使、駐大阪總領事）",
+        "en": "Assumed office in Taipei on Jul 1, 2024 (former Ambassador to Tanzania & Consul General in Osaka)"
+      },
+      "education": {
+        "zh": "義大利杜林大學（University of Turin）政治學碩士（1997 年畢業）",
+        "en": "Master's Degree in Political Science, University of Turin, Italy (1997)"
+      },
+      "careerTimeline": [
+        {
+          "period": "1998–2010",
+          "role": {
+            "zh": "1998 年加入義大利外交部，任亞太司副主管及駐東京一等秘書（2002–2006）、駐都柏林副館長",
+            "en": "Joined Italian MFA (1998); served as First Secretary in Tokyo (2002–2006) & DCM in Dublin"
+          }
+        },
+        {
+          "period": "2013–2017",
+          "role": {
+            "zh": "出任義大利駐日本大阪總領事館總領事，深耕東亞經貿與文化合作",
+            "en": "Consul General of Italy in Osaka, Japan (2013–2017)"
+          }
+        },
+        {
+          "period": "2017–2024",
+          "role": {
+            "zh": "任義外交部資訊傳播副總司長，隨後出任駐坦尚尼亞特命全權大使（2021–2024）",
+            "en": "Deputy DG for Communications at Farnesina (2017–2021) & Ambassador to Tanzania (2021–2024)"
+          }
+        },
+        {
+          "period": "2024.07–現今",
+          "role": {
+            "zh": "履新義大利經濟貿易文化推廣辦事處代表，推動臺義半導體、航太、文藝設計與商務合作",
+            "en": "Representative of IETCPO Taipei, advancing semiconductors, machinery, design & cultural exchange"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "spain",
+    "isoCode": "ES",
+    "name": { "zh": "西班牙", "en": "Spain" },
+    "officialName": { "zh": "西班牙王國", "en": "Kingdom of Spain" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#AA151B", "#F1BF00", "#AA151B"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1974,
+      "establishedDate": "1974-03-25",
+      "missionName": {
+        "zh": "西班牙商務辦事處",
+        "en": "Spanish Chamber of Commerce in Taipei"
+      },
+      "address": {
+        "zh": "臺北市中山區民生東路三段 49 號 10 樓 B1 室",
+        "en": "Suite B1, 10F, No. 49, Sec. 3, Minsheng E. Rd., Zhongshan Dist., Taipei"
+      },
+      "phone": "(02) 2518-4905",
+      "website": "https://www.exteriores.gob.es/Consulados/taipei/es/Paginas/index.aspx",
+      "services": [
+        { "zh": "赴西申根與留學簽證", "en": "Schengen & Student Visas" },
+        { "zh": "伊比利火腿橄欖油與紅酒推廣", "en": "Olive Oil, Wine & Iberian Ham Trade" },
+        { "zh": "再生能源與潔淨建築對接", "en": "Renewable Energy & Infrastructure" },
+        { "zh": "西語文化與觀光推廣", "en": "Spanish Culture & Camino Tourism" }
+      ]
+    },
+    "tagline": {
+      "zh": "伊比利半島文化與太陽能綠能強國，全球最大橄欖油產地與高第建築、佛朗明哥之鄉。",
+      "en": "Iberian powerhouse of solar renewables, Gaudí architecture, and olive oil—deepening green energy and culinary ties with Taiwan."
+    },
+    "summary": {
+      "zh": "西班牙商務辦事處源於 1974 年成立的對臺文化經貿機構，兼具領事簽證與商務推廣職能。西班牙是臺灣民眾赴歐學習西語與朝聖之路（Camino）的熱門目的地，雙邊亦在太陽能／風電、伊比利豬肉、特級初榨橄欖油及葡萄酒貿易熱絡。",
+      "en": "Tracing its Taipei roots to 1974, the Spanish Chamber of Commerce in Taipei manages visas and trade promotion—showcasing Spain's leadership in renewable energy, Iberian pork, extra virgin olive oil, fine wines, and Spanish language study."
+    },
+    "tags": [
+      { "zh": "橄欖油全球第一", "en": "#1 Olive Oil" },
+      { "zh": "高第與佛朗明哥", "en": "Gaudí & Flamenco" },
+      { "zh": "綠能與朝聖之路", "en": "Renewables & Camino" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "首都馬德里繁華古典大街與格蘭大道城市建築天際線",
+          "en": "Classic Architecture Along Madrid's Iconic Skyline"
+        },
+        "location": { "zh": "西班牙馬德里", "en": "Madrid, Spain" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1515443961218-a51367888e4b?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "塞維亞西班牙廣場（Plaza de España）半圓形摩爾復興磚瓦拱廊",
+          "en": "Crescent Moorish-Revival Colonnade at Plaza de España, Seville"
+        },
+        "location": { "zh": "安達盧西亞塞維亞", "en": "Seville, Spain" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1564740603199-5f56138c6679?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "格拉納達世界遺產阿爾罕布拉宮（Alhambra）與內華達雪山",
+          "en": "Alhambra Palace Complex Backed by the Sierra Nevada, Granada"
+        },
+        "location": { "zh": "格拉納達阿爾罕布拉宮", "en": "Granada, Spain" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "西南歐伊比利半島主體，西接葡萄牙、北鄰法國與安道爾，臨大西洋與地中海",
+          "en": "Southwestern Europe occupying most of the Iberian Peninsula between the Atlantic and Mediterranean"
+        },
+        "area": { "zh": "505,990 平方公里（歐盟第二大國）", "en": "505,990 km² (2nd largest EU nation)" },
+        "climate": {
+          "zh": "東部與南部地中海型氣候晴朗乾燥，中部高原晝夜溫差大，北部大西洋岸涼爽多雨",
+          "en": "Warm sunny Mediterranean coasts, continental central plateau, and lush green northern coast"
+        },
+        "capital": { "zh": "馬德里（巴塞隆納為地中海設計與創新重鎮）", "en": "Madrid (Design & innovation hub: Barcelona)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 4,880 萬人", "en": "Approx. 48.8 Million" },
+        "ethnicGroups": {
+          "zh": "卡斯蒂利亞、加泰隆尼亞、巴斯克及加利西亞等多元伊比利區域文化與拉美裔社群",
+          "en": "Diverse Spanish regional identities (Castilian, Catalan, Basque, Galician) & Latin American communities"
+        },
+        "officialLanguages": {
+          "zh": "西班牙語（卡斯蒂利亞語），並在自治區並列加泰隆尼亞語、巴斯克語與加利西亞語",
+          "en": "Spanish (Castilian), co-official with Catalan, Basque & Galician in respective regions"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 1.73 兆美元（歐元區第四大經濟體）", "en": "Approx. US$1.73 Trillion (4th largest Eurozone economy)" },
+        "mainIndustries": {
+          "zh": "風能太陽能與再生電力（全球綠能先驅）、高速鐵路基建、快時尚（Zara）、汽車製造、農業橄欖油與觀光",
+          "en": "Solar & wind renewables, high-speed rail engineering, fashion (Inditex/Zara), automotive, olive oil & tourism"
+        },
+        "currency": { "zh": "歐元 (EUR)", "en": "Euro (EUR)" },
+        "taiwanTradeHighlight": {
+          "zh": "西班牙為臺灣最主要特級初榨橄欖油與伊比利豬肉進口國之一；臺西雙方在離岸風電開發、智慧交通與西語教育交流持續深化",
+          "en": "Top supplier of olive oil, Iberian pork & wines to Taiwan, with growing ties in offshore wind, smart transit & Spanish studies"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "瓦倫西亞火祭（Las Fallas）、塞維亞四月春會（Feria de Abril）與奔牛節（San Fermín）",
+          "en": "Las Fallas (Valencia), Feria de Abril (Seville) & Running of the Bulls (Pamplona)"
+        },
+        "cuisine": {
+          "zh": "西班牙海鮮燉飯（Paella）、伊比利橡果火腿（Jamón Ibérico）、小食（Tapas）、冷湯與聖酒（Sangría）",
+          "en": "Valencian Paella, Jamón Ibérico, Tapas culture, Gazpacho & Rioja wines"
+        },
+        "worldHeritage": {
+          "zh": "阿爾罕布拉宮、安東尼·高第巴塞隆納建築群（聖家堂）、聖地牙哥朝聖之路等 50 處遺產",
+          "en": "50 UNESCO Sites including Alhambra, Gaudí's Works in Barcelona & Camino de Santiago"
+        },
+        "funFact": {
+          "zh": "西班牙的聖地牙哥朝聖之路（Camino de Santiago）每年吸引大批臺灣旅人徒步圓夢；此外「1662 年前」淡水紅毛城與基隆和平島亦留有西班牙航海歷史遺跡",
+          "en": "The Camino de Santiago draws thousands of Taiwanese pilgrims yearly, and 17th-century Spanish forts once stood in Tamsui and Keelung"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "西班牙商務辦事處處長", "en": "Director General, Spanish Chamber of Commerce in Taipei" },
+      "name": { "zh": "裴漢諾", "en": "Germán Bejarano García" },
+      "initials": "GB",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 9 月 1 日就任西班牙商務辦事處處長（前駐馬來西亞暨汶萊大使、西班牙外交部國際經濟關係總司長）",
+        "en": "Assumed office as Director General in Sep 2025 (former Ambassador to Malaysia & DG for Int'l Economic Relations)"
+      },
+      "education": {
+        "zh": "馬德里自治大學經濟學學位、法國南錫大學歐洲高等研究文憑與碩士（DEA）",
+        "en": "Degree in Economics (Autonomous Univ. of Madrid); DEA & Diploma in European Studies (Univ. of Nancy, France)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2000–2004",
+          "role": {
+            "zh": "擔任西班牙外交部國際經濟關係總司長，統籌多雙邊經貿談判政策",
+            "en": "Director General for International Economic Relations, Spanish Ministry of Foreign Affairs"
+          }
+        },
+        {
+          "period": "2004–2007",
+          "role": {
+            "zh": "出任西班牙駐馬來西亞暨兼駐汶萊特命全權大使",
+            "en": "Ambassador of Spain to Malaysia and Brunei Darussalam"
+          }
+        },
+        {
+          "period": "2008–2024",
+          "role": {
+            "zh": "歷任西班牙跨國再生能源集團 Abengoa 國際機構關係總監及西國經濟轉型部資深經貿官員",
+            "en": "Director of Int'l Institutional Relations at Abengoa & senior official with Ministry of Economic Affairs"
+          }
+        },
+        {
+          "period": "2025.09–現今",
+          "role": {
+            "zh": "就任西班牙商務辦事處處長，推動臺西能源轉型、食品貿易、領務服務及觀光交流",
+            "en": "Director General in Taipei, advancing renewables, agri-food trade & cultural exchange"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "switzerland",
+    "isoCode": "CH",
+    "name": { "zh": "瑞士", "en": "Switzerland" },
+    "officialName": { "zh": "瑞士聯邦", "en": "Swiss Confederation" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#FF0000", "#FFFFFF", "#121212"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1982,
+      "establishedDate": "1982-11-25",
+      "missionName": {
+        "zh": "瑞士商務辦事處",
+        "en": "Trade Office of Swiss Industries (TOSI)"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 31 樓 3101 室（國貿大樓）",
+        "en": "Suite 3101, 31F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2720-1001",
+      "website": "https://www.eda.admin.ch/countries/taiwan",
+      "services": [
+        { "zh": "生技製藥與精密機械合作", "en": "Pharma, MedTech & Precision Tech" },
+        { "zh": "瑞士精密製錶與金融媒合", "en": "Horology, Finance & Innovation" },
+        { "zh": "領務協助與留學瑞士推廣", "en": "Consular Care & Swiss Education" },
+        { "zh": "阿爾卑斯鐵道觀光推廣", "en": "Alpine Rail & Tourism Promotion" }
+      ]
+    },
+    "tagline": {
+      "zh": "全球創新指數長年榜首之阿爾卑斯精密製造與生醫金融強國，與臺灣共享技職與科研高標準。",
+      "en": "Global #1 in innovation—connecting Swiss precision, pharma, and horology with Taiwan's high-tech industry."
+    },
+    "summary": {
+      "zh": "瑞士商務辦事處（TOSI）設立於 1982 年，負責臺瑞經貿、科技創新、文化與領務聯繫。瑞士諾華、羅氏藥廠及眾多精密機械與高級製錶品牌深耕臺灣市場，雙邊在半導體設備零件與生技研發互動頻繁。",
+      "en": "Founded in 1982, the Trade Office of Swiss Industries (TOSI) champions bilateral innovation across pharmaceuticals (Novartis, Roche), precision machine tools, luxury watchmaking, and Swiss alpine tourism."
+    },
+    "tags": [
+      { "zh": "創新指數全球第一", "en": "#1 Global Innovation" },
+      { "zh": "精密製錶與製藥", "en": "Horology & Pharma" },
+      { "zh": "阿爾卑斯鐵道", "en": "Swiss Alps" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1531743579253-fa8d52993ba5?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "策馬特馬特洪峰（Matterhorn）標誌性三角錐雪山奇觀",
+          "en": "Iconic Pyramidal Peak of the Matterhorn Above Zermatt"
+        },
+        "location": { "zh": "瓦萊州策馬特", "en": "Zermatt, Switzerland" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1682936496532-00429ddd7b6b?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "白雪覆蓋的瑞士阿爾卑斯山脈群峰與冰川谷地",
+          "en": "Snow-Capped Alpine Peaks and Glacial Valleys in Switzerland"
+        },
+        "location": { "zh": "瑞士阿爾卑斯山", "en": "Swiss Alps" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1750375502807-2c73a829f182?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "夜色星光下燈火溫暖的無車山城策馬特與馬特洪峰",
+          "en": "Evening Glow Over Car-Free Zermatt and the Matterhorn"
+        },
+        "location": { "zh": "策馬特夜景", "en": "Zermatt Night" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "中歐阿爾卑斯山區內陸聯邦國家，被德、法、義、奧與列支敦斯登五國環繞",
+          "en": "Landlocked Alpine federation in Central Europe bordered by Germany, France, Italy, Austria & Liechtenstein"
+        },
+        "area": { "zh": "41,285 平方公里（僅比臺灣大一點，卻擁有 26 個自治州）", "en": "41,285 km² (Slightly larger than Taiwan; 26 cantons)" },
+        "climate": {
+          "zh": "溫帶高山與大陸性氣候，夏季晴朗涼爽，冬季阿爾卑斯山區積雪皚皚",
+          "en": "Temperate alpine climate with crisp snowy winters and pleasant green summers"
+        },
+        "capital": { "zh": "伯恩（聯邦城市；最大金融都會為蘇黎世與日內瓦）", "en": "Bern (De facto capital; hubs: Zurich & Geneva)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 900 萬人", "en": "Approx. 9.0 Million" },
+        "ethnicGroups": {
+          "zh": "由德語、法語、義語及羅曼什語四大文化區域構成，外籍專業居民比例約 26%",
+          "en": "Multilingual federation spanning German, French, Italian & Romansh regions (~26% foreign residents)"
+        },
+        "officialLanguages": {
+          "zh": "德語、法語、義大利語與羅曼什語（四種憲法官方語言）",
+          "en": "German, French, Italian & Romansh (four national languages)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 9,400 億美元（人均 GDP 與創新指數長年位居全球前三）", "en": "Approx. US$940 Billion (World's top innovation & wealth tier)" },
+        "mainIndustries": {
+          "zh": "製藥與生技（諾華、羅氏）、精密機械與半導體閥門設備、高級鐘錶、私人銀行與食品工業（雀巢）",
+          "en": "Pharma & life sciences (Roche, Novartis), precision engineering, luxury watches, banking & food (Nestlé)"
+        },
+        "currency": { "zh": "瑞士法郎 (CHF)", "en": "Swiss Franc (CHF)" },
+        "taiwanTradeHighlight": {
+          "zh": "瑞士精密工具機、真空閥門（如 VAT）為臺灣晶圓廠關鍵設備零組件，臺灣同時是瑞士高級鐘錶與生技藥品在亞洲的重要市場",
+          "en": "Swiss precision components (e.g., VAT vacuum valves) power Taiwan's wafer fabs, while Taiwan is a key Asian market for Swiss watches and pharma"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "巴塞爾藝術展（Art Basel）、蒙特勒爵士音樂節（Montreux Jazz）與 8 月 1 日瑞士國慶日",
+          "en": "Art Basel, Montreux Jazz Festival & Swiss National Day (Aug 1)"
+        },
+        "cuisine": {
+          "zh": "阿爾卑斯起司鍋（Fondue）、烤起司（Raclette）、馬鈴薯煎餅（Rösti）與瑞士牛奶巧克力",
+          "en": "Alpine Cheese Fondue, Raclette, crispy Rösti & Swiss chocolate"
+        },
+        "worldHeritage": {
+          "zh": "少女峰—阿萊奇冰河、雷蒂亞鐵路（伯爾尼納與阿爾布拉段）、拉沃梯田葡萄園等 13 處遺產",
+          "en": "13 UNESCO Sites including Jungfrau-Aletsch Glacier, Rhaetian Railway & Lavaux Vineyards"
+        },
+        "funFact": {
+          "zh": "瑞士是全球少數採行「直接民主公投制」且全國擁有近四百座防空洞可容納逾百分之百人口的國家；國旗也是全球唯二的正方形國旗（另一為梵蒂岡）",
+          "en": "One of only two square national flags in the world (with Vatican City); famed for direct democracy and the Swiss Army Knife"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "瑞士商務辦事處處長", "en": "Director, Trade Office of Swiss Industries" },
+      "name": { "zh": "白瑞琳博士", "en": "Dr. Caroline Monica Baumann Dongelmans" },
+      "initials": "CB",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 8 月接任瑞士商務辦事處（TOSI）處長（曾任駐美國大使館經貿金融組長）",
+        "en": "Assumed office as Director of TOSI Taipei in Aug 2026 (former Economic Section Head in Washington, D.C.)"
+      },
+      "education": {
+        "zh": "英國倫敦政經學院（LSE）畢業及博士學位（2009 年取得博士，專研社會規範與理性選擇）",
+        "en": "London School of Economics (LSE) & Ph.D. in Economics/Social Choice (2009)"
+      },
+      "careerTimeline": [
+        {
+          "period": "聯邦起步",
+          "role": {
+            "zh": "任職瑞士聯邦經濟事務秘書處（SECO），參與對外經貿政策研擬",
+            "en": "Began federal service at the Swiss State Secretariat for Economic Affairs (SECO)"
+          }
+        },
+        {
+          "period": "外交體系",
+          "role": {
+            "zh": "轉任瑞士聯邦外交部（FDFA）外交官，累積多邊與雙邊經貿談判歷練",
+            "en": "Career diplomat within the Swiss Federal Department of Foreign Affairs (FDFA)"
+          }
+        },
+        {
+          "period": "至 2025",
+          "role": {
+            "zh": "擔任瑞士駐美國華府大使館經濟、貿易暨金融事務組組長",
+            "en": "Head of Economic, Trade & Financial Affairs Section, Embassy of Switzerland in the United States"
+          }
+        },
+        {
+          "period": "2026.08–現今",
+          "role": {
+            "zh": "出任瑞士商務辦事處（TOSI）處長，推動臺瑞生醫製藥、半導體精密設備與創新合作",
+            "en": "Director of TOSI Taipei, advancing pharma, precision manufacturing & innovation ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "austria",
+    "isoCode": "AT",
+    "name": { "zh": "奧地利", "en": "Austria" },
+    "officialName": { "zh": "奧地利共和國", "en": "Republic of Austria" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#ED2939", "#FFFFFF", "#ED2939"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1997,
+      "establishedDate": "1997-01-01",
+      "missionName": {
+        "zh": "奧地利台北辦事處",
+        "en": "Austrian Office Taipei"
+      },
+      "address": {
+        "zh": "臺北市松山區敦化北路 167 號 10 樓 B1（宏國大樓）",
+        "en": "Suite B1, 10F, No. 167, Dunhua N. Rd., Songshan Dist., Taipei"
+      },
+      "phone": "(02) 8175-3283",
+      "website": "https://www.bmeia.gv.at/oebt-taipei/",
+      "services": [
+        { "zh": "赴奧簽證與領事公證", "en": "Visas & Consular Legalization" },
+        { "zh": "奧臺半導體設備與工程合作", "en": "Semiconductor Equipment & Tech" },
+        { "zh": "古典音樂與文化藝術交換", "en": "Classical Music & Arts Exchange" },
+        { "zh": "奧地利留學與觀光推廣", "en": "Study & Alpine Tourism" }
+      ]
+    },
+    "tagline": {
+      "zh": "古典音樂之都維也納與阿爾卑斯明珠哈修塔特所在，亦是臺灣半導體濕製程設備關鍵供應夥伴。",
+      "en": "Land of Vienna's classical music and Hallstatt—also a hidden champion of semiconductor wet-process equipment for Taiwan."
+    },
+    "summary": {
+      "zh": "奧地利台北辦事處源自 1997 年成立之觀光與商務代表架構，2009 年正名為奧地利台北辦事處。奧國不僅是臺灣音樂留學生首選殿堂與旅遊勝地，奧商如 IMS Nanofabrication 與 EVG 等半導體高階設備商亦在臺灣晶圓製程居關鍵地位。",
+      "en": "Renamed Austrian Office Taipei in 2009 from its 1997 origins, the mission oversees strong bilateral links: Austria is both a dream destination for Taiwanese music students and a powerhouse of semiconductor wafer-bonding and mask-writer equipment."
+    },
+    "tags": [
+      { "zh": "音樂之都維也納", "en": "Vienna & Music" },
+      { "zh": "半導體隱形冠軍", "en": "Chip Equipment" },
+      { "zh": "哈修塔特仙境", "en": "Hallstatt Alps" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1597086831879-756db15e81d3?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "薩爾茨卡默古特湖區世界遺產哈修塔特（Hallstatt）湖畔木屋",
+          "en": "Fairytale Lakeside Village of Hallstatt in the Austrian Alps"
+        },
+        "location": { "zh": "上奧地利哈修塔特", "en": "Hallstatt, Austria" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1728806878779-95e065e4a462?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "維也納熊布朗宮（美泉宮）皇家巴洛克宮殿與花園",
+          "en": "Imperial Schönbrunn Palace and Gardens in Vienna"
+        },
+        "location": { "zh": "維也納熊布朗宮", "en": "Schönbrunn, Vienna" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1735925709633-5086d5951626?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "維也納美景宮（Belvedere）水池倒影與克林姆《吻》藏館",
+          "en": "Belvedere Palace Reflecting Pool in Vienna"
+        },
+        "location": { "zh": "維也納美景宮", "en": "Belvedere, Vienna" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "中歐阿爾卑斯山東段內陸國，由多瑙河貫穿北部，與八個中南歐鄰國接壤",
+          "en": "Landlocked Alpine nation in Central Europe traversed by the Danube and bordered by eight countries"
+        },
+        "area": { "zh": "83,879 平方公里（約臺灣 2.3 倍大）", "en": "83,879 km² (~2.3x size of Taiwan)" },
+        "climate": {
+          "zh": "阿爾卑斯高山與溫帶大陸性氣候，四季景致鮮明且冬季滑雪條件極佳",
+          "en": "Alpine and temperate continental climate with premier winter ski slopes"
+        },
+        "capital": { "zh": "維也納", "en": "Vienna" }
+      },
+      "demographics": {
+        "population": { "zh": "約 918 萬人", "en": "Approx. 9.18 Million" },
+        "ethnicGroups": {
+          "zh": "奧地利人為主體，融入中巴爾幹與歐盟各國專業社群",
+          "en": "Austrian majority with diverse Central & Southeastern European communities"
+        },
+        "officialLanguages": {
+          "zh": "德語（奧地利標準德語，具親切的維也納與阿爾卑斯語調）",
+          "en": "German (Austrian German)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 5,350 億美元（歐盟人均最富裕國家之一）", "en": "Approx. US$535 Billion" },
+        "mainIndustries": {
+          "zh": "高階半導體製造設備（EVG / IMS）、精密機械、水力與綠能科技、有機農業及冬夏四季觀光",
+          "en": "High-end semiconductor tools (EVG, IMS), precision engineering, hydropower, organic farming & tourism"
+        },
+        "currency": { "zh": "歐元 (EUR)", "en": "Euro (EUR)" },
+        "taiwanTradeHighlight": {
+          "zh": "奧地利科技大廠（如奧特斯 AT&S、EV Group、IMS）與臺灣半導體晶圓及載板產業高度互補，且中華航空、長榮航空均開闢臺北直飛維也納航線",
+          "en": "Austrian semiconductor equipment leaders (EVG, IMS) supply Taiwan's fabs alongside direct Taipei–Vienna flights by China Airlines and EVA Air"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "維也納愛樂新年音樂會、薩爾茲堡音樂節（Salzburger Festspiele）與維也納歌劇院舞會",
+          "en": "Vienna Philharmonic New Year's Concert, Salzburg Festival & Vienna Opera Ball"
+        },
+        "cuisine": {
+          "zh": "維也納炸肉排（Wiener Schnitzel）、沙河巧克力蛋糕（Sachertorte）、蘋果捲與維也納咖啡館文化（UNESCO 遺產）",
+          "en": "Wiener Schnitzel, Sachertorte, Apfelstrudel & Viennese Coffee House Culture (UNESCO Heritage)"
+        },
+        "worldHeritage": {
+          "zh": "維也納歷史中心、熊布朗宮、薩爾茲堡老城、哈修塔特與塞默靈鐵路等 12 處遺產",
+          "en": "12 UNESCO Sites including Historic Vienna, Schönbrunn, Salzburg & Hallstatt"
+        },
+        "funFact": {
+          "zh": "孕育莫札特、海頓、舒伯特與小約翰史特勞斯的音樂聖殿；維也納還擁有建於 1752 年、世界上現存最古老的動物園（美泉宮動物園）",
+          "en": "Home to Mozart, Haydn, Schubert, and Klimt; Vienna's Schönbrunn Zoo (1752) is the world's oldest continuously operating zoo"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "奧地利台北辦事處處長", "en": "Director, Austrian Office Taipei" },
+      "name": { "zh": "何士誠", "en": "Christian Helbig" },
+      "initials": "CH",
+      "photoUrl": null,
+      "arrivalYear": 2024,
+      "arrivalDetail": {
+        "zh": "2024 年 9 月 2 日就任奧地利台北辦事處處長（自 1994 年起任職奧地利聯邦外交部）",
+        "en": "Assumed office as Director of Austrian Office Taipei on Sep 2, 2024"
+      },
+      "education": {
+        "zh": "維也納出生，奧地利聯邦外交部（BMEIA）高階外交領事體系資深官員（1994 年入部）",
+        "en": "Born in Vienna (1966); senior career diplomat in Austria's Federal Ministry for Foreign Affairs (BMEIA)"
+      },
+      "careerTimeline": [
+        {
+          "period": "1994–2000s",
+          "role": {
+            "zh": "1994 年加入奧地利聯邦外交部，歷任駐義大利、德國漢堡副領事及駐波昂領事",
+            "en": "Joined Austrian Foreign Service (1994); served as Vice Consul in Italy & Hamburg and Consul in Bonn"
+          }
+        },
+        {
+          "period": "文化與領務",
+          "role": {
+            "zh": "曾任奧地利駐義大利文化論壇隨員、駐米蘭總領事館領事及駐斯洛維尼亞盧比安納領事",
+            "en": "Cultural Forum Attaché in Italy, Consul in Milan & Consul at Austrian Embassy in Ljubljana"
+          }
+        },
+        {
+          "period": "駐臺前",
+          "role": {
+            "zh": "擔任奧地利聯邦外交部中央危機應變小組（Zentrale Krisenstab）組長",
+            "en": "Head of the Central Crisis Response Team (Zentrale Krisenstab) at the Austrian MFA"
+          }
+        },
+        {
+          "period": "2024.09–現今",
+          "role": {
+            "zh": "履新奧地利台北辦事處處長，推動臺奧半導體設備、航太綠能、音樂留學及直航旅遊交流",
+            "en": "Director of Austrian Office Taipei, advancing tech, music education & direct aviation ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "luxembourg",
+    "isoCode": "LU",
+    "name": { "zh": "盧森堡", "en": "Luxembourg" },
+    "officialName": { "zh": "盧森堡大公國", "en": "Grand Duchy of Luxembourg" },
+    "region": { "id": "europe", "zh": "歐洲", "en": "Europe" },
+    "flagColors": ["#EA1E35", "#FFFFFF", "#00A1DE"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 2009,
+      "establishedDate": "2009-10-08",
+      "missionName": {
+        "zh": "盧森堡台北辦事處",
+        "en": "Luxembourg Trade and Investment Office, Taipei (LTIO)"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 18 樓 1812 室（國貿大樓）",
+        "en": "Suite 1812, 18F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2757-6007",
+      "website": "https://www.investinluxembourg.tw",
+      "services": [
+        { "zh": "歐洲基金管理與綠色金融對接", "en": "Investment Funds & Green Finance" },
+        { "zh": "貨運航空樞紐與物流合作", "en": "Cargolux Air Cargo & Logistics" },
+        { "zh": "太空科技資安與智慧製造", "en": "SpaceTech, Cyber & Industry" },
+        { "zh": "臺盧雙重免稅與投資推廣", "en": "Tax Treaty & Bilateral Investment" }
+      ]
+    },
+    "tagline": {
+      "zh": "全球人均 GDP 最高的大公國與歐陸金融貨運心臟，與臺灣密切連結基金金融、盧森堡貨航及太空科技。",
+      "en": "World's highest GDP per capita Grand Duchy—partnering with Taiwan in European fund hubs, Cargolux air freight, and SpaceTech."
+    },
+    "summary": {
+      "zh": "盧森堡台北辦事處於 2009 年開館，為臺灣與歐洲金融投資中心的重要窗口。盧森堡是全球第二大投資基金註冊中心、歐盟綠債重鎮與歐洲太空資源先驅，且盧森堡貨運航空（Cargolux）長年執飛臺北—盧森堡貨運航線連結半導體物流。",
+      "en": "Opened in 2009, LTIO Taipei connects Taiwan with Europe's premier fund-management center and air-freight hub—highlighted by Cargolux cargo flights linking Taiwan's chips to Europe, green bonds, and emerging SpaceTech collaboration."
+    },
+    "tags": [
+      { "zh": "歐陸金融與基金", "en": "Fund & Green Finance" },
+      { "zh": "全球貨運樞紐", "en": "Cargolux Logistics" },
+      { "zh": "歐洲太空資源中心", "en": "SpaceTech Hub" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1536129530797-551252ccfea3?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "阿登高地山巔壯麗的中世紀菲安登城堡（Vianden Castle）",
+          "en": "Medieval Vianden Castle Perched Above the Ardennes Forest"
+        },
+        "location": { "zh": "盧森堡菲安登", "en": "Vianden, Luxembourg" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1655995989568-deae59d18b3e?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "蒼翠山谷環繞下的菲安登城堡全景視野",
+          "en": "Panoramic Hillside View of Vianden Castle"
+        },
+        "location": { "zh": "烏爾河谷", "en": "Our Valley, Luxembourg" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1633106314174-5a6bd7e8955e?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "佩特羅斯河谷與世界遺產盧森堡老城懸崖要塞風貌",
+          "en": "Historic Fortress Cliffs and Pétrusse Valley in Luxembourg City"
+        },
+        "location": { "zh": "盧森堡市老城", "en": "Luxembourg City" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "西歐內陸小國，介於比利時、法國與德國之間（比荷盧聯盟與歐盟創始成員）",
+          "en": "Landlocked nation in Western Europe nestled between Belgium, France, and Germany"
+        },
+        "area": { "zh": "2,586 平方公里（約臺灣面積的十四分之一，與苗栗縣＋新竹縣相近）", "en": "2,586 km² (Smaller than Rhode Island; founding EU member)" },
+        "climate": {
+          "zh": "溫帶海洋與大陸過渡氣候，四季綠意盎然，北部阿登地區林木茂密",
+          "en": "Temperate climate with lush green valleys and forested Ardennes hills"
+        },
+        "capital": { "zh": "盧森堡市（並駐有歐洲法院與歐洲投資銀行總部）", "en": "Luxembourg City (Seat of EU Court of Justice)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 67.2 萬人（近半數居民為外籍跨國專業人士）", "en": "Approx. 672,000 (Nearly 47% international residents)" },
+        "ethnicGroups": {
+          "zh": "盧森堡人及來自葡萄牙、法國、義大利、比利時等歐盟與全球金融科技人才",
+          "en": "Luxembourgers alongside vibrant Portuguese, French, Italian & global professional communities"
+        },
+        "officialLanguages": {
+          "zh": "盧森堡語（Lëtzebuergesch）、法語與德語（三語並用，商業亦普及英語）",
+          "en": "Luxembourgish, French & German (with English widely used in finance)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 910 億美元（人均 GDP 居全球第一，逾 13 萬美元）", "en": "Approx. US$91 Billion (World's highest GDP per capita)" },
+        "mainIndustries": {
+          "zh": "跨境投資基金（全球第二大基金中心）、綠色金融債券、航空貨運（Cargolux）、太空通訊衛星（SES）與特種鋼鐵",
+          "en": "Cross-border investment funds (#2 globally), green finance, air freight (Cargolux), satellite/SpaceTech (SES) & steel"
+        },
+        "currency": { "zh": "歐元 (EUR)", "en": "Euro (EUR)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺灣眾多境外基金於盧森堡註冊發行；盧森堡貨運航空長年連結臺灣與歐洲科技貨物運輸，雙方並已簽署避免雙重課稅協定",
+          "en": "Many Taiwanese-distributed global funds are domiciled in Luxembourg, while Cargolux connects Taiwan's high-tech exports directly to Europe"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "大公官方誕辰慶典（6 月 23 日）、Schueberfouer 百年秋日嘉年華與跳躍遊行節（UNESCO 遺產）",
+          "en": "Grand Duke's Official Birthday (Jun 23), Schueberfouer Fair & Echternach Hopping Procession"
+        },
+        "cuisine": {
+          "zh": "盧森堡煙燻豬頸肉配蠶豆（Judd mat Gaardebounen）、馬鈴薯煎餅 Gromperekichelcher 與摩澤爾白酒",
+          "en": "Judd mat Gaardebounen (smoked pork & broad beans), Gromperekichelcher & Moselle Crémant sparkling wine"
+        },
+        "worldHeritage": {
+          "zh": "盧森堡市老城區及防禦工事（UNESCO 世界遺產，保有「北方直布羅陀」壯觀地下隧道防禦系統）",
+          "en": "City of Luxembourg: Its Old Quarters and Fortifications (UNESCO World Heritage)"
+        },
+        "funFact": {
+          "zh": "2020 年成為全球第一個「全國境內所有火車、輕軌與公車全面免費搭乘」的國家；同時也是世上唯一僅存的「大公國」主權國家",
+          "en": "World's first country to make all nationwide public transit (trains, trams & buses) 100% free (2020), and the world's only remaining sovereign Grand Duchy"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "盧森堡台北辦事處處長", "en": "Executive Director, Luxembourg Trade and Investment Office" },
+      "name": { "zh": "高福德", "en": "Lex Kaufhold (Alexandre J. N. Kaufhold)" },
+      "initials": "LK",
+      "photoUrl": null,
+      "arrivalYear": 2023,
+      "arrivalDetail": {
+        "zh": "2023 年 7 月 10 日就任盧森堡台北辦事處處長",
+        "en": "Assumed office as Executive Director of LTIO Taipei on Jul 10, 2023"
+      },
+      "education": {
+        "zh": "法國巴黎第一大學（先賢祠-索邦大學 Panthéon-Sorbonne）商事私法碩士",
+        "en": "Master's Degree in Private / Business Law, Université Paris 1 Panthéon-Sorbonne, France"
+      },
+      "careerTimeline": [
+        {
+          "period": "智慧財產",
+          "role": {
+            "zh": "擔任盧森堡經濟部智慧財產權局長，代表盧國出席世界智慧財產權組織（WIPO）",
+            "en": "Director of the Intellectual Property Office at Ministry of the Economy; Luxembourg delegate to WIPO"
+          }
+        },
+        {
+          "period": "2017–2021",
+          "role": {
+            "zh": "獲選歐洲專利局（EPO）預算暨財務委員會主席，並任盧森堡經濟部資深顧問暨部門主管",
+            "en": "Chairman of the European Patent Office (EPO) Budget & Finance Committee; Head of Dept. at Ministry of Economy"
+          }
+        },
+        {
+          "period": "2021–2023",
+          "role": {
+            "zh": "出任盧森堡經濟部長內閣風險評估、法規遵循暨內控顧問",
+            "en": "Risk Assessment & Compliance Adviser in the Cabinet of Luxembourg's Minister of the Economy"
+          }
+        },
+        {
+          "period": "2023.07–現今",
+          "role": {
+            "zh": "履新盧森堡台北辦事處處長，推動臺盧綠色金融、太空科技、航運物流及數位創新合作",
+            "en": "Executive Director of LTIO Taipei, expanding green finance, SpaceTech, cargo & fintech ties"
+          }
+        }
+      ]
+    }
+  }
+]

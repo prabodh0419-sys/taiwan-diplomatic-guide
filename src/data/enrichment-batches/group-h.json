@@ -1,0 +1,757 @@
+{
+  "israel": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1769034286492-e51e6f698b52?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "耶路撒冷舊城西牆（哭牆）祈禱與千年古石牆景致",
+          "en": "Prayers at the Western Wall in Jerusalem's Old City"
+        },
+        "location": {
+          "zh": "耶路撒冷舊城",
+          "en": "Old City, Jerusalem"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1648583167536-26a079b9029d?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "以色列南部內蓋夫沙漠壯麗峽谷與金色荒原地形",
+          "en": "Dramatic Canyon and Arid Ridges of the Negev Desert"
+        },
+        "location": {
+          "zh": "內蓋夫沙漠",
+          "en": "Negev Desert, Israel"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1656098453988-755c679464e5?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "耶路撒冷古城蜿蜒石板巷弄與宗教文化街區風情",
+          "en": "Historic Stone Alleyway in the Old City of Jerusalem"
+        },
+        "location": {
+          "zh": "耶路撒冷舊城區",
+          "en": "Old City Quarter, Jerusalem"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1674003487156-d1b351abf7b0?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "地中海沿岸特拉維夫陽光海灘與現代都市天際線",
+          "en": "Tel Aviv Mediterranean Coastline and Urban Beachfront"
+        },
+        "location": {
+          "zh": "特拉維夫",
+          "en": "Tel Aviv, Israel"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653323749130-bbd89deb2e94?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "耶路撒冷傳統市集人潮與在地商販日常生活寫照",
+          "en": "Bustling Market Life and Locals in Jerusalem"
+        },
+        "location": {
+          "zh": "耶路撒冷市集",
+          "en": "Jerusalem Market"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1612375411759-b35b2f080448?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "以色列光明節（Hanukkah）點亮九枝燭台的溫馨節慶時刻",
+          "en": "Lit Hanukkah Menorah Candles Celebrating the Festival of Lights"
+        },
+        "location": {
+          "zh": "以色列",
+          "en": "Israel"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1637949907734-d5583aa35b41?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "以色列國民美食鷹嘴豆泥（Hummus）與酥炸豆丸子（Falafel）拼盤",
+          "en": "Traditional Israeli Hummus and Crispy Falafel Spread"
+        },
+        "location": {
+          "zh": "特拉維夫／耶路撒冷",
+          "en": "Tel Aviv / Jerusalem"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1573322867448-1ba626bd9aeb?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界文化遺產——海法卡梅爾山坡階梯式巴哈伊空中花園",
+          "en": "UNESCO-Listed Baha'i Gardens Terraces on Mount Carmel, Haifa"
+        },
+        "location": {
+          "zh": "海法",
+          "en": "Haifa, Israel"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-12-12",
+        "source": "Focus Taiwan",
+        "title": {
+          "zh": "以色列新政府成立 外交部祝賀並期盼深化臺以實質交流",
+          "en": "Taiwan aims to deepen substantive exchanges with Israel under new government: MOFA"
+        },
+        "summary": {
+          "zh": "外交部於 2026 年 12 月祝賀以色列總理艾森科特（Gadi Eisenkot）率領的新政府上任，並強調自 1993 年設處以來臺以已簽署 37 項合作協定，未來將持續擴展經貿、科技與文化合作。",
+          "en": "Taiwan's MOFA congratulated Israel's new government under Prime Minister Gadi Eisenkot in December 2026, highlighting 37 bilateral agreements signed since 1993 and pledging deeper substantive ties."
+        },
+        "url": "https://focustaiwan.tw/politics/202612120004"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "Taiwan Today",
+        "title": {
+          "zh": "臺以續簽醫療衛生合作協定 聚焦數位健康與醫衛韌性",
+          "en": "Taiwan, Israel advance medical cooperation"
+        },
+        "summary": {
+          "zh": "駐台北以色列經濟文化辦事處代表卓以洛與我國駐以色列代表李雅萍於 2026 年 11 月 9 日視訊續簽《臺以醫療衛生合作協定》，將雙邊合作拓展至數位健康、全球衛生安全及心理與醫療韌性等領域。",
+          "en": "Representatives Israel Strulov and Ya-Ping Lee virtually renewed the 2006 Taiwan-Israel Health and Medicine Cooperation Agreement on Nov. 9, 2026, expanding collaboration into digital health and medical resilience."
+        },
+        "url": "https://taiwantoday.tw/news.php?unit=2,6&post=254558"
+      }
+    ]
+  },
+  "turkiye": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1761249519600-b92688f3d094?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "伊斯坦堡千年地標聖索菲亞大清真寺宏偉圓頂與尖塔建築",
+          "en": "Grand Dome and Minarets of Hagia Sophia in Istanbul"
+        },
+        "location": {
+          "zh": "伊斯坦堡舊城",
+          "en": "Istanbul, Türkiye"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1456846602846-65c937210b50?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "安納托利亞高原卡帕多奇亞火山凝灰岩奇景與峽谷地貌",
+          "en": "Volcanic Tuff Valleys and Fairy Chimneys of Cappadocia"
+        },
+        "location": {
+          "zh": "卡帕多奇亞",
+          "en": "Cappadocia, Türkiye"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1706441043289-96f6d28abb48?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "伊斯坦堡傳統大巴札市集彩繪燈籠、地毯與香料工藝文化",
+          "en": "Colorful Lanterns and Craft Stalls in a Traditional Turkish Bazaar"
+        },
+        "location": {
+          "zh": "伊斯坦堡大巴札",
+          "en": "Grand Bazaar, Istanbul"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1793116227082-b101c7447b9f?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "橫跨歐亞的伊斯坦堡城市街景、復古電車與歷史建築群",
+          "en": "Daily Street Scene in Historic Istanbul"
+        },
+        "location": {
+          "zh": "伊斯坦堡",
+          "en": "Istanbul, Türkiye"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1611404433013-eaea454dbb94?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "伊斯坦堡街頭攤販與市民日常互動的溫暖生活剪影",
+          "en": "Street Vendor and Everyday Community Life in Istanbul"
+        },
+        "location": {
+          "zh": "伊斯坦堡街區",
+          "en": "Istanbul Street"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1789125081497-a308d99d9fee?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "象徵鄂圖曼帝國文化傳承的伊斯坦堡春季鬱金香花海節慶景致",
+          "en": "Vibrant Spring Tulip Blooms Echoing the Istanbul Tulip Festival"
+        },
+        "location": {
+          "zh": "伊斯坦堡",
+          "en": "Istanbul, Türkiye"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1749549028905-1504337cf3fb?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "香酥開心果果仁蜜餅巴克拉瓦與傳統土耳其紅茶",
+          "en": "Traditional Turkish baklava pastries served alongside classic Turkish tea"
+        },
+        "location": {
+          "zh": "土耳其",
+          "en": "Türkiye"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1790834964140-4533bd4f3af1?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界自然與文化雙重遺產——棉花堡（Pamukkale）雪白石灰華溫泉梯田",
+          "en": "Pamukkale White Travertine Terraces and Hierapolis UNESCO Site"
+        },
+        "location": {
+          "zh": "代尼茲利省棉花堡",
+          "en": "Pamukkale, Denizli"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-08-08",
+        "source": "Focus Taiwan",
+        "title": {
+          "zh": "臺灣搜救隊赴土耳其里澤省 與 AKUT 展開聯合救災演練",
+          "en": "Taiwan sends rescuers to Turkey for joint search-and-rescue exercises"
+        },
+        "summary": {
+          "zh": "延續 921 與 2023 年土敘強震互助情誼，10 名臺灣搜救隊員於 2026 年 8 月前往土耳其里澤省，與土耳其搜救協會（AKUT）展開急流救援、無人機指揮及 AI 災區空拍判讀等聯合實兵訓練。",
+          "en": "A 10-member Taiwanese search-and-rescue team traveled to Rize, Türkiye in August 2026 for joint swift-water, drone command, and AI aerial-mapping drills with Turkey's AKUT rescue association."
+        },
+        "url": "https://focustaiwan.tw/society/202608080004"
+      },
+      {
+        "date": "2026-05-23",
+        "source": "Taipei Times",
+        "title": {
+          "zh": "駐台北土耳其貿易辦事處代表柯睿舉辦「土耳其美食週」文化交流午宴",
+          "en": "Envoy hosts luncheon for Turkish Cuisine Week"
+        },
+        "summary": {
+          "zh": "駐台北土耳其貿易辦事處代表柯睿（Fikret Türkeş）於 2026 年 5 月在臺北官邸主持「土耳其美食週」午宴，邀請我國外交界與各國駐臺使節共享安納托利亞傳統料理，深化臺土文化對話。",
+          "en": "Representative Fikret Türkeş hosted a Turkish Cuisine Week luncheon in Taipei in May 2026, showcasing traditional Anatolian culinary heritage to Taiwanese officials and diplomatic guests."
+        },
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/05/23/2003858682"
+      }
+    ]
+  },
+  "saudi-arabia": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1784637729389-f24e1d2a8b22?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "沙烏地阿拉伯首都利雅德地標「王國中心大廈」（Kingdom Centre）與現代都會天際線",
+          "en": "Kingdom Centre Tower and Modern Skyline of Riyadh"
+        },
+        "location": {
+          "zh": "利雅德",
+          "en": "Riyadh, Saudi Arabia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1707345512638-997d31a10eaa?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "阿拉伯沙漠壯闊砂岩峭壁與希斯馬（Hisma）高原荒漠地景",
+          "en": "Towering Desert Sandstone Cliffs and Canyons in Saudi Arabia"
+        },
+        "location": {
+          "zh": "沙烏地阿拉伯沙漠高地",
+          "en": "Hisma Desert, Saudi Arabia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1590959914819-b767b9fe4cfb?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "象徵沙國建國歷史的納吉德傳統土磚建築與德拉伊耶文化遺產風貌",
+          "en": "Traditional Najdi Mud-Brick Heritage Architecture"
+        },
+        "location": {
+          "zh": "德拉伊耶古城區",
+          "en": "Diriyah Region, Riyadh"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1785087363369-f07860094165?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "紅海門戶大城吉達（Jeddah）濱海大道與現代城市風光",
+          "en": "Red Sea Coastline and Urban Horizon of Jeddah"
+        },
+        "location": {
+          "zh": "吉達",
+          "en": "Jeddah, Saudi Arabia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1616147147027-60d49d3582c4?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "身著傳統白袍（Thobe）與紅白頭巾（Shemagh）的沙烏地男士人像",
+          "en": "Saudi Man Wearing Traditional White Thobe and Red-Checkered Shemagh"
+        },
+        "location": {
+          "zh": "沙烏地阿拉伯",
+          "en": "Saudi Arabia"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1713239060784-e6ed820a0715?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "齋戒月與開齋節期間燈火輝煌的麥加聖寺與節慶祈禱人潮",
+          "en": "Illuminated Grand Mosque of Makkah During Ramadan and Eid Gatherings"
+        },
+        "location": {
+          "zh": "聖城麥加",
+          "en": "Makkah, Saudi Arabia"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1583577168258-1e1b0af42135?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "沙烏地待客之道——優質椰棗搭配豆蔻阿拉伯咖啡（Gahwa）",
+          "en": "Traditional Saudi Hospitality: Premium Dates and Cardamom Arabic Coffee"
+        },
+        "location": {
+          "zh": "利雅德／吉達",
+          "en": "Riyadh / Jeddah"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1681419670203-6b081b3c9fe1?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界文化遺產——埃爾奧拉（AlUla）黑格拉納巴泰古城岩墓",
+          "en": "Hegra Nabataean Rock-Cut Tombs in AlUla (UNESCO World Heritage)"
+        },
+        "location": {
+          "zh": "埃爾奧拉黑格拉",
+          "en": "Hegra, AlUla"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-10-13",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "沙烏地阿拉伯機場遇襲致一名國人受傷　我駐沙代表處即時啟動緊急協處與僑胞關懷",
+          "en": "One Taiwanese injured in attack on Saudi Arabia airport: MOFA"
+        },
+        "summary": {
+          "zh": "外交部與我駐沙烏地阿拉伯代表處於 2026 年 10 月針對利雅德哈立德國王國際機場事件迅速啟動領務協助與僑胞安全照護機制，並強烈譴責暴力襲擊。",
+          "en": "Taiwan's MOFA and representative office in Riyadh provided immediate consular assistance after a Taiwanese citizen was injured during an October 2026 airport attack."
+        },
+        "url": "https://focustaiwan.tw/politics/202610130019"
+      },
+      {
+        "date": "2026-10-14",
+        "source": "Saudi Arabian Trade Office in Taipei",
+        "title": {
+          "zh": "沙烏地阿拉伯商務辦事處代表出席「2026 台灣國際智慧能源週暨淨零台灣展」開幕典禮",
+          "en": "Head of the Saudi Arabian Trade Office Attends Opening Ceremony of Net-Zero Taiwan & Energy Taiwan 2026"
+        },
+        "summary": {
+          "zh": "沙烏地阿拉伯商務辦事處代表穆罕默德·阿爾甘迪於 2026 年 10 月受邀出席台北南港展覽館智慧能源與淨零展覽開幕式，就綠能轉型、氫能儲能與雙邊能源永續合作與臺灣產官界交換意見。",
+          "en": "Representative Mohammed Sadi A. Alghamdi attended the opening of Energy Taiwan & Net-Zero Taiwan 2026 in Taipei, engaging Taiwanese energy leaders on renewables and clean-tech collaboration."
+        },
+        "url": "https://tw.saudiembassy.sa/en/MediaAffairs/News/Pages/NewsDetails.aspx?ItemID=45"
+      }
+    ]
+  },
+  "jordan": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1551171128-c5b124a4174c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "陽光灑落玫瑰古城佩特拉卡茲尼神殿（Al-Khazneh）高聳岩柱立面",
+          "en": "Rose-Red Facade of Al-Khazneh (The Treasury) in Ancient Petra"
+        },
+        "location": {
+          "zh": "佩特拉古城",
+          "en": "Petra, Jordan"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1662747974578-5f0eeaee3a98?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "瓦地倫（Wadi Rum）壯麗紅砂岩山丘與行旅沙漠的駱駝商隊",
+          "en": "Camels Traversing the Red Sandstone Desert of Wadi Rum"
+        },
+        "location": {
+          "zh": "瓦地倫保護區",
+          "en": "Wadi Rum, Jordan"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1671209088918-485caf34e3f1?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "俯瞰約旦首都安曼的千年古城城堡山（Amman Citadel）赫拉克勒斯神廟遺址",
+          "en": "Ancient Ruins of the Amman Citadel Overlooking Jordan's Capital"
+        },
+        "location": {
+          "zh": "安曼城堡山",
+          "en": "Amman Citadel, Jordan"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1786328349879-bca5b28f9f3d?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "金色暮色中依七座山丘錯落延展的安曼白石城市建築群",
+          "en": "Golden Hour View Over Amman's White-Stone Hillside Neighborhoods"
+        },
+        "location": {
+          "zh": "安曼",
+          "en": "Amman, Jordan"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1646734710313-3e64ba87722e?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "約旦沙漠守護者貝都因人（Bedouin）傳統頭飾與堅毅神采",
+          "en": "Bedouin Man in Traditional Keffiyeh in the Jordanian Desert"
+        },
+        "location": {
+          "zh": "瓦地倫沙漠",
+          "en": "Wadi Rum, Jordan"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1749573190570-d7e0b14def93?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "中東傳統文化慶典中盛裝揮舞旗幟與載歌載舞的節慶風貌",
+          "en": "Traditional Middle Eastern Cultural Celebration and Heritage Gathering"
+        },
+        "location": {
+          "zh": "約旦",
+          "en": "Jordan"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1747518596416-2da5e5218d83?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "黎凡特與約旦傳統風味香料長米飯料理（Mansaf / Maqluba 佳餚意象）",
+          "en": "Traditional Spiced Jordanian and Levantine Rice Dish"
+        },
+        "location": {
+          "zh": "安曼",
+          "en": "Amman, Jordan"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1679231504928-6b90b164a24a?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "中東保存最完好的古羅馬城邦之一——傑拉什（Jerash）古城列柱大道遺跡",
+          "en": "Ancient Roman Colonnaded Ruins of Jerash, Jordan"
+        },
+        "location": {
+          "zh": "傑拉什",
+          "en": "Jerash, Jordan"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-11-10",
+        "source": "Jordan Daily",
+        "title": {
+          "zh": "臺灣盼深化與約旦經貿科技合作 聚焦 AI、資安與水資源管理",
+          "en": "Taiwan seeks deeper economic, technology ties with Jordan"
+        },
+        "summary": {
+          "zh": "我駐約旦代表處於 2026 年 11 月指出，臺約雙邊貿易穩定維持約 2 億美元規模，在既有的紡織投資基礎上，雙方正積極開拓人工智慧、網路資安、再生能源與水資源管理等高科技交流。",
+          "en": "Taiwan's representative office in Amman highlighted bilateral trade near US$200 million in November 2026, expanding beyond textiles into AI, cybersecurity, renewable energy, and water management."
+        },
+        "url": "https://jordandaily.net/jordan/101851.html"
+      },
+      {
+        "date": "2026-10-05",
+        "source": "臺中市政府（Taichung City Government）",
+        "title": {
+          "zh": "搶攻中東外貿新藍海！中市工策會鏈結約旦、土耳其助企業拓展國際商機",
+          "en": "Taichung IDIPC Links Up with Jordan and Türkiye to Expand Middle East Trade Opportunities"
+        },
+        "summary": {
+          "zh": "臺中市工商發展投資策進會與台中世貿中心於 2026 年 10 月合辦中東貿易拓銷論壇，邀請約旦商務辦事處處長伊可琅（Ekram Alsukkar）親赴演講，推介約旦自由貿易區與投資優惠政策。",
+          "en": "Director Ekram Hasan Fayyad Alsukkar of The Jordanian Commercial Office delivered a keynote at Taichung's October 2026 Middle East trade forum, promoting Jordan's FTA gateways to Taiwanese manufacturers."
+        },
+        "url": "https://www.taichung.gov.tw/2813136/post"
+      }
+    ]
+  },
+  "oman": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1599743777555-e362a2feab39?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "阿曼首都馬斯喀特精緻繁複的伊斯蘭清真寺建築穹頂與彩磚尖塔",
+          "en": "Ornate Mosque Architecture and Minarets in Muscat, Oman"
+        },
+        "location": {
+          "zh": "馬斯喀特",
+          "en": "Muscat, Oman"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1646654794909-5452244b72a7?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "哈傑爾山脈深處的瓦地沙布（Wadi Shab）碧綠峽谷河水與棕櫚綠洲",
+          "en": "Emerald Pools and Limestone Canyon Oasis of Wadi Shab, Oman"
+        },
+        "location": {
+          "zh": "瓦地沙布峽谷",
+          "en": "Wadi Shab, Oman"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1615002561859-80764d768707?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "歷史古都尼茲瓦城堡（Nizwa Fort）巨大圓形砲塔與傳統市集文化聚落",
+          "en": "Historic Circular Tower of Nizwa Fort in Oman"
+        },
+        "location": {
+          "zh": "尼茲瓦",
+          "en": "Nizwa, Oman"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1763544376715-2de79af4ff0c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "背山面海的馬斯喀特馬特拉濱海大道（Muttrah Corniche）與港灣日常",
+          "en": "Muttrah Corniche Waterfront and Harbor Skyline in Muscat"
+        },
+        "location": {
+          "zh": "馬斯喀特馬特拉港",
+          "en": "Muttrah Corniche, Muscat"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1781762157282-3407132ece1f?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "身著阿曼傳統長袍（Dishdasha）與纏頭巾（Mussar）的在地商家",
+          "en": "Omani Man in Traditional Dishdasha and Mussar Outside a Local Shop"
+        },
+        "location": {
+          "zh": "阿曼傳統市集",
+          "en": "Oman Souq"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1680180137625-fbc16c529db6?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "從古老石窗望向尼茲瓦古堡與阿曼傳統歷史城鎮",
+          "en": "Historic Nizwa Fortress and traditional Omani town framed through an ancient stone window"
+        },
+        "location": {
+          "zh": "尼茲瓦（阿曼）",
+          "en": "Nizwa, Oman"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1777552657511-95a74fe54317?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "阿曼傳統市集不可或缺的優質椰棗與中東節慶甜食",
+          "en": "Assorted Middle Eastern Dates and Market Delicacies in Oman"
+        },
+        "location": {
+          "zh": "阿曼市集",
+          "en": "Omani Souq"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1757168896740-dab8a32cae7e?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界文化遺產——巴赫拉要塞（Bahla Fort）壯麗土磚城牆遺址",
+          "en": "Mud-Brick Walls and Towers of Bahla Fort (UNESCO World Heritage)"
+        },
+        "location": {
+          "zh": "巴赫拉",
+          "en": "Bahla, Oman"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-05-01",
+        "source": "Taipei Economic and Cultural Office, Muscat",
+        "title": {
+          "zh": "臺灣自 2026 年 5 月起給予阿曼國民 14 天免簽證入境待遇",
+          "en": "Nationals of the Sultanate of Oman are eligible for a 14-day visa-free stay in Taiwan"
+        },
+        "summary": {
+          "zh": "我駐阿曼代表處公告自 2026 年 5 月 1 日起，持阿曼蘇丹國護照旅客可享 14 天免簽證來臺待遇，大幅促進臺阿雙邊商務考察、觀光旅遊與民間教育交流。",
+          "en": "Effective May 1, 2026, Taiwan implemented a 14-day visa-free entry policy for Omani passport holders to boost bilateral tourism, business travel, and people-to-people exchanges."
+        },
+        "url": "https://www.roc-taiwan.org/om_en/post/1536.html"
+      },
+      {
+        "date": "2026-11-02",
+        "source": "Ministry of Foreign Affairs, R.O.C. (Taiwan)",
+        "title": {
+          "zh": "外交部嚴正駁斥中阿聯合聲明涉臺不實言論 重申中華民國臺灣主權地位",
+          "en": "MOFA solemnly refutes erroneous references to Taiwan in China-Oman joint statement"
+        },
+        "summary": {
+          "zh": "針對 2026 年 11 月 2 日中國與阿曼聯合聲明提及所謂「一中原則」與聯大第 2758 號決議，外交部表達嚴正抗議與遺憾，重申臺灣將持續捍衛民主價值並拓展與各國實質合作夥伴關係。",
+          "en": "Taiwan's MOFA issued an official statement on Nov. 2, 2026 refuting Beijing-Muscat references to UNGA Resolution 2758, reaffirming Taiwan's sovereignty and commitment to international partnerships."
+        },
+        "url": "https://www.mofa.gov.tw/News_Content.aspx?n=95&s=124830"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1210 @@
+{
+  "saint-lucia": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1769517250355-ae4193b005bd?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "夕陽餘暉中從加勒比海拔地而起的皮通山雙火山尖峰",
+          "en": "Majestic Twin Peaks of the Pitons Rising from the Caribbean Sea at Sunset"
+        },
+        "location": {
+          "zh": "蘇弗里耶爾皮通山",
+          "en": "The Pitons, Soufrière"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1550338649-0131b8cec2d7?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "東加勒比海火山島嶼茂密熱帶雨林與飛瀑溪谷景致",
+          "en": "Waterfall Cascading Through Lush Tropical Rainforest in the Eastern Caribbean"
+        },
+        "location": {
+          "zh": "聖露西亞熱帶雨林帶",
+          "en": "Eastern Caribbean Rainforest"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1774364291569-30df1bbb08b5?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "加勒比海嘉年華慶典中身著華麗羽飾舞衣的歡慶舞者",
+          "en": "Dancers in Elaborate Feathered Costumes Celebrating at a Caribbean Carnival"
+        },
+        "location": {
+          "zh": "聖露西亞及加勒比海慶典",
+          "en": "Caribbean Carnival Celebration"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1573524277607-821fff2cbf84?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "依山傍海而建的東加勒比海港市彩色屋瓦與帆船海灣",
+          "en": "Colorful Hillside Buildings and Harborfront of an Eastern Caribbean Port Town"
+        },
+        "location": {
+          "zh": "東加勒比海向風群島港城",
+          "en": "Windward Islands Harbor, Eastern Caribbean"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1651513018689-e1d31d8351a7?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "俯瞰熱帶海島漁村聚落與傳統木船停泊的日常海岸線",
+          "en": "Hillside View of a Tropical Island Fishing Village and Coastal Community"
+        },
+        "location": {
+          "zh": "加勒比海島嶼漁村",
+          "en": "Caribbean Coastal Fishing Village"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1761057292517-74dfb48ede46?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "加勒比海多元文化社區夜晚點亮油燈與煙火的文化慶典氛圍",
+          "en": "Festive Evening Lights and Lamps at a Multicultural Caribbean Celebration"
+        },
+        "location": {
+          "zh": "東加勒比海文化社群",
+          "en": "Caribbean Community Celebration"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1783408356251-f4953f943bb2?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "加勒比風味炭烤鮮魚佐炸芭蕉、紅洋蔥與青檸料理",
+          "en": "Caribbean-Style Grilled Fish Served with Fried Plantains, Red Onions, and Lime"
+        },
+        "location": {
+          "zh": "聖露西亞餐桌風味",
+          "en": "Caribbean Coastal Kitchen"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1676725011705-03a4799c2c44?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "蘇弗里耶爾海灣漁船與世界自然遺產皮通山錐峰壯麗背景",
+          "en": "Soufrière Beachfront Boats Framed by the UNESCO-Listed Pitons Peak"
+        },
+        "location": {
+          "zh": "蘇弗里耶爾皮通山管理區",
+          "en": "Pitons Management Area, Soufrière, Saint Lucia"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-10-27",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "聖露西亞總理皮耶抵臺展開五天國是訪問",
+          "en": "Saint Lucian Prime Minister Philip J. Pierre Arrives in Taiwan for Five-Day State Visit"
+        },
+        "summary": {
+          "zh": "聖露西亞總理皮耶率團抵臺進行國是訪問，會晤賴清德總統並接受軍禮歡迎，深化雙邊在氣候韌性、農業、教育及獎學金合作。",
+          "en": "Prime Minister Philip J. Pierre arrived in Taipei for a five-day state visit, meeting President Lai Ching-te with military honors to deepen ties in climate resilience, agriculture, and scholarships."
+        },
+        "url": "https://focustaiwan.tw/politics/202610270005"
+      },
+      {
+        "date": "2026-07-24",
+        "source": "Government of Saint Lucia",
+        "title": {
+          "zh": "48 名聖露西亞青年獲頒 2026 臺灣獎學金赴臺深造創紀錄",
+          "en": "Forty-Eight Saint Lucian Scholars Set to Pursue Higher Education in Taiwan"
+        },
+        "summary": {
+          "zh": "聖露西亞政府公布創紀錄的 48 名外交與國合會獎學金受獎生（男女各半實現性別均等），赴臺攻讀科技、醫療及高等教育學位。",
+          "en": "Saint Lucia celebrated a record cohort of 48 MOFA and TaiwanICDF scholarship recipients—achieving full gender parity—departing for higher education across Taiwan."
+        },
+        "url": "https://www.govt.lc/news/forty-eight-saint-lucian-scholars-set-to-pursue-high-education-in-taiwan"
+      }
+    ]
+  },
+  "saint-vincent-and-the-grenadines": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1575221165108-1c5d11ee1c51?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "向風群島蒼翠火山峰巒與飛瀑懸崖地景",
+          "en": "Lush Volcanic Mountain Ridges and Waterfalls of the Windward Islands"
+        },
+        "location": {
+          "zh": "聖文森向風群島地景",
+          "en": "Windward Islands, Eastern Caribbean"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1575221164860-7fc99e2f69f0?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "熱帶火山島嶼深處的原始雨林高瀑與岩石溪流",
+          "en": "Tall Rainforest Waterfall and Rocky Stream in the Eastern Caribbean"
+        },
+        "location": {
+          "zh": "東加勒比海火山雨林",
+          "en": "Eastern Caribbean Rainforest"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653465255362-2ce1ced1d97d?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "揚帆航行於格瑞那丁碧海島群前方的加勒比海帆船文化",
+          "en": "Sailing Yachts Cruising Past a Lush Caribbean Island"
+        },
+        "location": {
+          "zh": "格瑞那丁群島海域",
+          "en": "Grenadines Sailing Waters"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1697303754454-a7a0ff978a81?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "海灣邊錯落有致的漁船、椰林與濱海港灣日常",
+          "en": "Anchored Boats and Palm-Lined Shoreline Along a Caribbean Harbor"
+        },
+        "location": {
+          "zh": "加勒比海島嶼海灣",
+          "en": "Caribbean Island Harbor"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1639222188528-3498adec4f40?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "停泊於白沙椰林海灘上的在地漁家小舟",
+          "en": "Local Fishing Boat Resting on a Palm-Fringed Caribbean Beach"
+        },
+        "location": {
+          "zh": "向風群島沿岸",
+          "en": "Windward Islands Coast"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1702859504950-3949d637ca9f?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "格瑞那丁傳統手工木造帆船迎風競逐的海上帆船賽盛景",
+          "en": "Traditional Grenadines Wooden Sloop Sailing in Caribbean Regatta Waters"
+        },
+        "location": {
+          "zh": "格瑞那丁群島（貝基亞／卡里亞庫水域）",
+          "en": "The Grenadines Sailing Regatta"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1791767718991-f70ecd251315?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聖文森國菜核心食材「麵包果」（Breadfruit）結實纍纍的熱帶果樹",
+          "en": "Breadfruit Tree Bearing Fruit—Cornerstone of Saint Vincent's National Dish"
+        },
+        "location": {
+          "zh": "聖文森熱帶農園",
+          "en": "Saint Vincent Tropical Orchard"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1639387130096-7737fc425ec8?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "格瑞那丁群島（UNESCO 預備名錄）清澈湛藍海水與白沙棕櫚生態",
+          "en": "Crystal-Clear Turquoise Waters and Palm Cays of the Grenadines Island Group"
+        },
+        "location": {
+          "zh": "格瑞那丁群島保護地景",
+          "en": "Grenadines Island Group"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-08-12",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "聖文森總理傅萊德訪臺會晤賴清德總統　共慶臺聖建交 45 週年",
+          "en": "Vincentian PM Godwin Friday Meets President Lai to Mark 45 Years of Taiwan–SVG Ties"
+        },
+        "summary": {
+          "zh": "聖文森新任總理傅萊德率團訪臺慶祝建交 45 週年，雙方承諾開啟農業、觀光、藍色經濟與新創投資合作新篇章。",
+          "en": "Prime Minister Godwin Friday visited Taipei for the 45th anniversary of diplomatic relations, pledging a next chapter of cooperation in agriculture, tourism, and the blue economy."
+        },
+        "url": "https://focustaiwan.tw/politics/202608120004"
+      },
+      {
+        "date": "2026-10-22",
+        "source": "Taipei Times",
+        "title": {
+          "zh": "聖文森獨立 47 週年臺北酒會　姜康特大使讚譽臺灣為「忠實夥伴」",
+          "en": "Vincentian Ambassador Kenton Chance Praises Taiwan as a 'Faithful Partner' at 47th Independence Reception"
+        },
+        "summary": {
+          "zh": "聖文森駐華大使姜康特於臺北主持獨立 47 週年慶祝酒會，感謝臺灣長期支持國家建設並展望青年及經貿交流。",
+          "en": "Ambassador Kenton Chance hosted a Taipei reception marking Saint Vincent and the Grenadines' 47th independence anniversary, commending Taiwan's decades-long steadfast support."
+        },
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/10/22/2003866420"
+      }
+    ]
+  },
+  "marshall-islands": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1601604451607-332d3203d425?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "太平洋蔚藍潟湖與傳統木造水上屋建築景觀",
+          "en": "Wooden Overwater Structure Above a Clear Turquoise Pacific Lagoon"
+        },
+        "location": {
+          "zh": "太平洋珊瑚環礁潟湖",
+          "en": "Pacific Atoll Lagoon"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551244072-5d12893278ab?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "密克羅尼西亞純淨海域下生機盎然的珊瑚礁群生態",
+          "en": "Vibrant Underwater Coral Reef Ecosystem in Micronesian Pacific Waters"
+        },
+        "location": {
+          "zh": "密克羅尼西亞珊瑚礁海域",
+          "en": "Micronesian Coral Reefs, Pacific Ocean"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1529977213785-feeaa9cda921?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "太平洋海灘旁伴隨人群歡呼的傳統火舞文化展演",
+          "en": "Traditional Pacific Fire Dancer Surrounded by Spectators on the Beach"
+        },
+        "location": {
+          "zh": "太平洋島嶼海濱",
+          "en": "Pacific Island Beach Gathering"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1607896477836-891800269642?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "椰林搖曳的海灣沙灘與日常航行泊岸的島嶼小舟",
+          "en": "Palm-Lined Pacific Shoreline with Local Boat Anchored in Shallow Waters"
+        },
+        "location": {
+          "zh": "太平洋海島沿岸",
+          "en": "Pacific Island Coastline"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1598376270528-62debc18ae87?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "乘船穿梭於碧綠水域之間的太平洋島民日常身影",
+          "en": "Pacific Islanders Traveling by Wooden Boat Across Scenic Waters"
+        },
+        "location": {
+          "zh": "太平洋島嶼水上生活",
+          "en": "Pacific Islands Waterways"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1775318234111-cd2f9d9fb90c?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "太平洋傳統節慶夜晚手持火焰棍演出的傳統火舞藝術",
+          "en": "Pacific Islander Performing Traditional Fire Poi Dance at Night"
+        },
+        "location": {
+          "zh": "太平洋島嶼節慶之夜",
+          "en": "Pacific Cultural Festival"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1701540747545-667c199229f9?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "臨海露台呈獻的現撈碳烤海魚島嶼風味佳餚",
+          "en": "Freshly Grilled Reef Fish Plate Served on a Seaside Island Terrace"
+        },
+        "location": {
+          "zh": "太平洋海島海濱餐桌",
+          "en": "Pacific Island Seaside Dining"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1467296581482-7cc27c2500ba?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "中太平洋低地珊瑚島礁上挺立的椰子樹與晴朗天空",
+          "en": "Coconut Palms Standing Against Clear Skies on a Low-Lying Coral Atoll"
+        },
+        "location": {
+          "zh": "太平洋珊瑚環礁",
+          "en": "Central Pacific Coral Atoll"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-11-21",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "慶祝臺馬建交 28 週年　臺灣宣布提撥 2,000 萬美元助馬國設中小企業信保基金",
+          "en": "Taiwan to Provide US$20 Million for Marshall Islands SME Loan Guarantees"
+        },
+        "summary": {
+          "zh": "適逢臺馬建交 28 週年，雙方簽署備忘錄由臺灣挹注 2,000 萬美元設立中小企業信用保證基金，強化馬國在地企業融資與經濟韌性。",
+          "en": "Marking the 28th anniversary of diplomatic ties, Taiwan committed US$20 million to establish a credit guarantee facility empowering Marshallese SMEs."
+        },
+        "url": "https://focustaiwan.tw/politics/202611210011"
+      },
+      {
+        "date": "2026-09-26",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "馬紹爾群島與吐瓦魯領袖於聯合國大會聯袂發聲挺臺",
+          "en": "Marshall Islands, Tuvalu Voice Support for Taiwan at U.N. Assembly"
+        },
+        "summary": {
+          "zh": "馬紹爾群島總統海妮於第 81 屆聯合國大會發表演說，駁斥扭曲聯大第 2758 號決議之論調，堅定支持臺灣有意義參與國際組織。",
+          "en": "President Hilda C. Heine addressed the UN General Assembly, rejecting misinterpretations of Resolution 2758 and advocating Taiwan's inclusion in the UN system."
+        },
+        "url": "https://focustaiwan.tw/politics/202609260013"
+      }
+    ]
+  },
+  "tuvalu": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1652842183703-47c2f7bb8c3c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "椰林環抱的南太平洋波利尼西亞潟湖與水上木舟景致",
+          "en": "Palm-Ringed Polynesian Lagoon with Traditional Boat on Turquoise Waters"
+        },
+        "location": {
+          "zh": "波利尼西亞環礁潟湖",
+          "en": "Polynesian Lagoon"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1553602889-f85ab725f992?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "南太平洋低海拔珊瑚沙灘海岸線迎風搖曳的椰子樹群",
+          "en": "Tropical Coconut Palms Lining a Sunlit South Pacific Coral Shore"
+        },
+        "location": {
+          "zh": "南太平洋珊瑚島岸",
+          "en": "South Pacific Coral Coast"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1775318228246-7d18429638b6?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "波利尼西亞傳統文化慶典中奔放揮舞火把的夜間舞者",
+          "en": "Polynesian Performer Spinning Fire Poi at a Traditional Night Gathering"
+        },
+        "location": {
+          "zh": "波利尼西亞文化聚會",
+          "en": "Polynesian Cultural Gathering"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1509934053274-6ef492293340?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "綠樹掩映的太平洋海岸聚落步道與靜謐日常港灣",
+          "en": "Shaded Coastal Trees Bordering a Tranquil Pacific Island Shoreline"
+        },
+        "location": {
+          "zh": "太平洋海島社區沿岸",
+          "en": "Pacific Island Waterfront"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1731005723556-1406d4a8e4d2?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "太平洋海島居民與旅人在金黃沙灘與碧海間悠閒相聚",
+          "en": "Residents and Visitors Gathering Along a Sandy Pacific Beach"
+        },
+        "location": {
+          "zh": "太平洋島嶼海灘",
+          "en": "Pacific Island Beach"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1775318244224-8418407537e2?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "海島獨立慶典與晚間歌舞集會中的傳統火炬表演藝術",
+          "en": "Traditional Pacific Fire Torch Performance at a Festive Night Celebration"
+        },
+        "location": {
+          "zh": "波利尼西亞節慶聚落",
+          "en": "Polynesian Festival Grounds"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1778090970328-3908def01b6e?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "熱帶海島居民日常享用的新鮮青椰子天然飲品",
+          "en": "Freshly Opened Green Coconut Held on a Tropical Pacific Beach"
+        },
+        "location": {
+          "zh": "熱帶太平洋海島",
+          "en": "Tropical Pacific Island"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1587408647379-318e9ae26a05?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "波利尼西亞純淨湛藍潟湖與受保護的天然珊瑚礁保護區",
+          "en": "Pristine Turquoise Lagoon and Protected Coral Reef Ecosystem in Polynesia"
+        },
+        "location": {
+          "zh": "波利尼西亞海洋保護潟湖",
+          "en": "Polynesian Marine Conservation Lagoon"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-09-15",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "吐瓦魯外長帕納帕訪臺：臺灣醫療與數位實力值得「擁有一席之地」",
+          "en": "Taiwan Deserves 'Seat at the Table' in International Community: Tuvalu FM"
+        },
+        "summary": {
+          "zh": "吐瓦魯外交、勞工暨貿易部長帕納帕首度以現職訪臺並晉見賴清德總統，肯定臺吐在糧食安全、再生能源與數位韌性合作。",
+          "en": "Tuvalu Foreign Minister Paulson Panapa met President Lai Ching-te in Taipei, affirming bilateral cooperation under the Kaitasi Treaty and backing Taiwan's global participation."
+        },
+        "url": "https://focustaiwan.tw/politics/202609150011"
+      },
+      {
+        "date": "2026-09-26",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "吐瓦魯總理戴斐立於聯合國大會發言呼籲接納臺灣有意義參與",
+          "en": "Marshall Islands, Tuvalu Voice Support for Taiwan at U.N. Assembly"
+        },
+        "summary": {
+          "zh": "吐瓦魯總理戴斐立在聯合國大會總辯論期間公開聲援臺灣，呼籲國際社會讓臺灣有意義參與聯合國專門機構與氣候機制。",
+          "en": "Tuvalu Prime Minister Feleti Teo spoke at the UN General Assembly calling for Taiwan's meaningful participation across UN specialized agencies."
+        },
+        "url": "https://focustaiwan.tw/politics/202609260013"
+      }
+    ]
+  },
+  "japan": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1570608301011-2781ae9f4d59?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "夜色中綻放橘紅光芒的東京經典地標——東京鐵塔",
+          "en": "Tokyo Tower Illuminated Against the Night Skyline"
+        },
+        "location": {
+          "zh": "東京都港區",
+          "en": "Minato, Tokyo"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "靜謐夜色湖畔倒映著日本聖山富士山的壯闊剪影",
+          "en": "Mount Fuji Rising Above a Tranquil Lake at Night in Fujinomiya"
+        },
+        "location": {
+          "zh": "靜岡縣富士宮市",
+          "en": "Fujinomiya, Shizuoka"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1762235249118-906ce9ab2c00?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "日本夏季祭典夜晚高懸點亮的傳統提燈長廊",
+          "en": "Traditional Japanese Paper Lanterns Glowing at a Night Matsuri Festival"
+        },
+        "location": {
+          "zh": "日本夏祭會場",
+          "en": "Japanese Night Festival"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "霓虹閃爍、川流不息的東京澀谷十字路口都會夜景",
+          "en": "Neon-Lit Shibuya Scramble Crossing Bustling with City Life in Tokyo"
+        },
+        "location": {
+          "zh": "東京都澀谷區",
+          "en": "Shibuya, Tokyo"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1647348672073-2b31de31221e?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "身著傳統和服漫步於京都古石板老街的女性身影",
+          "en": "Two Women Wearing Traditional Kimonos Walking Along a Stone Street in Kyoto"
+        },
+        "location": {
+          "zh": "京都市傳統老街",
+          "en": "Historic Kyoto Street"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1522059462-7cb6905358c3?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "東京中目黑櫻花祭（Nakameguro Sakura-matsuri）春櫻盛放街道",
+          "en": "Cherry Blossoms Framing Streets During the Nakameguro Sakura-matsuri in Tokyo"
+        },
+        "location": {
+          "zh": "東京都目黑區中目黑",
+          "en": "Nakameguro, Tokyo"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1778327564859-d9155c7177d6?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "東京築地場外市場壽司吧檯前細細品嚐現捏和食壽司的食客",
+          "en": "Diner Enjoying Fresh Sushi at a Traditional Counter Stall in Tsukiji Outer Market, Tokyo"
+        },
+        "location": {
+          "zh": "東京築地場外市場",
+          "en": "Tsukiji Outer Market, Tokyo"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1767951443894-8b8d83312484?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界文化遺產——白川鄉合掌村冬季白雪覆蓋的傳統合掌造聚落",
+          "en": "Snow-Covered Traditional Gassho-zukuri Houses of Shirakawa-go (UNESCO World Heritage)"
+        },
+        "location": {
+          "zh": "岐阜縣白川鄉",
+          "en": "Shirakawa-go, Gifu"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-12-12",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "林佳龍會見日本新任駐臺代表伊藤康一　促加速洽簽臺日 EPA 及 AI 半導體合作",
+          "en": "Taiwan Urges Faster Progress on Economic Pact with Japan"
+        },
+        "summary": {
+          "zh": "外交部長林佳龍會晤 12 月新履新的日本台灣交流協會臺北事務所代表伊藤康一，期盼加速推動臺日經濟夥伴協定（EPA）與非紅 AI、半導體供應鏈合作。",
+          "en": "Foreign Minister Lin Chia-lung met new Japanese envoy Koichi Ito, urging accelerated Economic Partnership Agreement talks alongside deeper semiconductor and AI supply-chain alignment."
+        },
+        "url": "https://focustaiwan.tw/politics/202612120010"
+      },
+      {
+        "date": "2026-11-23",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "臺灣駐日代表出席沖繩首里城正殿修復竣工典禮　見證臺檜贈木情誼",
+          "en": "Taiwanese Envoys Attend Ceremony Marking Shuri Castle Restoration in Okinawa"
+        },
+        "summary": {
+          "zh": "駐日代表李逸洋與前代表謝長廷出席沖繩世界遺產首里城正殿修復完成儀式，見證臺灣捐贈善款與珍貴臺灣檜木協助重建的文化情誼。",
+          "en": "Taiwan's Representative to Japan Lee Yi-yang and predecessor Frank Hsieh attended the Shuri Castle restoration ceremony in Okinawa following Taiwan's cypress timber and financial donations."
+        },
+        "url": "https://focustaiwan.tw/society/202611230006"
+      }
+    ]
+  },
+  "south-korea": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1570191913384-7b4ff11716e7?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "矗立於首爾南山綠林與古城牆上方的 N 首爾塔地標",
+          "en": "Namsan Seoul Tower Rising Above the Forested Hill and Historic City Wall"
+        },
+        "location": {
+          "zh": "首爾南山公園",
+          "en": "Namsan Mountain, Seoul"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1616798249081-30877e213b16?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "從濟州島城山日出峰俯瞰蔚藍海岸與火山聚落全景",
+          "en": "Coastal Panorama Viewed from Seongsan Ilchulbong Volcanic Tuff Cone, Jeju Island"
+        },
+        "location": {
+          "zh": "濟州特別自治道城山日出峰",
+          "en": "Seongsan Ilchulbong, Jeju Island"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1602479185195-32f5cd203559?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "身穿繽紛韓國傳統韓服漫步於首爾古宮廊道間的旅人",
+          "en": "Visitors Wearing Traditional Hanbok Strolling Through Historic Seoul"
+        },
+        "location": {
+          "zh": "首爾傳統文化區",
+          "en": "Historic District, Seoul"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1788145748876-137bb6fd9ead?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "釜山沙灘海岸線後方林立的現代摩天大樓都會天際線",
+          "en": "Modern Skyscrapers Rising Behind Sandy Beaches in Busan"
+        },
+        "location": {
+          "zh": "釜山海雲台沿岸",
+          "en": "Busan Coastline"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1703825864792-5880081beaaf?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "首爾北村韓屋村安國街兩側保存完好的傳統木造韓屋與日常巷弄",
+          "en": "Traditional Wooden Hanok Architecture Along Anguk Street in Bukchon Hanok Village, Seoul"
+        },
+        "location": {
+          "zh": "首爾鐘路區北村韓屋村",
+          "en": "Bukchon Hanok Village, Seoul"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1597552661064-af143a5f3bee?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "夜幕中璀璨點亮清溪川畔的「首爾燈節」（Seoul Lantern Festival）大型花燈",
+          "en": "Illuminated Displays at the Nighttime Seoul Lantern Festival"
+        },
+        "location": {
+          "zh": "首爾清溪川首爾燈節",
+          "en": "Seoul Lantern Festival, Seoul"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1761303506087-9788d0a98e87?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "擺滿辛奇泡菜與各式傳統韓式小菜（Banchan）的豐盛韓國餐桌",
+          "en": "Traditional Korean Dining Table Laden with Kimchi, Main Dishes, and Banchan Sides"
+        },
+        "location": {
+          "zh": "韓國傳統飲食餐桌",
+          "en": "Korean Traditional Dining"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1712138561519-6c80cd2e85ab?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界文化遺產——春櫻環繞的慶州新羅古剎佛國寺庭園",
+          "en": "Cherry Blossoms and Visitors on the Grounds of Bulguksa Temple in Gyeongju (UNESCO)"
+        },
+        "location": {
+          "zh": "慶尚北道慶州佛國寺",
+          "en": "Bulguksa Temple, Gyeongju"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-11-23",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "臺韓動物保育外交！臺灣白犀牛「阿里郎」啟程赴韓愛寶樂園展開繁育合作",
+          "en": "White Rhino Headed to South Korea for International Breeding Program"
+        },
+        "summary": {
+          "zh": "臺灣六福村與南韓愛寶樂園展開瀕危物種保育交流，15 歲白犀牛「阿里郎」赴韓參與國際繁育計畫，創臺灣活體動物輸出紀錄。",
+          "en": "Taiwan's Leofoo Village sent white rhinoceros Arirang to South Korea's Everland under a landmark bilateral wildlife conservation and breeding partnership."
+        },
+        "url": "https://focustaiwan.tw/society/202611230010"
+      },
+      {
+        "date": "2026-03-18",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "因應韓方電子入境卡標示爭議　我外交部啟動對等措施促韓更正",
+          "en": "Taiwan Retaliates Against South Korea Over E-Arrival Dropdown Menu Slight"
+        },
+        "summary": {
+          "zh": "針對南韓電子入境卡不當標示臺灣，外交部基於對等原則調整韓籍人士居留證國籍標註並要求更正，隨後韓方檢討修訂欄位配置。",
+          "en": "Following South Korea's e-arrival card mislabeling of Taiwan, MOFA applied reciprocal ARC designation adjustments, prompting Seoul to revise its arrival system fields."
+        },
+        "url": "https://focustaiwan.tw/politics/202603180010"
+      }
+    ]
+  },
+  "singapore": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1507474031918-389ee3d940ba?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "濱海灣水岸與新加坡摩天輪、金沙酒店現代天際線",
+          "en": "Marina Bay Sands and Waterfront Skyline Across Marina Bay, Singapore"
+        },
+        "location": {
+          "zh": "新加坡濱海灣",
+          "en": "Marina Bay, Singapore"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1506351421178-63b52a2d2562?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "濱海灣花園結合生態綠化與未來感設計的擎天樹叢（Supertree Grove）",
+          "en": "Lush Biophilic Greenery and Supertree Grove at Gardens by the Bay"
+        },
+        "location": {
+          "zh": "新加坡濱海灣花園",
+          "en": "Gardens by the Bay, Singapore"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1496898382483-9a789056ffe8?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "新加坡牛車水巷弄上方高掛的繽紛傳統節慶燈籠",
+          "en": "Colorful Traditional Lanterns Hung Above a Chinatown Alleyway in Singapore"
+        },
+        "location": {
+          "zh": "新加坡牛車水（Chinatown）",
+          "en": "Chinatown, Singapore"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1494211870102-df67df81b14c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "牛車水市集街道兩旁傳統店屋與熱鬧採買的市民日常",
+          "en": "Bustling Market Street Lined with Heritage Shophouses in Chinatown, Singapore"
+        },
+        "location": {
+          "zh": "新加坡牛車水市集街",
+          "en": "Chinatown Market Street, Singapore"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1579362928462-bf1792d49daa?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "華燈初上時漫步於新加坡牛車水夜市的熙攘人群風貌",
+          "en": "Crowds Walking Through Illuminated Night Streets of Singapore's Chinatown"
+        },
+        "location": {
+          "zh": "新加坡牛車水夜市",
+          "en": "Chinatown Night Street, Singapore"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1696582836138-c43625ff1422?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "新加坡華人節慶期間成串點亮懸掛的喜慶紅燈籠",
+          "en": "Cluster of Festive Red Lanterns Hung for Lunar New Year Celebrations in Singapore"
+        },
+        "location": {
+          "zh": "新加坡節慶街區",
+          "en": "Singapore Festive Quarter"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1584198414538-f469f6fad430?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "入列聯合國無形文化遺產的新加坡小販中心美食攤位與國民飲食日常",
+          "en": "Bustling Hawker Center Food Stalls Showcasing Singapore's UNESCO Hawker Culture"
+        },
+        "location": {
+          "zh": "新加坡小販中心",
+          "en": "Singapore Hawker Center"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1785805872177-0bb6e9fede16?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "世界文化遺產新加坡植物園內綠意盎然的經典白色音樂涼亭（Bandstand）",
+          "en": "Iconic White Gazebo Amid Lush Tropical Grounds at Singapore Botanic Gardens (UNESCO)"
+        },
+        "location": {
+          "zh": "新加坡植物園",
+          "en": "Singapore Botanic Gardens"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-06-11",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "臺灣獲新加坡核可重啟加工豬肉輸星 深化臺星農產與食安互信",
+          "en": "Taiwan resumes pork exports with 1st Singapore shipment"
+        },
+        "summary": {
+          "zh": "臺灣通過動物疫病非疫區認證後，於 2026 年 6 月重啟加工豬肉產品輸出新加坡市場，成為臺星農食貿易與檢疫互信重要里程碑。",
+          "en": "Following international disease-free certifications, Taiwan resumed processed pork exports to Singapore in June 2026, marking a milestone in bilateral agri-food trade."
+        },
+        "url": "https://focustaiwan.tw/business/202606110016"
+      },
+      {
+        "date": "2026-10-01",
+        "source": "Taipei Representative Office in Singapore",
+        "title": {
+          "zh": "駐新加坡代表處持續發布《臺灣與全球半導體及 AI 供應鏈》2026 雙邊產業專報",
+          "en": "Taipei Representative Office in Singapore Releases 2026 'Taiwan and the Global Semiconductor Supply Chain' Reports"
+        },
+        "summary": {
+          "zh": "駐新加坡台北代表處持續匯整發布臺灣晶圓製造、AI 法制與供應鏈研究專報，強化臺星高科技生態系與先進封裝對接。",
+          "en": "The Taipei Representative Office in Singapore maintained its 2026 series of semiconductor and AI supply-chain briefings supporting bilateral tech collaboration."
+        },
+        "url": "https://www.roc-taiwan.org/sg_en/post/13003.html"
+      }
+    ]
+  },
+  "australia": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1496482475496-a91f31e0386c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "維多利亞州大洋路夕陽下矗立於南大洋浪濤中的十二使徒岩",
+          "en": "Limestone Sea Stacks of the Twelve Apostles Along the Great Ocean Road at Sunset"
+        },
+        "location": {
+          "zh": "維多利亞州大洋路十二使徒岩",
+          "en": "Twelve Apostles, Victoria"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1571222244349-64a9e59520c9?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "澳洲特有國寶級野生動物——棲息於尤加利樹枝頭的無尾熊",
+          "en": "Native Australian Koala Resting in a Eucalyptus Tree in Sydney"
+        },
+        "location": {
+          "zh": "新南威爾斯州雪梨",
+          "en": "Sydney, New South Wales"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1654264789825-ad462a69c7d2?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "雪梨燈光音樂節（Vivid Sydney）期間絢麗點亮的港灣大橋與夜間人潮",
+          "en": "Pedestrians Enjoying Illuminated Harbour Bridge Views During Vivid Sydney"
+        },
+        "location": {
+          "zh": "新南威爾斯州雪梨港灣",
+          "en": "Sydney Harbour, Australia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1661674753163-0f8bca582509?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "金色晨昏空拍昆士蘭黃金海岸衝浪者天堂（Surfers Paradise）海濱天際線",
+          "en": "Golden Hour Aerial View of Surfers Paradise Beachfront Skyline, Gold Coast"
+        },
+        "location": {
+          "zh": "昆士蘭州黃金海岸",
+          "en": "Gold Coast, Queensland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1689834678328-5cf2245d0429?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "雪梨邦代海灘冰山俱樂部（Bondi Icebergs）海浪拍岸與澳式海洋日常",
+          "en": "Ocean Waves Crashing Over the Iconic Bondi Icebergs Pool in Sydney"
+        },
+        "location": {
+          "zh": "雪梨邦代海灘",
+          "en": "Bondi Beach, Sydney"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1771143527932-db80798398c8?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "雪梨跨年暨國慶節慶夜空璀璨綻放的港灣高空煙火秀",
+          "en": "Celebratory Fireworks Illuminating the Night Skyline of Sydney"
+        },
+        "location": {
+          "zh": "新南威爾斯州雪梨",
+          "en": "Sydney, Australia"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1744357725934-12140170ebf3?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "夜幕下閃耀暖光的墨爾本街角精品義式濃縮咖啡館文化",
+          "en": "Cozy Specialty Espresso Bar Glowing on a Night Street in Melbourne"
+        },
+        "location": {
+          "zh": "維多利亞州墨爾本",
+          "en": "Melbourne, Victoria"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1638580591001-8c07e6f54097?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "世界自然遺產大堡礁（Great Barrier Reef）浩瀚壯麗的珊瑚礁海域景觀",
+          "en": "Aerial Reef Formations of the UNESCO-Listed Great Barrier Reef"
+        },
+        "location": {
+          "zh": "昆士蘭州大堡礁",
+          "en": "Great Barrier Reef, Queensland"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-12-02",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "澳紐商會發布 2026 白皮書　籲深化臺澳能源安全、關鍵礦產與地熱合作",
+          "en": "ANZCham Urges Closer Energy, Supply Chain Cooperation with Taiwan"
+        },
+        "summary": {
+          "zh": "臺灣澳紐商會（ANZCham）發布 2026 白皮書，呼籲臺灣、澳洲與紐西蘭強化能源安全、關鍵礦產供應鏈及地熱再生能源合作。",
+          "en": "ANZCham Taiwan's 2026 White Paper called for deeper trilateral cooperation among Taiwan, Australia, and New Zealand on energy security, critical minerals, and geothermal energy."
+        },
+        "url": "https://focustaiwan.tw/business/202612020019"
+      },
+      {
+        "date": "2026-10-20",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "外交部宣布臺澳駕照互惠突破 西澳與昆士蘭十月底起免試換發",
+          "en": "Parts of Australia to soon recognize Taiwanese driver's licenses: MOFA"
+        },
+        "summary": {
+          "zh": "外交部宣布自 2026 年 10 月 31 日起，澳洲西澳及昆士蘭州承認中華民國駕照並提供免試直接換照待遇，便利雙邊商旅與度假打工青年交流。",
+          "en": "Taiwan's MOFA announced that starting October 31, 2026, Western Australia and Queensland grant reciprocal direct driver's license exchange for eligible Taiwanese license holders."
+        },
+        "url": "https://focustaiwan.tw/society/202610200005"
+      }
+    ]
+  }
+}

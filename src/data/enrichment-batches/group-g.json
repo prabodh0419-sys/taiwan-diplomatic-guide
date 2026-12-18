@@ -1,0 +1,1059 @@
+{
+  "brazil": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1777669212830-624abefb22f7?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "里約熱內盧經典海灣地標「糖麵包山」（Sugarloaf Mountain）花崗岩峰景致",
+          "en": "Sugarloaf Mountain Rising Above Guanabara Bay in Rio de Janeiro"
+        },
+        "location": {
+          "zh": "里約熱內盧糖麵包山",
+          "en": "Sugarloaf Mountain, Rio de Janeiro"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1647202321118-d4fc44266395?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "巴西亞馬遜熱帶雨林水域與鬱鬱蔥蔥的原始林冠生態",
+          "en": "Lush Amazon Rainforest River and Dense Jungle Canopy in Brazil"
+        },
+        "location": {
+          "zh": "亞馬遜雨林流域",
+          "en": "Amazon Rainforest, Brazil"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1583166614297-a97b68d5cead?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "巴伊亞薩爾瓦多佩洛尼奧街區展現非裔巴西戰舞「卡波耶拉」與街頭節奏文化",
+          "en": "Capoeira Martial-Dance and Afro-Brazilian Street Culture in Pelourinho, Salvador"
+        },
+        "location": {
+          "zh": "巴伊亞州薩爾瓦多",
+          "en": "Pelourinho, Salvador da Bahia"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1572894234976-d961418c709d?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "南美洲最大金融商業都會聖保羅高樓林立的現代城市天際線",
+          "en": "Dense High-Rise Urban Skyline of São Paulo, Brazil"
+        },
+        "location": {
+          "zh": "聖保羅市中心",
+          "en": "São Paulo, Brazil"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1674739662489-4c1fe0b2996c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "里約熱內盧海灘上巴西民眾揮灑汗水踢沙灘足球的熱情日常",
+          "en": "Locals Playing Beach Football Along the Shore in Rio de Janeiro"
+        },
+        "location": {
+          "zh": "里約熱內盧海灘",
+          "en": "Rio de Janeiro Coast"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1640884216864-b26b780ff102?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "薩爾瓦多佩洛尼奧色彩繽紛的殖民建築廣場，為巴西街頭嘉年華與森巴巡遊重要舞台",
+          "en": "Colorful Colonial Streets of Pelourinho, Historic Stage for Brazilian Carnival Parades"
+        },
+        "location": {
+          "zh": "薩爾瓦多佩洛尼奧廣場",
+          "en": "Pelourinho, Salvador"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1654923064926-be7e64267a31?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "源自亞馬遜流域的國民健康美食——鮮果穀麥巴西莓碗（Açaí Bowl）",
+          "en": "Brazilian Açaí Bowl Topped with Fresh Tropical Fruit and Granola"
+        },
+        "location": {
+          "zh": "巴西飲食文化",
+          "en": "Brazil"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1681227367357-8968aeab739f?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "世界自然遺產「潘塔納爾濕地保護區」棲息的美洲豹野生生態",
+          "en": "Wild Jaguar in the Pantanal Conservation Area, UNESCO World Natural Heritage"
+        },
+        "location": {
+          "zh": "潘塔納爾濕地保護區",
+          "en": "Pantanal Conservation Area, Brazil"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-08-11",
+        "source": "Gazeta do Povo",
+        "title": {
+          "zh": "臺灣駐巴西代表盼 2026 年巴西新任總統續深化臺巴民主與科技經貿交流",
+          "en": "Taiwan Hopes for Support from Brazil's President Elected in 2026"
+        },
+        "summary": {
+          "zh": "臺灣駐巴西代表廖文哲（Benito Liao）接受巴西媒體專訪指出，臺方尊重巴西民主選舉制度，期盼巴西新政府與民主陣營並肩合作，持續拓展雙邊半導體、人工智慧及文化實質交流。",
+          "en": "In an exclusive interview with Gazeta do Povo, Taiwan's representative in Brazil Benito Liao expressed respect for Brazil's 2026 presidential election while calling for expanded semiconductor, AI, and cultural cooperation."
+        },
+        "url": "https://www.gazetadopovo.com.br/mundo/taiwan-espera-apoio-do-presidente-brasileiro-eleito-em-2026/"
+      },
+      {
+        "date": "2026-09-01",
+        "source": "SIMECS",
+        "title": {
+          "zh": "巴西南部金屬機電工業公會組團推動「2026 臺灣臺中採購企業考察團」",
+          "en": "SIMECS Organizes 2026 Business Mission: TAIWAN Sourcing Taichung"
+        },
+        "summary": {
+          "zh": "巴西南大河州南卡希亞斯金屬、機械暨電機工業公會（SIMECS）於 2026 年 9 月籌辦赴臺中商務採購考察團，媒合巴西製造業者與臺灣精密機械及工業零組件供應鏈對接。",
+          "en": "Brazilian industrial association SIMECS coordinated the 'TAIWAN Sourcing Taichung' business mission in September 2026 to connect Brazilian manufacturers with Taiwanese machinery and industrial technology suppliers."
+        },
+        "url": "https://www.simecs.com.br/agenda/missao-empresarial-taiwan-sourcing-taichung"
+      }
+    ]
+  },
+  "argentina": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1638271264550-32286ed1219b?fm=jpg&q=60&w=3000&auto=format&fit=crop",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "布宜諾斯艾利斯博卡區（La Boca）「卡米尼托」彩色鐵皮屋歷史藝術地標",
+          "en": "Iconic Colorful Buildings Along Caminito Street in La Boca, Buenos Aires"
+        },
+        "location": {
+          "zh": "布宜諾斯艾利斯博卡區",
+          "en": "Caminito, La Boca, Buenos Aires"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1781804326304-b0a1c903f265?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "巴塔哥尼亞佩里托莫雷諾冰川（Perito Moreno）矗立湖面的壯闊冰壁",
+          "en": "Towering Ice Wall of Perito Moreno Glacier in Argentine Patagonia"
+        },
+        "location": {
+          "zh": "聖克魯斯省卡拉法特",
+          "en": "Perito Moreno Glacier, Santa Cruz"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/flagged/photo-1576542062543-b11118d96d53?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "布宜諾斯艾利斯雷科萊塔街頭情深意濃的阿根廷探戈（Tango）雙人舞姿",
+          "en": "Couple Dancing Argentine Tango in Recoleta, Buenos Aires"
+        },
+        "location": {
+          "zh": "布宜諾斯艾利斯雷科萊塔",
+          "en": "Recoleta, Buenos Aires"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1794403135513-8e68f126f36c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "「南美巴黎」布宜諾斯艾利斯歐陸古典建築與都會街角日常",
+          "en": "European-Style Historic Facades and Street Life in Buenos Aires"
+        },
+        "location": {
+          "zh": "布宜諾斯艾利斯市區",
+          "en": "Buenos Aires, Argentina"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1784296271493-5c624c4eb50d?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "阿根廷鄉野策馬奔馳、象徵草原牧民精神的傳統高喬人（Gaucho）身影",
+          "en": "Traditional Argentine Gaucho Riding on Horseback Across the Countryside"
+        },
+        "location": {
+          "zh": "阿根廷彭巴草原鄉間",
+          "en": "Argentine Countryside"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "門多薩（Mendoza）葡萄園豐收景致——呼應每年盛大舉辦的葡萄採收節慶典",
+          "en": "Lush Mendoza Vineyard Harvest Landscape, Heart of Fiesta de la Vendimia"
+        },
+        "location": {
+          "zh": "門多薩葡萄酒產區",
+          "en": "Mendoza Wine Region, Argentina"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "木板現切端上桌的經典阿根廷炭火烤牛排（Asado）飲食文化",
+          "en": "Slicing Traditional Argentine Asado Grilled Steak on a Wooden Board"
+        },
+        "location": {
+          "zh": "阿根廷烤肉餐桌",
+          "en": "Argentina"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1781041004842-4a3da9b5d35f?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界自然遺產伊瓜蘇國家公園（Iguazú）氣勢磅礴的跨國巨型瀑布群",
+          "en": "Roaring Cascades of Iguazú Falls, UNESCO World Natural Heritage Site"
+        },
+        "location": {
+          "zh": "米西奧內斯省伊瓜蘇",
+          "en": "Iguazú National Park, Misiones"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-08-25",
+        "source": "駐阿根廷台北商務文化辦事處",
+        "title": {
+          "zh": "「2026 年巴西暨拉丁美洲深度開發團」訪問阿根廷　駐處攜手臺商會拓銷雙邊商機",
+          "en": "2026 Taiwan Trade Mission Visits Argentina for Business Matchmaking and Bilateral Reception"
+        },
+        "summary": {
+          "zh": "外貿協會籌組之深度開發團於 2026 年 8 月訪問布宜諾斯艾利斯，與我駐阿根廷代表處及阿根廷臺灣商會共同舉辦歡迎暨商務媒合晚宴，聚焦資通訊、機械與汽配採購。",
+          "en": "Taiwan's August 2026 Latin America trade mission visited Buenos Aires alongside TECO Argentina and the Taiwanese Chamber of Commerce to expand ICT, machinery, and auto-parts matchmaking."
+        },
+        "url": "https://www.roc-taiwan.org/ar/post/27079.html"
+      },
+      {
+        "date": "2026-10-15",
+        "source": "臺北市進出口商業同業公會 (IEAT)",
+        "title": {
+          "zh": "包括阿根廷等 11 國媒體團訪臺北市進出口公會 共探經貿合作與採購媒合新契機",
+          "en": "Media Representatives from 11 Countries Including Argentina Gather at IEAT to Explore Trade Opportunities"
+        },
+        "summary": {
+          "zh": "來自阿根廷等多國重要財經媒體代表團赴臺參訪臺北市進出口商業同業公會（IEAT），了解臺灣產業供應鏈優勢並強化臺阿商會與經貿公關交流。",
+          "en": "An international press delegation including Argentine media representatives visited IEAT in Taipei to highlight Taiwanese supply chains and strengthen Taiwan-Argentina trade dialogue."
+        },
+        "url": "https://www.ieatpe.org.tw/en/ME_view.aspx?no=5035"
+      }
+    ]
+  },
+  "chile": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1707168119612-49cc9296b4ad?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "南美第一高樓科斯塔內拉中心（Costanera Center）與背後白雪皚皚的安地斯山脈",
+          "en": "Santiago Skyline Featuring Costanera Center Against Snow-Capped Andes"
+        },
+        "location": {
+          "zh": "智利聖地牙哥",
+          "en": "Santiago, Chile"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1557568737-d2a993cca38a?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "巴塔哥尼亞卡雷拉將軍湖經千年水蝕雕琢而成的天然大理石洞穴（Marble Caves）",
+          "en": "Swirling Azure Waters Inside the Marble Caves of Chilean Patagonia"
+        },
+        "location": {
+          "zh": "艾森大區大理石洞穴",
+          "en": "Marble Caves, Patagonia, Chile"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1777824254186-750f7125b5a3?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "聖佩德羅德阿塔卡馬泥磚古村街道與遠方利坎卡武爾火山",
+          "en": "Adobe village street in San Pedro de Atacama with Licancabur Volcano at sunrise"
+        },
+        "location": {
+          "zh": "聖佩德羅德阿塔卡馬（智利）",
+          "en": "San Pedro de Atacama, Chile"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1665254726244-d774c02759db?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "太平洋山海港城瓦爾帕萊索依山而建的繽紛彩繪屋舍與斜坡街道日常",
+          "en": "Vibrant Hillside Houses and Cobblestone Streets of Valparaíso"
+        },
+        "location": {
+          "zh": "瓦爾帕萊索港城",
+          "en": "Valparaíso, Chile"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1729264905405-cbee8a83f9dd?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "聖佩德羅德阿他加馬高原小鎮傳統市集攤位與居民往來風貌",
+          "en": "Traditional Artisanal Market Stalls and Daily Life in San Pedro de Atacama"
+        },
+        "location": {
+          "zh": "聖佩德羅德阿他加馬",
+          "en": "San Pedro de Atacama, Chile"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1590174067382-dc4c2c1e4c5d?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "南太平洋復活節島拉帕努伊原住民族文化傳承與慶典場域意象",
+          "en": "Rapa Nui Cultural Heritage Site Honored During Tapati Rapa Nui Celebrations"
+        },
+        "location": {
+          "zh": "復活節島拉帕努伊",
+          "en": "Rapa Nui (Easter Island), Chile"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1546970361-407ddc8053fc?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "智利純淨冷冽南太平洋海域孕育的香煎大西洋鮭魚——臺灣餐桌最常見的高品質海產之一",
+          "en": "Pan-Seared Chilean Salmon, a Flagship Seafood Export Enjoyed Across Taiwan"
+        },
+        "location": {
+          "zh": "智利沿海美食",
+          "en": "Chile"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1785535865186-e649bee66231?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界遺產拉帕努伊國家公園阿胡通加里基（Ahu Tongariki）十五尊巨型摩艾石像",
+          "en": "Fifteen Monolithic Moai Statues at Ahu Tongariki, Rapa Nui UNESCO World Heritage"
+        },
+        "location": {
+          "zh": "復活節島阿胡通加里基",
+          "en": "Ahu Tongariki, Rapa Nui"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-08-27",
+        "source": "El Mercurio (Emol)",
+        "title": {
+          "zh": "2026 臺灣商務代表團赴智利聖地牙哥舉辦大型經貿洽談會",
+          "en": "Taiwanese Trade Delegation Visits Chile for 2026 Business Matchmaking"
+        },
+        "summary": {
+          "zh": "由經濟部國際貿易署與外貿協會籌組、近 30 家臺灣電子、機械、汽配與自行車企業組成的代表團，於 2026 年 8 月 27 日在聖地牙哥舉行「2026 臺智商務洽談會」拓展雙邊盟約與採購商機。",
+          "en": "Organized by TITA and TAITRA, nearly 30 Taiwanese electronics, machinery, and auto-parts firms met Chilean buyers at the 'Rueda de Negocios Taiwán-Chile 2026' in Santiago on August 27, 2026."
+        },
+        "url": "https://proyectosespeciales.emol.com/delegacion-comercial-de-taiwan-visitara-chile-para-buscar-oportunidades-de-negocios-con-empresas-chilenas/"
+      },
+      {
+        "date": "2026-01-16",
+        "source": "駐智利台北經濟文化辦事處",
+        "title": {
+          "zh": "駐智利代表處公告 2026 年度「外交部臺灣獎學金」開放智利青年申請",
+          "en": "TECO in Chile Opens Applications for 2026 MOFA Taiwan Scholarship (Beca Taiwán)"
+        },
+        "summary": {
+          "zh": "駐智利代表處於 2026 年初啟動 2026 學年度臺灣獎學金甄選計畫，鼓勵智利優秀青年學子赴臺攻讀科技、經貿與人文學位，厚植雙邊高教交流基礎。",
+          "en": "The Taipei Economic and Cultural Office in Chile launched its 2026 MOFA Taiwan Scholarship cohort, inviting Chilean students to pursue degrees and cultural exchange in Taiwan."
+        },
+        "url": "https://www.roc-taiwan.org/cl_es/post/19515.html"
+      }
+    ]
+  },
+  "peru": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1791833093825-c7bdb5650425?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "利馬武器廣場（Plaza Mayor）歷史主教座堂與經典木造陽台殖民地標",
+          "en": "Historic Cathedral and Colonial Architecture at Plaza Mayor in Lima"
+        },
+        "location": {
+          "zh": "秘魯利馬歷史中心",
+          "en": "Plaza Mayor, Lima"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1773438298830-49ff735df3dc?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "秘魯伊卡沙漠環抱的翡翠綠洲——瓦卡奇納（Huacachina）沙丘奇景",
+          "en": "Desert Oasis of Huacachina Surrounded by Towering Sand Dunes in Ica, Peru"
+        },
+        "location": {
+          "zh": "伊卡大區瓦卡奇納",
+          "en": "Huacachina, Ica Region"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1760726361546-dcf52a0bb5da?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "印加古都庫斯科街頭色彩絢麗的安地斯傳統織品與民俗服飾文化",
+          "en": "Vibrant Traditional Andean Attire and Woven Textiles in Cusco, Peru"
+        },
+        "location": {
+          "zh": "庫斯科古城",
+          "en": "Cusco, Peru"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1773060431648-cbe89def20fd?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "庫斯科保存完好的印加基石鵝卵石巷弄與山城漫步日常",
+          "en": "Historic Inca-Foundation Cobblestone Streets and Daily Walkers in Cusco"
+        },
+        "location": {
+          "zh": "庫斯科老城街區",
+          "en": "Cusco Historic District"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1787929761232-729ab57ae781?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "阿雷基帕高地身著傳統服飾的秘魯原住民婦女與溫馴白色羊駝相伴",
+          "en": "Peruvian Woman in Traditional Andean Dress with a White Alpaca in Arequipa"
+        },
+        "location": {
+          "zh": "秘魯阿雷基帕",
+          "en": "Arequipa, Peru"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1561503152-fda6a4423b86?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "庫斯科「太陽祭」（Inti Raymi）傳統華麗祭典服飾與印加文化演繹",
+          "en": "Traditional Ceremonial Costumes Celebrating Inti Raymi (Festival of the Sun) in Cusco"
+        },
+        "location": {
+          "zh": "庫斯科太陽祭會場",
+          "en": "Cusco, Peru"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1761314036542-6570ef45dbb3?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "秘魯國菜檸檬醃生魚（Ceviche）——融合安地斯玉米、地瓜與太平洋鮮魚的經典滋味",
+          "en": "Authentic Peruvian Ceviche Prepared with Fresh Citrus, Chili, and Andean Corn"
+        },
+        "location": {
+          "zh": "秘魯利馬",
+          "en": "Lima, Peru"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1532996152552-eaffc4edfc1a?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界文化與自然雙遺產——雲霧環繞的馬丘比丘安地斯古城",
+          "en": "Ancient Inca Citadel of Machu Picchu Nestled in Cloud-Forested Peaks (UNESCO)"
+        },
+        "location": {
+          "zh": "熱水鎮／馬丘比丘",
+          "en": "Aguas Calientes / Machu Picchu"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-06-07",
+        "source": "SENAJU (Gob.pe)",
+        "title": {
+          "zh": "秘魯國家青年局遴選青年代表赴臺北參加「2026 APEC 青年參與工作坊」",
+          "en": "Peru Selects Youth Delegate for 2026 APEC Youth Engagement Workshop in Taipei"
+        },
+        "summary": {
+          "zh": "秘魯教育部轄下國家青年局（SENAJU）於 2026 年 6 月啟動公開甄選，推派秘魯大專青年代表於 6 月 30 日至 7 月 3 日赴臺北出席 APEC 青年參與工作坊，強化數位創新與跨文化領導力交流。",
+          "en": "Peru's National Secretariat of Youth (SENAJU) organized a June 2026 national selection sending a Peruvian university delegate to Taipei for the APEC Youth Engagement Workshop (June 30–July 3, 2026)."
+        },
+        "url": "https://juventud.gob.pe/apec-youth-engagement-workshop-2026-connectivity-and-partnerships-for-openness-innovation-and-cooperation/"
+      },
+      {
+        "date": "2026-07-05",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "外交部發布駐秘魯代表盧朝睿新任命 持續強化臺秘經貿與觀光連結",
+          "en": "Taiwan appoints new envoy to Peru alongside diplomatic reshuffle"
+        },
+        "summary": {
+          "zh": "行政院與外交部於 2026 年 7 月核定駐外人事調整，由拉美司副司長盧朝睿出任駐秘魯代表，領銜深化雙邊商務、觀光博覽與青年培育互動。",
+          "en": "Taiwan appointed veteran diplomat Lu Chao-jui as Taipei's new representative to Peru in July 2026 to advance commercial, tourism, and youth exchanges."
+        },
+        "url": "https://focustaiwan.tw/politics/202607050003"
+      }
+    ]
+  },
+  "south-africa": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1698432760737-4a047a44f04d?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "開普敦波卡普（Bo-Kaap）歷史街區極具代表性的粉彩繽紛屋舍地標",
+          "en": "Vibrant Multi-Colored Historic Houses of Bo-Kaap in Cape Town"
+        },
+        "location": {
+          "zh": "開普敦波卡普區",
+          "en": "Bo-Kaap, Cape Town"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625750010410-a9359021775c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "普馬蘭加省布萊德河峽谷（Blyde River Canyon）全球最大綠色峽谷壯麗山河",
+          "en": "Dramatic Green Peaks and River Bend of Blyde River Canyon, South Africa"
+        },
+        "location": {
+          "zh": "布萊德河峽谷自然保護區",
+          "en": "Blyde River Canyon, Mpumalanga"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1707954784055-ab5eb57d7c76?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "誇祖魯-納塔爾省祖魯族（Zulu）女性身著傳統珠飾服裝展現民族舞蹈文化",
+          "en": "Zulu Nation Woman Performing Traditional Heritage Dance in KwaZulu-Natal"
+        },
+        "location": {
+          "zh": "誇祖魯-納塔爾省",
+          "en": "KwaZulu-Natal, South Africa"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1636706519609-988babca3dd5?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "南非最大經濟與金融都會約翰尼斯堡現代商辦高樓天際線",
+          "en": "Modern Commercial Skyline of Johannesburg, South Africa's Economic Hub"
+        },
+        "location": {
+          "zh": "約翰尼斯堡",
+          "en": "Johannesburg, South Africa"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1561406636-b80293969660?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "約翰尼斯堡街頭展現「彩虹國度」溫暖笑容與自信風采的南非青年人像",
+          "en": "Smiling South African Woman Portrait in Johannesburg"
+        },
+        "location": {
+          "zh": "約翰尼斯堡人文街區",
+          "en": "Johannesburg, South Africa"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1707955076751-057d952c3524?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "南非遺產日（Heritage Day）期間民眾身穿各族傳統服飾齊聚歡慶多元文化",
+          "en": "Community Celebration in Traditional South African Heritage Attire"
+        },
+        "location": {
+          "zh": "南非文化慶典",
+          "en": "South Africa"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1617525561181-f99162258a9c?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "南非全民社交飲食儀式「Braai」——親友圍聚炭火直烤肉排與手工香腸",
+          "en": "Traditional South African Braai Wood-Fired Barbecue Over Glowing Coals"
+        },
+        "location": {
+          "zh": "南非烤肉文化",
+          "en": "South Africa"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1663409575113-788c85f18670?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "聯合國世界自然遺產「開普植物區」核心——開普敦克斯騰伯斯國家植物園",
+          "en": "Kirstenbosch Botanical Garden Within the UNESCO Cape Floral Region"
+        },
+        "location": {
+          "zh": "開普敦克斯騰伯斯",
+          "en": "Kirstenbosch, Cape Town"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-11-16",
+        "source": "Polity.org.za",
+        "title": {
+          "zh": "南非外長向國會證實：臺灣駐普利托利亞代表處持續正常運作拒絕遷館",
+          "en": "Taiwan 'Ignores' South Africa's Demand to Move Pretoria Office"
+        },
+        "summary": {
+          "zh": "南非國際關係暨合作部長拉莫拉（Ronald Lamola）於 2026 年 11 月書面答詢國會表示，儘管南非政府片面更名並要求遷往約翰尼斯堡，臺駐普利托利亞代表處仍維持原址運作與法定權益。",
+          "en": "South African Foreign Minister Ronald Lamola informed Parliament in November 2026 that Taiwan's representative office remains fully operational in Pretoria despite unilateral relocation notices."
+        },
+        "url": "https://www.polity.org.za/article/taiwan-ignores-south-africas-demand-to-move-pretoria-office-2026-11-16"
+      },
+      {
+        "date": "2026-11-17",
+        "source": "Taipei Times",
+        "title": {
+          "zh": "臺駐南非代表處維持普利托利亞運作 憲法產權條款凸顯外交協商焦點",
+          "en": "Taiwan ignores S Africa's demand to move its office"
+        },
+        "summary": {
+          "zh": "《台北時報》報導南非外長向國會坦言，由於臺灣合法持有普利托利亞館舍產權並受憲法保護，臺斐代表處仍維持原址運作並就雙邊協商架構持續交涉。",
+          "en": "Taipei Times reported that Taiwan's mission remains operational in Pretoria as constitutional property protections complicate South Africa's unilateral relocation notice."
+        },
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/17/2003867878"
+      }
+    ]
+  },
+  "nigeria": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1773130148804-4ddc65364b2c?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "矗立於奈及利亞首都阿布賈邊緣、高逾四百公尺的天然花崗岩地標阿索岩（Aso Rock）",
+          "en": "Monumental Granite Monolith of Aso Rock Overlooking Abuja, Nigeria"
+        },
+        "location": {
+          "zh": "奈及利亞阿布賈",
+          "en": "Aso Rock, Abuja"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1620246403934-c59cbf041bbe?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "奈及利亞熱帶高地林間奔流而下的清新天然瀑布自然景觀",
+          "en": "Scenic Natural Waterfall Surrounded by Lush Greenery in Nigeria"
+        },
+        "location": {
+          "zh": "奈及利亞自然瀑布區",
+          "en": "Nigeria"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1763823132521-72f373850de2?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "展現奈及利亞精緻刺繡織紋與傳統頭飾禮服的當代民族文化風采",
+          "en": "Portrait Showcasing Traditional Nigerian Embroidered Attire and Heritage"
+        },
+        "location": {
+          "zh": "奈及利亞",
+          "en": "Nigeria"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1745725428015-272c69bdbea4?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "西非商業心臟拉哥斯連結本島與大陸的卡特大橋（Carter Bridge）繁忙都會脈動",
+          "en": "Bustling Urban Traffic and Cityscape Across Carter Bridge in Lagos"
+        },
+        "location": {
+          "zh": "拉哥斯卡特大橋",
+          "en": "Carter Bridge, Lagos"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1655081430746-1b7179a3eb63?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "奈及利亞市集攤販與充滿活力、熙來攘往的庶民生活日常",
+          "en": "Vibrant Street Market Vendors and Everyday Life in Nigeria"
+        },
+        "location": {
+          "zh": "奈及利亞傳統市集",
+          "en": "Nigerian Market"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1615842046979-04758f282d12?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "拉哥斯現場音樂節奏表演者熱情擊鼓，展現 Afrobeats 音樂之都的節慶能量",
+          "en": "Live Percussionist Performing at a Music Concert in Lagos, Birthplace of Afrobeats"
+        },
+        "location": {
+          "zh": "奈及利亞拉哥斯",
+          "en": "Lagos, Nigeria"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1665332195309-9d75071138f0?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "西非飲食代表作——番茄香料悶煮而成的「喬洛夫飯」（Jollof Rice）佐炭烤鮮魚",
+          "en": "West African Jollof Rice Served with Grilled Fish and Traditional Sides"
+        },
+        "location": {
+          "zh": "奈及利亞料理",
+          "en": "Nigeria"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1688143029511-b37423aa60a2?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "奈及利亞約魯巴（Yoruba）傳統文化美學與盛裝精神，呼應奧孫-奧索博聖林遺產傳承",
+          "en": "Traditional Yoruba Cultural Attire Reflecting Heritage of Osun-Osogbo Sacred Grove"
+        },
+        "location": {
+          "zh": "奈及利亞西南部約魯巴文化區",
+          "en": "Southwestern Nigeria"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-02-02",
+        "source": "Vanguard News",
+        "title": {
+          "zh": "我駐奈及利亞代表劉翼平參訪奈及利亞大學 推動永續能源與研創合作",
+          "en": "Taiwanese Ambassador Tours UNN, Explores Research and Innovation Partnerships"
+        },
+        "summary": {
+          "zh": "我駐奈及利亞代表劉翼平於 2026 年 2 月訪問奈及利亞大學（UNN），考察再生能源卓越中心並商討成立「非洲與臺灣研究中心」、推進雙邊科研與高教交流。",
+          "en": "Taiwanese envoy Andy Yih-Ping Liu visited the University of Nigeria, Nsukka in February 2026 to explore joint energy research, tech innovation, and establishing an Africa-Taiwan Studies center."
+        },
+        "url": "https://www.vanguardngr.com/2026/02/taiwanese-ambassador-tours-unn-explores-research-innovation-partnerships/"
+      },
+      {
+        "date": "2026-11-12",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "焦點專題探討在臺奈及利亞社群與人道庇護處境 展現臺奈民間人文連結",
+          "en": "From Nigeria to Taiwan: Caught between home and refuge"
+        },
+        "summary": {
+          "zh": "《中央社 Focus Taiwan》於 2026 年 11 月深度報導在臺奈及利亞僑民與尋求庇護者故事，呈現臺奈商業往來之外在臺非裔社群的人文與生活面向。",
+          "en": "Focus Taiwan featured a November 2026 report on the Nigerian diaspora and asylum seekers in Taiwan, illuminating human and community links alongside bilateral trade."
+        },
+        "url": "https://focustaiwan.tw/society/202611120008"
+      }
+    ]
+  },
+  "somaliland": {
+    "diverseGallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1730714222751-eb1bbdea6f83?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "地標建築",
+          "en": "Landmark"
+        },
+        "caption": {
+          "zh": "夕陽餘暉映照下的索馬利蘭首都哈爾格薩（Hargeisa）城區與雙峰丘陵地標",
+          "en": "Golden Sunset Over Hargeisa Cityscape and Surrounding Hills, Somaliland"
+        },
+        "location": {
+          "zh": "索馬利蘭哈爾格薩",
+          "en": "Hargeisa, Somaliland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625062537044-7ffad2b6c041?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "自然景觀",
+          "en": "Nature"
+        },
+        "caption": {
+          "zh": "索馬利蘭謝赫山脈（Sheekh Mountains）層巒疊翠與乾燥高原奇景",
+          "en": "Scenic Ridges of the Sheekh Mountains in Northern Somaliland"
+        },
+        "location": {
+          "zh": "薩希勒省謝赫山區",
+          "en": "Sheekh Mountains, Somaliland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758745464235-ccb8c1253074?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "文化節慶",
+          "en": "Culture"
+        },
+        "caption": {
+          "zh": "索馬利亞與非洲之角傳統市集中琳琅滿目的香料與民俗商品攤位（區域文化意象）",
+          "en": "Colorful Traditional Spices and Goods at an Open-Air Regional Market"
+        },
+        "location": {
+          "zh": "非洲之角傳統市集",
+          "en": "Horn of Africa Market"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1596995301008-560632f8c97f?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "城市日常",
+          "en": "City Life"
+        },
+        "caption": {
+          "zh": "亞丁灣重要門戶柏培拉（Berbera）海岸與紅海貿易航道水域風貌",
+          "en": "Coastal Horizon and Gulf of Aden Shoreline at Berbera, Somaliland"
+        },
+        "location": {
+          "zh": "索馬利蘭柏培拉港",
+          "en": "Berbera, Somaliland"
+        },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1644727719514-9f60e6322507?auto=format&fit=crop&w=1200&q=80",
+        "category": {
+          "zh": "人文風貌",
+          "en": "People & Daily Life"
+        },
+        "caption": {
+          "zh": "夜幕降臨後哈爾格薩寧靜星空下的索馬利蘭居民剪影",
+          "en": "Resident Standing Beneath the Evening Sky in Hargeisa, Somaliland"
+        },
+        "location": {
+          "zh": "索馬利蘭哈爾格薩",
+          "en": "Hargeisa, Somaliland"
+        },
+        "credit": "Unsplash"
+      }
+    ],
+    "cultureEvidence": {
+      "festivals": {
+        "url": "https://images.unsplash.com/photo-1670554763934-a934ddea091f?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "東非與非洲之角歷史悠久的駱駝商旅與露天畜牧集會文化景觀",
+          "en": "Traditional East African Camel Gathering and Pastoral Heritage"
+        },
+        "location": {
+          "zh": "非洲之角高原",
+          "en": "Horn of Africa"
+        },
+        "credit": "Unsplash"
+      },
+      "cuisine": {
+        "url": "https://images.unsplash.com/photo-1762708156343-26472227daeb?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "索馬利蘭家常待客必備的荳蔻肉桂香料奶茶（Shaah）",
+          "en": "Fragrant Spiced Milk Tea (Shaah) Brewed with Cardamom and Cinnamon"
+        },
+        "location": {
+          "zh": "索馬利蘭茶文化",
+          "en": "Somaliland"
+        },
+        "credit": "Unsplash"
+      },
+      "worldHeritage": {
+        "url": "https://images.unsplash.com/photo-1772289935865-a3816489c85f?auto=format&fit=crop&w=1200&q=80",
+        "caption": {
+          "zh": "陽光映照的乾旱峽谷與遠古岩壁地貌——呼應哈爾格薩近郊拉阿斯吉爾新石器岩畫群地景",
+          "en": "Sunlit Arid Canyon Rock Formations Evocative of the Laas Geel Cave Site"
+        },
+        "location": {
+          "zh": "非洲之角乾燥岩層區",
+          "en": "Horn of Africa Rock Formations"
+        },
+        "credit": "Unsplash"
+      }
+    },
+    "envoyPhotoOverride": null,
+    "recentNews2026": [
+      {
+        "date": "2026-11-24",
+        "source": "Focus Taiwan (CNA)",
+        "title": {
+          "zh": "外交部宣布駐索馬利蘭代表人事新局　資深外交官接棒深化非洲之角夥伴關係",
+          "en": "Taiwan's Somaliland envoy to step down, successor named"
+        },
+        "summary": {
+          "zh": "外交部於 2026 年 11 月宣布資深外交官周學佑（Chou Shyue-yow）接替羅震華擔任駐索馬利蘭代表，持續推動醫衛、資通訊、農漁業與海事安全合作。",
+          "en": "Taiwan's MOFA appointed veteran diplomat Chou Shyue-yow as Taiwan's new representative to Somaliland in November 2026 to advance healthcare, tech, and maritime ties."
+        },
+        "url": "https://focustaiwan.tw/politics/202611240025"
+      },
+      {
+        "date": "2026-09-23",
+        "source": "Somaliland Standard",
+        "title": {
+          "zh": "索馬利蘭內政部長率團赴臺出席「世界災害管理聯盟」成立大會暨國際研討會",
+          "en": "Somaliland Participates in an International Conference on Disaster Management in Taiwan"
+        },
+        "summary": {
+          "zh": "索馬利蘭內政暨國安部長阿拉布於 2026 年 9 月率團訪臺，代表索國作為創始成員參與「世界災害管理聯盟」（WADM），並就醫療、糧食安全與應急防災體系展開交流。",
+          "en": "Led by Interior Minister Abdalle Mohamed Arab, Somaliland's delegation visited Taipei in September 2026 to join Taiwan's newly launched World Alliance for Disaster Management (WADM) and expand resilience ties."
+        },
+        "url": "https://somalilandstandard.com/somaliland-participates-in-an-international-conference-on-disaster-management-in-taiwan/"
+      }
+    ]
+  }
+}

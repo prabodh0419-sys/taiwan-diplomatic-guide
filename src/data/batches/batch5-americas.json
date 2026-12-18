@@ -1,0 +1,1027 @@
+[
+  {
+    "id": "canada",
+    "isoCode": "CA",
+    "name": { "zh": "加拿大", "en": "Canada" },
+    "officialName": { "zh": "加拿大", "en": "Canada" },
+    "region": { "id": "americas", "zh": "美洲", "en": "Americas" },
+    "flagColors": ["#D80621", "#FFFFFF", "#121212"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1986,
+      "establishedDate": "1986-10-01",
+      "missionName": {
+        "zh": "加拿大駐台北貿易辦事處",
+        "en": "Canadian Trade Office in Taipei (CTOT)"
+      },
+      "address": {
+        "zh": "臺北市信義區松智路 1 號 6 樓（華新麗華大樓）",
+        "en": "6F, No. 1, Songzhi Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 8723-3000",
+      "website": "https://www.international.gc.ca/country-pays/taiwan/taipei.aspx",
+      "services": [
+        { "zh": "加臺貿易投資與關鍵礦產合作", "en": "Trade, Investment & Critical Minerals" },
+        { "zh": "領事服務與赴加簽證諮詢", "en": "Consular & eTA Guidance" },
+        { "zh": "科技創新與潔淨能源交流", "en": "Clean Tech & AI Innovation" },
+        { "zh": "原住民族與教育文化交流", "en": "Indigenous & Education Exchange" }
+      ]
+    },
+    "tagline": {
+      "zh": "橫跨北美與極圈的資源與科技大國，與臺灣簽署投資促進及保障協議深化互信。",
+      "en": "Transcontinental G7 partner advancing clean energy, AI, FIPA investment ties, and Indigenous exchanges with Taiwan."
+    },
+    "summary": {
+      "zh": "加拿大駐台北貿易辦事處（CTOT）自 1986 年設立以來，持續推動臺加經貿、潔淨科技、醫療生技與原住民族文化交流。雙方已完成簽署《投資促進及保障協議》（FIPA），在半導體供應鏈韌性、AI 研發與印太夥伴合作成果亮眼。",
+      "en": "Operating since 1986, the Canadian Trade Office in Taipei anchors strong Canada–Taiwan relations across clean energy, AI, aerospace, and Indigenous cultural ties, highlighted by the landmark Foreign Investment Promotion and Protection Arrangement (FIPA)."
+    },
+    "tags": [
+      { "zh": "臺加 FIPA", "en": "Taiwan-Canada FIPA" },
+      { "zh": "潔淨能源與 AI", "en": "Clean Tech & AI" },
+      { "zh": "自然奇景", "en": "Rocky Mountains" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1503635351734-789250a2ad23?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "多倫多市中心天際線與加拿大國家電視塔（CN Tower）",
+          "en": "Downtown Toronto Skyline and the Iconic CN Tower"
+        },
+        "location": { "zh": "安大略省多倫多", "en": "Toronto, Ontario" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1535776142635-8fa180c46af7?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "從安大略湖畔遠眺多倫多港灣都市景觀",
+          "en": "Toronto Waterfront Skyline Viewed from Toronto Islands"
+        },
+        "location": { "zh": "安大略湖畔", "en": "Lake Ontario, Toronto" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1638848424383-c59f174814ac?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "班夫國家公園露易絲湖碧綠湖水與洛磯山雪峰",
+          "en": "Turquoise Waters of Lake Louise in Banff National Park"
+        },
+        "location": { "zh": "亞伯達省班夫", "en": "Banff, Alberta" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "北美洲北部，南與美國接壤，東臨大西洋、西瀕太平洋、北接北極海",
+          "en": "Northern North America, bordered by the U.S. and three oceans: Atlantic, Pacific, and Arctic"
+        },
+        "area": { "zh": "9,984,670 平方公里（世界領土面積第二大國）", "en": "9,984,670 km² (World's 2nd largest country)" },
+        "climate": {
+          "zh": "溫哥華沿海溫潤、內陸草原四季分明、北部亞北極帶冬季銀白壯闊",
+          "en": "Mild oceanic Pacific coast, continental four-season interior, and subarctic/arctic north"
+        },
+        "capital": { "zh": "渥太華", "en": "Ottawa" }
+      },
+      "demographics": {
+        "population": { "zh": "約 4,100 萬人", "en": "Approx. 41.0 Million" },
+        "ethnicGroups": {
+          "zh": "多元文化馬賽克社會：英法裔、亞裔（含龐大臺裔社群）及原住民族（第一民族、因紐特人、梅蒂斯人）",
+          "en": "Multicultural society spanning European, Asian (large Taiwanese-Canadian community), and Indigenous peoples"
+        },
+        "officialLanguages": {
+          "zh": "英語與法語（聯邦雙語官方體制）",
+          "en": "English & French (Official federal bilingualism)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 2.2 兆美元（G7 核心工業國）", "en": "Approx. US$2.2 Trillion (G7 Economy)" },
+        "mainIndustries": {
+          "zh": "關鍵礦產與能源、人工智慧研發、航太製造、林業農產、金融與影視製作",
+          "en": "Critical minerals & energy, AI research, aerospace, forestry, agriculture, and financial services"
+        },
+        "currency": { "zh": "加拿大元 (CAD)", "en": "Canadian Dollar (CAD)" },
+        "taiwanTradeHighlight": {
+          "zh": "臺加簽署《投資促進及保障協議》（FIPA）並啟動供應鏈韌性合作，臺灣長期進口加拿大穀物、木漿與潔淨能源設備",
+          "en": "Guided by the Canada–Taiwan FIPA, bilateral cooperation covers supply-chain resilience, AI, critical minerals, and agri-food trade"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "加拿大國慶日（7 月 1 日）、多倫多國際影展（TIFF）與魁北克冬季嘉年華",
+          "en": "Canada Day (July 1), Toronto International Film Festival (TIFF), and Quebec Winter Carnival"
+        },
+        "cuisine": {
+          "zh": "楓糖漿料理、魁北克肉汁起司薯條（Poutine）、煙燻鮭魚與冰酒（Icewine）",
+          "en": "Pure maple syrup, Quebec Poutine, Pacific smoked salmon, and Niagara Icewine"
+        },
+        "worldHeritage": {
+          "zh": "加拿大洛磯山脈公園群、魁北克老城區、恐龍省立公園等 22 處世界遺產",
+          "en": "22 UNESCO World Heritage Sites including Canadian Rocky Mountain Parks and Historic Québec"
+        },
+        "funFact": {
+          "zh": "擁有全球最長海岸線（逾 20 萬公里）與超過 200 萬座天然湖泊；亦是發明籃球（奈史密斯）與胰島素的重要國度",
+          "en": "Boasts the world's longest coastline and over 2 million lakes; birthplace of basketball, insulin, and the Canadarm"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "加拿大駐台北貿易辦事處代表", "en": "Executive Director, Canadian Trade Office in Taipei" },
+      "name": { "zh": "何曼麗", "en": "Marie-Louise Hannan" },
+      "initials": "MH",
+      "photoUrl": null,
+      "arrivalYear": 2025,
+      "arrivalDetail": {
+        "zh": "2025 年 9 月就任代表（曾於 2001–2005 年駐臺，二度派駐臺灣）",
+        "en": "Assumed office in Sep 2025 (2nd posting to Taiwan after serving in Taipei 2001–2005)"
+      },
+      "education": {
+        "zh": "麥基爾大學語言學與東亞研究雙聯榮譽學士、蒙特婁大學語言學碩士（曾於杭州與國立臺灣師範大學研習中文）",
+        "en": "B.A. Joint Honours (McGill Univ.); M.A. in Linguistics (Univ. de Montréal); Mandarin studies at NTNU Taipei"
+      },
+      "careerTimeline": [
+        {
+          "period": "1997–2009",
+          "role": {
+            "zh": "1997 年加入加拿大外交體系，先後派駐馬來西亞、臺灣（2001–2005）及美國波士頓",
+            "en": "Joined Canadian Foreign Service (1997); posted to Malaysia, Taipei (2001–2005), Boston, and India"
+          }
+        },
+        {
+          "period": "2013–2016",
+          "role": {
+            "zh": "擔任加拿大駐雪梨總領事館領事暨資深商務專員",
+            "en": "Consul and Senior Trade Commissioner at the Canadian Consulate General in Sydney"
+          }
+        },
+        {
+          "period": "2016–2025",
+          "role": {
+            "zh": "出任加拿大駐東協（ASEAN）大使，後返部擔任加拿大全球事務部南亞司司長",
+            "en": "Ambassador of Canada to ASEAN (Jakarta) and later Director General of South Asia Division"
+          }
+        },
+        {
+          "period": "2025.09–現今",
+          "role": {
+            "zh": "就任加拿大駐台北貿易辦事處代表，推動臺加 FIPA 落實與潔淨科技、印太夥伴合作",
+            "en": "Executive Director of CTOT, advancing FIPA implementation, clean tech & Indo-Pacific ties"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "mexico",
+    "isoCode": "MX",
+    "name": { "zh": "墨西哥", "en": "Mexico" },
+    "officialName": { "zh": "墨西哥合眾國", "en": "United Mexican States" },
+    "region": { "id": "americas", "zh": "美洲", "en": "Americas" },
+    "flagColors": ["#006847", "#FFFFFF", "#CE1126"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1991,
+      "establishedDate": "1991-06-01",
+      "missionName": {
+        "zh": "墨西哥商務簽證文件暨文化辦事處",
+        "en": "Mexican Trade Services Documentation and Cultural Office"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 15 樓 1501、1502、1514 室（國貿大樓）",
+        "en": "Suites 1501–1502 & 1514, 15F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2757-6566",
+      "website": "https://oficinaenlace.sre.gob.mx/taiwan/",
+      "services": [
+        { "zh": "赴墨簽證與文件驗證", "en": "Mexico Visas & Legalization" },
+        { "zh": "臺墨電子製造與供應鏈媒合", "en": "Nearshoring & Electronics Trade" },
+        { "zh": "墨西哥公民領務協助", "en": "Mexican Citizen Services" },
+        { "zh": "拉美文化與美食藝術推廣", "en": "Cultural & Gastronomic Promotion" }
+      ]
+    },
+    "tagline": {
+      "zh": "拉丁美洲製造樞紐與千年阿茲特克文化之都，與臺灣在近岸電子製造與農產貿易密切連結。",
+      "en": "Latin American manufacturing powerhouse and ancient cultural jewel linked with Taiwan in electronics nearshoring and trade."
+    },
+    "summary": {
+      "zh": "墨西哥為臺灣在拉丁美洲最重要經貿夥伴之一，眾多臺灣電子與資通訊大廠於墨國北部設立北美製造基地。駐臺辦事處同時肩負領務簽證、商務媒合與墨西哥文化推廣任務。",
+      "en": "Mexico is one of Taiwan's largest economic partners in Latin America, hosting major Taiwanese electronics and server manufacturing hubs serving North America. Its Taipei office manages visas, consular affairs, and rich cultural exchanges."
+    },
+    "tags": [
+      { "zh": "北美近岸製造", "en": "Nearshoring Hub" },
+      { "zh": "馬雅與阿茲特克", "en": "Ancient Civilizations" },
+      { "zh": "亡靈節文化", "en": "Día de los Muertos" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "猶加敦半島奇琴伊察庫庫爾坎馬雅金字塔（世界新七大奇景）",
+          "en": "El Castillo Mayan Pyramid at Chichén Itzá, Yucatán"
+        },
+        "location": { "zh": "猶加敦州奇琴伊察", "en": "Chichén Itzá, Yucatán" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1493794179168-82ca7cb00437?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "墨西哥城歷史街區色彩繽紛的建築與城市活力",
+          "en": "Vibrant Historic Streets and Architecture of Mexico City"
+        },
+        "location": { "zh": "墨西哥城", "en": "Mexico City" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1722110267605-361d660544a2?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "瓦哈卡聖多明哥教堂與殖民巴洛克文化遺產",
+          "en": "Templo de Santo Domingo de Guzmán in Oaxaca"
+        },
+        "location": { "zh": "瓦哈卡州", "en": "Oaxaca, Mexico" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "北美洲南部，北接美國、東南鄰瓜地馬拉與貝里斯，西臨太平洋、東瀕墨西哥灣",
+          "en": "Southern North America, bordering the U.S., Guatemala, and Belize between two oceans"
+        },
+        "area": { "zh": "1,964,375 平方公里（全球第 13 大國）", "en": "1,964,375 km² (13th largest country)" },
+        "climate": {
+          "zh": "橫跨北部乾燥沙漠、中部高原四季如春至南部熱帶雨林與海岸",
+          "en": "Arid northern deserts, mild temperate central highlands, and lush tropical southern coasts"
+        },
+        "capital": { "zh": "墨西哥城", "en": "Mexico City" }
+      },
+      "demographics": {
+        "population": { "zh": "約 1 億 3,000 萬人（全球最大西語人口國）", "en": "Approx. 130 Million (Largest Spanish-speaking nation)" },
+        "ethnicGroups": {
+          "zh": "麥士蒂索混血族群（逾 60%）、納瓦與馬雅等多元原住民族（逾 20%）及歐裔",
+          "en": "Mestizo majority (>60%), diverse Indigenous peoples (>20% incl. Nahua & Maya), and European heritage"
+        },
+        "officialLanguages": {
+          "zh": "西班牙語（事實上國語）及憲法保障之 68 種原住民族語言",
+          "en": "Spanish alongside 68 constitutionally recognized Indigenous languages"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 1.8 兆美元（拉丁美洲第二大經濟體）", "en": "Approx. US$1.8 Trillion (2nd largest in Latin America)" },
+        "mainIndustries": {
+          "zh": "電子資通訊組裝、汽車與航太製造、石油化工、食品農產（酪梨與龍舌蘭）及觀光",
+          "en": "Electronics & server assembly, automotive, aerospace, petrochemicals, agribusiness & tourism"
+        },
+        "currency": { "zh": "墨西哥披索 (MXN)", "en": "Mexican Peso (MXN)" },
+        "taiwanTradeHighlight": {
+          "zh": "墨國為臺灣在拉美最大貿易與投資夥伴國，鴻海、緯創、和碩等臺商在當地深耕 AI 伺服器與車電聚落",
+          "en": "Taiwan's #1 trade and investment partner in Latin America, hosting major Taiwanese AI server and automotive electronics hubs"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "亡靈節（Día de los Muertos，聯合國無形文化遺產）與瓦哈卡蓋拉蓋查節",
+          "en": "Día de los Muertos (Day of the Dead, UNESCO Intangible Heritage) & Guelaguetza Festival"
+        },
+        "cuisine": {
+          "zh": "傳統墨西哥料理（UNESCO 無形文化遺產）——塔可餅（Tacos）、莫雷醬（Mole）與酪梨醬",
+          "en": "Traditional Mexican Cuisine (UNESCO Heritage): Tacos, Oaxacan Mole, Tamales & Guacamole"
+        },
+        "worldHeritage": {
+          "zh": "奇琴伊察、特奧蒂瓦坎古城與瓦哈卡歷史中心等 35 處世界遺產（美洲最多）",
+          "en": "35 UNESCO World Heritage Sites (most in the Americas), including Chichén Itzá and Teotihuacán"
+        },
+        "funFact": {
+          "zh": "巧克力（可可）、玉米、番茄與辣椒皆源自古代墨西哥中美洲文明，並為世界帶來了經典的彩色萬壽菊文化",
+          "en": "Ancient Mesoamerica in Mexico gifted the world chocolate (cacao), maize, chili peppers, and avocados"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "墨西哥商務簽證文件暨文化辦事處處長", "en": "Director / Head of Office (Minister)" },
+      "name": { "zh": "拉里奧斯", "en": "José Antonio Larios Ponce" },
+      "initials": "JL",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年 10 月接任墨西哥駐臺辦事處處長（具公使銜資深職業外交官）",
+        "en": "Assumed duties as Head of Office in Taipei in Oct 2026 (Minister-rank career diplomat)"
+      },
+      "education": {
+        "zh": "法學學士與碩士學位，墨西哥外交部外交學院（SRE）職業外交官培訓體系出身",
+        "en": "Law Degree & Master's Degree; Career Officer of the Mexican Foreign Service (SRE)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2008–2012",
+          "role": {
+            "zh": "歷任墨西哥駐洛杉磯、紐約、葡萄牙與摩洛哥外交職務，並任外交部領務保護局區域主任",
+            "en": "Posted to Los Angeles, New York, Portugal & Morocco; Area Director for Consular Protection at SRE"
+          }
+        },
+        {
+          "period": "2012–2018",
+          "role": {
+            "zh": "擔任墨西哥駐美國聖安東尼奧總領事館副總領事",
+            "en": "Deputy Consul at the Consulate General of Mexico in San Antonio, Texas"
+          }
+        },
+        {
+          "period": "2018–2023",
+          "role": {
+            "zh": "出任墨西哥駐亞利桑那州尤馬領事館館長",
+            "en": "Head / Consul of Mexico in Yuma, Arizona"
+          }
+        },
+        {
+          "period": "2023–2026.10",
+          "role": {
+            "zh": "任駐阿聯阿布達比大使館館務兼政務主管後，2026 年履新墨西哥駐臺辦事處處長",
+            "en": "Head of Chancery & Political Affairs in Abu Dhabi before assuming office in Taipei in Oct 2026"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "brazil",
+    "isoCode": "BR",
+    "name": { "zh": "巴西", "en": "Brazil" },
+    "officialName": { "zh": "巴西聯邦共和國", "en": "Federative Republic of Brazil" },
+    "region": { "id": "americas", "zh": "美洲", "en": "Americas" },
+    "flagColors": ["#009739", "#FEDD00", "#012169"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1990,
+      "establishedDate": "1990-03-27",
+      "missionName": {
+        "zh": "巴西商務辦事處",
+        "en": "Commercial Office of Brazil to Taipei"
+      },
+      "address": {
+        "zh": "臺北市士林區德行西路 45 號 2 樓（僑馥經貿大樓）",
+        "en": "2F, No. 45, Dexing W. Rd., Shilin Dist., Taipei"
+      },
+      "phone": "(02) 2835-7388",
+      "website": "https://www.gov.br/mre/pt-br/escritorio-taipe",
+      "services": [
+        { "zh": "赴巴簽證與領務文件", "en": "Visas & Consular Legalization" },
+        { "zh": "臺巴農產咖啡與鐵礦貿易", "en": "Agribusiness, Coffee & Commodities" },
+        { "zh": "巴西僑務與商會連結", "en": "Brazilian Diaspora & Business Support" },
+        { "zh": "葡語文化與音樂交流", "en": "Portuguese Language & Culture" }
+      ]
+    },
+    "tagline": {
+      "zh": "南美洲最大經濟體與亞馬遜綠肺之國，咖啡、農產與森巴音樂文化深植臺灣日常。",
+      "en": "South America's largest economy and biodiversity titan connecting with Taiwan via coffee, commodities, and vibrant culture."
+    },
+    "summary": {
+      "zh": "巴西商務辦事處自 1990 年設立以來，持續促進臺巴農漁業大宗物資、精品咖啡豆與工業零件貿易往來，並推動嘉年華藝術、巴薩諾瓦音樂與數萬名臺巴雙邊社群的文化交流。",
+      "en": "Established in Taipei in 1990, the Commercial Office of Brazil fosters vital trade in soybeans, specialty coffee, beef, iron ore, and Taiwanese electronics, alongside lively cultural and Portuguese-language ties."
+    },
+    "tags": [
+      { "zh": "南美最大經濟體", "en": "LatAm Powerhouse" },
+      { "zh": "全球最大咖啡產國", "en": "Coffee Giant" },
+      { "zh": "亞馬遜與嘉年華", "en": "Amazon & Carnival" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "里約熱內盧科科瓦多山頂救世基督像俯瞰海灣",
+          "en": "Christ the Redeemer Overlooking Rio de Janeiro Bay"
+        },
+        "location": { "zh": "里約熱內盧", "en": "Rio de Janeiro" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1643400813604-b3877e0c4db9?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "鳥瞰科帕卡巴納海灘經典黑白波浪人行步道",
+          "en": "Aerial View of Copacabana Beach Promenade in Rio"
+        },
+        "location": { "zh": "科帕卡巴納海灘", "en": "Copacabana, Rio" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1656288227844-3de5a17af874?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "伊瓜蘇國家公園萬馬奔騰的熱帶雨林瀑布群",
+          "en": "Iguazu Falls Surrounded by Subtropical Rainforest"
+        },
+        "location": { "zh": "巴拉那州伊瓜蘇", "en": "Iguazu Falls, Paraná" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "南美洲東部，佔據近半個南美大陸面積，東臨大西洋，與除智利、厄瓜多外所有南美國接壤",
+          "en": "Eastern South America covering nearly half the continent, bordering every South American nation except Chile and Ecuador"
+        },
+        "area": { "zh": "8,515,767 平方公里（世界面積第五大國）", "en": "8,515,767 km² (5th largest country)" },
+        "climate": {
+          "zh": "北部亞馬遜盆地為熱帶雨林氣候，中部高地為熱帶草原，南部則呈四季宜人的亞熱帶氣候",
+          "en": "Equatorial Amazon rainforest in the north, tropical savanna center, and subtropical south"
+        },
+        "capital": { "zh": "巴西利亞（經濟與文化都會樞紐為聖保羅及里約）", "en": "Brasília (Financial hub: São Paulo)" }
+      },
+      "demographics": {
+        "population": { "zh": "約 2 億 1,200 萬人（全球第七人口大國）", "en": "Approx. 212 Million (7th most populous)" },
+        "ethnicGroups": {
+          "zh": "多元融合社會：帕爾多混血族群、歐裔、非裔、原住民族及海外最大日裔社群（與龐大臺僑社群）",
+          "en": "Diverse melting pot of Pardo, European, Afro-Brazilian, Indigenous, and the largest Japanese diaspora outside Japan"
+        },
+        "officialLanguages": {
+          "zh": "葡萄牙語（美洲唯一以葡語為官方語言之國家）",
+          "en": "Portuguese (sole Portuguese-speaking nation in the Americas)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 2.2 兆美元（南美洲最大經濟體，G20 核心成員）", "en": "Approx. US$2.2 Trillion (Largest economy in South America)" },
+        "mainIndustries": {
+          "zh": "現代農牧業（咖啡、黃豆、牛肉）、鐵礦砂與能源、支線客機航太（Embraer）及生質燃料",
+          "en": "Agribusiness (coffee, soybeans, beef), iron ore & energy, aerospace (Embraer), and biofuels"
+        },
+        "currency": { "zh": "巴西雷亞爾 (BRL)", "en": "Brazilian Real (BRL)" },
+        "taiwanTradeHighlight": {
+          "zh": "巴西是臺灣在南美洲最大貿易夥伴與第一大咖啡生豆及黃豆玉米來源國，亦為臺商進軍南美市場重要基地",
+          "en": "Taiwan's largest trading partner in South America and a top supplier of raw coffee beans, soybeans, corn, and iron ore"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "里約熱內盧森巴嘉年華（Rio Carnival）與六月節（Festa Junina）",
+          "en": "Rio Carnival Samba Parades & Festa Junina Folk Celebrations"
+        },
+        "cuisine": {
+          "zh": "巴西黑豆燉肉（Feijoada）、炭烤牛排（Churrasco）、起司麵包球（Pão de Queijo）與巴西莓碗",
+          "en": "Feijoada (black bean stew), Churrasco barbecue, Pão de Queijo cheese bread, and Açaí bowls"
+        },
+        "worldHeritage": {
+          "zh": "巴西利亞現代主義都城、伊瓜蘇國家公園與潘塔納爾濕地等 24 處世界遺產",
+          "en": "24 UNESCO Sites including Brasília, Iguaçu National Park, and Pantanal Conservation Area"
+        },
+        "funFact": {
+          "zh": "巴西連續百餘年位居全球最大咖啡生產與出口國，同時擁有地球約 60% 的亞馬遜雨林及奪得五屆世界盃足球賽冠軍的輝煌紀錄",
+          "en": "World's top coffee producer for over 150 years, steward of 60% of the Amazon rainforest, and record 5-time FIFA World Cup champion"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "巴西商務辦事處處長", "en": "Director, Commercial Office of Brazil to Taipei" },
+      "name": { "zh": "桑路易", "en": "Luís Cláudio Villafañe Gomes Santos" },
+      "initials": "LV",
+      "photoUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/CRE_-_Comiss%C3%A3o_de_Rela%C3%A7%C3%B5es_Exteriores_(31239258431).jpg?width=500",
+      "arrivalYear": 2024,
+      "arrivalDetail": {
+        "zh": "2024 年 8 月就任巴西商務辦事處處長（一等公使銜職業外交官兼歷史學者）",
+        "en": "Assumed office in Taipei in Aug 2024 (Minister of First Class & accomplished historian)"
+      },
+      "education": {
+        "zh": "巴西利亞大學地理學士、外交博士與里奧布蘭科外交學院畢業，紐約大學政治學深造及歷史學博士",
+        "en": "B.A. in Geography, M.A. & Ph.D. in History (Univ. of Brasília); Rio Branco Institute; NYU Political Science"
+      },
+      "careerTimeline": [
+        {
+          "period": "早年駐外",
+          "role": {
+            "zh": "進入巴西外交部（Itamaraty）逾 30 年，派駐紐約聯合國、墨西哥城、華府、蒙特維多與里斯本",
+            "en": "30+ years in Brazil's Itamaraty; served in New York, Mexico City, Washington D.C., Montevideo & Lisbon"
+          }
+        },
+        {
+          "period": "2017–2022",
+          "role": {
+            "zh": "出任巴西駐尼加拉瓜特命全權大使",
+            "en": "Ambassador of Brazil to Nicaragua"
+          }
+        },
+        {
+          "period": "2022–2024",
+          "role": {
+            "zh": "擔任巴西駐美國亞特蘭大總領事館總領事，並榮膺巴西歷史地理學會會員",
+            "en": "Consul-General of Brazil in Atlanta, USA; Corresponding Member of the Brazilian Historical & Geographic Institute"
+          }
+        },
+        {
+          "period": "2024.08–現今",
+          "role": {
+            "zh": "履新巴西商務辦事處處長，推動臺巴農產貿易、經貿交流與文化出版合作",
+            "en": "Director of Commercial Office of Brazil to Taipei, advancing bilateral trade & cultural dialogue"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "argentina",
+    "isoCode": "AR",
+    "name": { "zh": "阿根廷", "en": "Argentina" },
+    "officialName": { "zh": "阿根廷共和國", "en": "Argentine Republic" },
+    "region": { "id": "americas", "zh": "美洲", "en": "Americas" },
+    "flagColors": ["#74ACDF", "#FFFFFF", "#F6B40E"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1992,
+      "establishedDate": "1992-07-09",
+      "missionName": {
+        "zh": "阿根廷商務文化辦事處",
+        "en": "Argentina Trade and Cultural Office"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 15 樓 1512 室（國貿大樓）",
+        "en": "Suite 1512, 15F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2757-6556",
+      "website": "https://occat.cancilleria.gob.ar/",
+      "services": [
+        { "zh": "赴阿電子旅遊許可與簽證", "en": "AVE Electronic Visas & Consular" },
+        { "zh": "農畜葡萄酒與鋰礦商務交流", "en": "Agri-Food, Wine & Lithium Trade" },
+        { "zh": "探戈藝術與西語文化活動", "en": "Tango & Cultural Programs" },
+        { "zh": "阿根廷旅臺僑民服務", "en": "Argentine Community Support" }
+      ]
+    },
+    "tagline": {
+      "zh": "南美「世界糧倉」與探戈故鄉，從巴塔哥尼亞冰川到門多薩佳釀令人心馳神往。",
+      "en": "Home of tango, Patagonian glaciers, and the fertile Pampas—connecting South America's breadbasket with Taiwan."
+    },
+    "summary": {
+      "zh": "阿根廷商務文化辦事處自 1992 年在臺運作，協助推動臺阿穀物農產、葡萄酒、冷凍海產與礦業貿易，並積極舉辦探戈藝文展演及留學簽證等多元交流。",
+      "en": "Operating in Taipei since 1992, the Argentina Trade and Cultural Office promotes bilateral trade in grains, Malbec wines, seafood, and energy materials while showcasing tango heritage and educational links."
+    },
+    "tags": [
+      { "zh": "巴塔哥尼亞冰川", "en": "Patagonia" },
+      { "zh": "探戈與足球", "en": "Tango & Football" },
+      { "zh": "彭巴草原糧倉", "en": "Pampas Agriculture" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1791462183426-0357d1233741?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "南巴塔哥尼亞菲茨羅伊峰（Mount Fitz Roy）與冰川花崗岩尖峰",
+          "en": "Mount Fitz Roy and Glaciers in El Chaltén, Patagonia"
+        },
+        "location": { "zh": "聖克魯斯省查爾騰", "en": "El Chaltén, Patagonia" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1678838032358-d5ef71b283db?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "布宜諾斯艾利斯七月九日大道方尖碑地標",
+          "en": "Obelisco Monument on 9 de Julio Avenue, Buenos Aires"
+        },
+        "location": { "zh": "布宜諾斯艾利斯", "en": "Buenos Aires" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1605101898436-3a4804fcd0c7?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "世界最南端城市烏斯懷亞與火地島雪山峽灣",
+          "en": "Ushuaia and Tierra del Fuego Fjords at the End of the World"
+        },
+        "location": { "zh": "火地島烏斯懷亞", "en": "Ushuaia, Tierra del Fuego" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "南美洲南部，西倚安地斯山脈與智利為界，東臨大西洋，北接巴拉圭與巴西",
+          "en": "Southern South America between the Andes Mountains and the South Atlantic Ocean"
+        },
+        "area": { "zh": "2,780,400 平方公里（全球面積第八大國、南美第二大國）", "en": "2,780,400 km² (8th largest country globally)" },
+        "climate": {
+          "zh": "北起亞熱帶雨林、中部溫帶彭巴草原，南至巴塔哥尼亞寒帶冰原",
+          "en": "Subtropical north, temperate Pampas plains, and subpolar glacial south"
+        },
+        "capital": { "zh": "布宜諾斯艾利斯", "en": "Buenos Aires" }
+      },
+      "demographics": {
+        "population": { "zh": "約 4,570 萬人", "en": "Approx. 45.7 Million" },
+        "ethnicGroups": {
+          "zh": "以義大利與西班牙移民後裔為主體，並融合梅斯蒂索、原住民族與亞洲移民社群",
+          "en": "Predominantly European descent (Italian & Spanish heritage), alongside Mestizo, Indigenous & Asian communities"
+        },
+        "officialLanguages": {
+          "zh": "西班牙語（具獨特的里奧普拉塔口音）",
+          "en": "Spanish (distinctive Rioplatense accent)"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 6,300 億美元（南美洲重要農礦大國）", "en": "Approx. US$630 Billion" },
+        "mainIndustries": {
+          "zh": "大豆、玉米、小麥與優質牛肉出口、鋰三角礦產與頁岩油氣、軟體科技與葡萄酒",
+          "en": "Soybeans, corn, wheat, beef exports, Lithium Triangle mining, energy, software & Malbec wine"
+        },
+        "currency": { "zh": "阿根廷披索 (ARS)", "en": "Argentine Peso (ARS)" },
+        "taiwanTradeHighlight": {
+          "zh": "阿根廷為臺灣重要玉米、黃豆及紅魷魚／海產進口來源，近年亦聚焦電動車關鍵鋰礦與農牧科技交流",
+          "en": "Key supplier of feed corn, soybeans, and seafood to Taiwan, with emerging dialogue in lithium supply chains"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "布宜諾斯艾利斯國際探戈節暨世界盃、門多薩葡萄採收節（Fiesta de la Vendimia）",
+          "en": "Buenos Aires Tango Festival & World Cup and Mendoza Grape Harvest Festival"
+        },
+        "cuisine": {
+          "zh": "阿根廷炭火牛排烤肉（Asado）、酥皮肉餡餃（Empanadas）、牛奶焦糖醬與瑪黛茶（Yerba Mate）",
+          "en": "Asado wood-fired barbecue, Empanadas, Dulce de Leche, Malbec wine & Yerba Mate tea"
+        },
+        "worldHeritage": {
+          "zh": "洛斯格拉西亞雷斯冰川國家公園、伊瓜蘇瀑布與「探戈」無形文化遺產（12 處遺產）",
+          "en": "12 UNESCO Sites including Los Glaciares National Park, Iguazú & Tango Cultural Heritage"
+        },
+        "funFact": {
+          "zh": "同時擁有美洲最高峰（阿空加瓜山 6,961 公尺）與世界最南端都市烏斯懷亞；且該國書店人均密度高居世界第一",
+          "en": "Home to the highest peak in the Americas (Aconcagua) and southernmost city (Ushuaia), and boasts the most bookstores per capita in the world"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "阿根廷商務文化辦事處處長", "en": "Director, Argentina Trade and Cultural Office" },
+      "name": { "zh": "赫南德斯", "en": "Carlos Alberto Hernández" },
+      "initials": "CH",
+      "photoUrl": null,
+      "arrivalYear": 2024,
+      "arrivalDetail": {
+        "zh": "2024 年 7 月就任處長（一等特命全權公使銜資深職業外交官）",
+        "en": "Assumed office in Taipei in Jul 2024 (Minister Plenipotentiary of First Class)"
+      },
+      "education": {
+        "zh": "阿根廷國家外交學院（ISEN）職業外交官培訓體系畢業",
+        "en": "Graduate of the Instituto del Servicio Exterior de la Nación (ISEN), Argentina"
+      },
+      "careerTimeline": [
+        {
+          "period": "早年歷練",
+          "role": {
+            "zh": "進入阿根廷外交部職業外交官體系（SEN），歷練多項雙邊與領務職務",
+            "en": "Career diplomat in Argentina's Servicio Exterior de la Nación (SEN), advancing to Minister Plenipotentiary"
+          }
+        },
+        {
+          "period": "駐歐職務",
+          "role": {
+            "zh": "出任阿根廷駐羅馬尼亞大使館代理館長（代辦）",
+            "en": "Served as Chargé d'Affaires at the Embassy of Argentina in Romania"
+          }
+        },
+        {
+          "period": "2018–2020",
+          "role": {
+            "zh": "獲任命為阿根廷駐卡達特命全權大使，推動中東經貿與投資關係",
+            "en": "Ambassador Extraordinary and Plenipotentiary of Argentina to Qatar"
+          }
+        },
+        {
+          "period": "2024.07–現今",
+          "role": {
+            "zh": "經阿根廷第 424/2024 號政令派任駐臺北商務文化辦事處處長",
+            "en": "Appointed Director of Argentina Trade and Cultural Office in Taipei via Decree 424/2024"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "chile",
+    "isoCode": "CL",
+    "name": { "zh": "智利", "en": "Chile" },
+    "officialName": { "zh": "智利共和國", "en": "Republic of Chile" },
+    "region": { "id": "americas", "zh": "美洲", "en": "Americas" },
+    "flagColors": ["#0039A6", "#FFFFFF", "#D52B1E"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1989,
+      "establishedDate": "1989-09-22",
+      "missionName": {
+        "zh": "智利商務辦事處",
+        "en": "Chilean Trade Office (ProChile Taipei)"
+      },
+      "address": {
+        "zh": "臺北市信義區信義路五段 5 號 7 樓 7B-06 室（世貿一館）",
+        "en": "Room 7B-06, 7F, No. 5, Sec. 5, Xinyi Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2723-0329",
+      "website": "https://www.prochile.gob.cl/chinese-taipei",
+      "services": [
+        { "zh": "生鮮水果鮭魚與葡萄酒推廣", "en": "Fresh Fruit, Salmon & Wine Exports" },
+        { "zh": "銅礦鋰礦與綠能投資媒合", "en": "Copper, Lithium & Green Hydrogen" },
+        { "zh": "臺智商務考察與展會", "en": "B2B Trade Missions & Expos" },
+        { "zh": "文創與觀光推廣", "en": "Creative Industries & Tourism" }
+      ]
+    },
+    "tagline": {
+      "zh": "從阿他加馬沙漠到復活節島的狹長太平洋國度，櫻桃、鮭魚與紅酒深受臺灣家庭喜愛。",
+      "en": "Pacific coastline spanning Atacama to Patagonia—supplying Taiwan with cherries, salmon, copper, and fine wines."
+    },
+    "summary": {
+      "zh": "智利商務辦事處（ProChile Taipei）自 1989 年正式更名運作，長期扮演臺智雙邊農食與礦產貿易推手。智利是臺灣冬季新鮮櫻桃、藍莓、鮭魚及精選葡萄酒的最重要來源國之一。",
+      "en": "Representing ProChile in Taipei since 1989, the Chilean Trade Office drives dynamic commerce with Taiwan—making Chile one of Taiwan's top suppliers of winter cherries, Atlantic salmon, wines, and refined copper."
+    },
+    "tags": [
+      { "zh": "櫻桃鮭魚紅酒", "en": "Cherries & Wine" },
+      { "zh": "銅與鋰礦樞紐", "en": "Copper & Lithium" },
+      { "zh": "復活節島奇觀", "en": "Rapa Nui & Patagonia" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1784108306567-34dd21b9f8db?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "百內國家公園冰川河流與壯麗安地斯花崗岩群峰",
+          "en": "Torres del Paine Glacial River and Snow-Capped Peaks"
+        },
+        "location": { "zh": "百內國家公園", "en": "Torres del Paine, Patagonia" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1717590866809-e68b35e3cea7?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "地球最乾燥之地阿他加馬沙漠鹽沼與高地火山",
+          "en": "Atacama Desert Salt Flats and Andean Volcanoes"
+        },
+        "location": { "zh": "阿他加馬沙漠", "en": "Atacama Desert" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1785537634757-7998091bea50?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "南太平洋復活節島拉帕努伊神秘摩艾石像群",
+          "en": "Moai Monolithic Statues on Rapa Nui (Easter Island)"
+        },
+        "location": { "zh": "復活節島", "en": "Rapa Nui (Easter Island)" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "南美洲西南部安地斯山脈與太平洋之間的狹長絲帶型國家，另轄復活節島等太平洋領地",
+          "en": "Long ribbon-like nation along South America's Pacific coast, including Rapa Nui (Easter Island)"
+        },
+        "area": { "zh": "756,102 平方公里（南北綿延超過 4,300 公里）", "en": "756,102 km² (Stretching >4,300 km north to south)" },
+        "climate": {
+          "zh": "北端極乾阿他加馬沙漠、中部地中海氣候、南部溫帶雨林與峽灣冰川",
+          "en": "Hyper-arid Atacama north, Mediterranean central valleys, and temperate fjords/glaciers south"
+        },
+        "capital": { "zh": "聖地牙哥", "en": "Santiago" }
+      },
+      "demographics": {
+        "population": { "zh": "約 1,980 萬人", "en": "Approx. 19.8 Million" },
+        "ethnicGroups": {
+          "zh": "歐裔與混血智利人為主，並有馬普切族（Mapuche）與拉帕努伊族等原住民族群",
+          "en": "European & Mestizo Chilean majority, alongside Mapuche, Aymara, and Rapa Nui Indigenous peoples"
+        },
+        "officialLanguages": {
+          "zh": "西班牙語（當地具獨特俗語詞彙）",
+          "en": "Spanish"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 3,350 億美元（拉美制度穩定與高開放度經濟體，OECD 成員）", "en": "Approx. US$335 Billion (OECD member economy)" },
+        "mainIndustries": {
+          "zh": "銅礦（全球最大產國）、鋰礦、綠氫能源、溫帶水果、大西洋鮭魚養殖與葡萄酒",
+          "en": "Copper (world's #1 producer), lithium, green hydrogen, fresh fruit, farmed salmon & wine"
+        },
+        "currency": { "zh": "智利披索 (CLP)", "en": "Chilean Peso (CLP)" },
+        "taiwanTradeHighlight": {
+          "zh": "智利為臺灣第一大鮮食櫻桃與精煉銅進口來源國之一，反季節生鮮水果與鮭魚在臺灣超市極具口碑",
+          "en": "Major supplier of counter-seasonal cherries, blueberries, salmon, wines, and refined copper to Taiwan"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "智利獨立慶典週（Fiestas Patrias，9 月 18 日）與復活節島塔帕蒂文化節",
+          "en": "Fiestas Patrias (Sept 18 Independence Week) & Tapati Rapa Nui Cultural Festival"
+        },
+        "cuisine": {
+          "zh": "智利玉米派（Pastel de Choclo）、烤肉餡餅、海膽海鮮湯與卡本內／卡門內爾紅酒",
+          "en": "Pastel de Choclo (corn & beef pie), Empanadas de Pino, sea urchin dishes & Carménère wine"
+        },
+        "worldHeritage": {
+          "zh": "拉帕努伊國家公園（復活節島）、瓦爾帕萊索港城與奇洛埃木教堂等 7 處遺產",
+          "en": "7 UNESCO Sites including Rapa Nui National Park, Valparaíso Seaport & Chiloé Churches"
+        },
+        "funFact": {
+          "zh": "擁有兩位諾貝爾文學獎詩人（聶魯達與米斯特拉爾），並因阿他加馬高地極少雲雨而聚集全球最密集的天文觀測望遠鏡陣列",
+          "en": "Home to two Nobel Literature laureates (Neruda & Mistral) and the Atacama Desert's ALMA astronomical observatory—one of Earth's clearest night skies"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "智利商務辦事處處長", "en": "Director, Chilean Trade Office (ProChile)" },
+      "name": { "zh": "史密特", "en": "Fernando Mariano Schmidt Hernández" },
+      "initials": "FS",
+      "photoUrl": null,
+      "arrivalYear": 2021,
+      "arrivalDetail": {
+        "zh": "約 2021–2022 年接任處長（具國立政治大學亞太研究博士學位，深諳臺灣經貿脈動）",
+        "en": "Appointed Director ~2021/2022 (Ph.D. in Asia-Pacific Studies from NCCU, Taipei)"
+      },
+      "education": {
+        "zh": "智利安地斯大學歷史學士、西班牙薩拉曼卡大學東亞研究碩士、臺灣國立政治大學亞太研究博士（2016）",
+        "en": "B.A. History (U. de Los Andes); M.A. East Asian Studies (Univ. of Salamanca); Ph.D. Asia-Pacific Studies (NCCU, Taiwan)"
+      },
+      "careerTimeline": [
+        {
+          "period": "2013–2016",
+          "role": {
+            "zh": "任職 ProChile 駐臺商務團隊，並於國立政治大學完成亞太國際經貿政治博士論文",
+            "en": "Worked on ProChile's Taipei trade team while earning his Ph.D. at National Chengchi University"
+          }
+        },
+        {
+          "period": "2017–2021",
+          "role": {
+            "zh": "返智擔任智利貿易促進局（ProChile）聖地牙哥總部亞太暨大洋洲組副組長與代理組長",
+            "en": "Sub-director & Acting Head of the Asia and Oceania Department at ProChile HQ in Santiago"
+          }
+        },
+        {
+          "period": "2021–現今",
+          "role": {
+            "zh": "出任智利商務辦事處處長，擴大智利生鮮蔬果、葡萄酒、鮭魚與綠能產業對臺 B2B 媒合",
+            "en": "Director of Chilean Trade Office in Taipei, expanding agri-food, wine, salmon & green-energy trade"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "peru",
+    "isoCode": "PE",
+    "name": { "zh": "秘魯", "en": "Peru" },
+    "officialName": { "zh": "秘魯共和國", "en": "Republic of Peru" },
+    "region": { "id": "americas", "zh": "美洲", "en": "Americas" },
+    "flagColors": ["#D91023", "#FFFFFF", "#D91023"],
+    "diplomaticStatus": {
+      "type": "office",
+      "label": { "zh": "在臺設立外交／代表機構", "en": "Representative Office in Taiwan" },
+      "establishedYear": 1994,
+      "establishedDate": "1994-05-03",
+      "missionName": {
+        "zh": "秘魯駐台北商務辦事處",
+        "en": "Commercial Office of Peru in Taipei (OCEX Taipei)"
+      },
+      "address": {
+        "zh": "臺北市信義區基隆路一段 333 號 16 樓 1613 室（國貿大樓）",
+        "en": "Suite 1613, 16F, No. 333, Sec. 1, Keelung Rd., Xinyi Dist., Taipei"
+      },
+      "phone": "(02) 2757-7017",
+      "website": "https://www.facebook.com/Peru.tw",
+      "services": [
+        { "zh": "超級食物與海產對臺出口推廣", "en": "Superfoods, Avocado & Seafood Trade" },
+        { "zh": "羊駝毛織品與設計精品媒合", "en": "Alpaca Textiles & Design Promotion" },
+        { "zh": "秘魯觀光旅遊資訊推廣", "en": "Machu Picchu & Tourism Promotion" },
+        { "zh": "商務考察與投資對接", "en": "Bilateral Investment & Trade Inquiries" }
+      ]
+    },
+    "tagline": {
+      "zh": "印加帝國馬丘比丘與世界級美食之都，藜麥、藍莓、酪梨與羊駝織品在臺廣受歡迎。",
+      "en": "Land of Machu Picchu and global gastronomy—exporting superfoods, avocados, and alpaca textiles to Taiwan."
+    },
+    "summary": {
+      "zh": "秘魯駐台北商務辦事處（OCEX Taipei）隸屬秘魯外貿旅遊部體系，專注推動超級食物（藜麥、藍莓、酪梨）、冷凍漁產、銅鋅礦產與精品羊駝毛織品對臺出口，並推廣馬丘比丘等秘魯深度觀光。",
+      "en": "Part of Peru's global OCEX network, the Commercial Office of Peru in Taipei promotes exports of Peruvian superfoods, avocados, blueberries, seafood, minerals, and fine alpaca textiles alongside cultural tourism."
+    },
+    "tags": [
+      { "zh": "印加馬丘比丘", "en": "Machu Picchu" },
+      { "zh": "世界美食之都", "en": "Global Gastronomy" },
+      { "zh": "超級食物與羊駝", "en": "Superfoods & Alpaca" }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1454162036521-d8f314ebae96?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "安地斯雲霧山脊上的印加聖城馬丘比丘全景",
+          "en": "Panoramic View of the Inca Citadel of Machu Picchu"
+        },
+        "location": { "zh": "庫斯科馬丘比丘", "en": "Machu Picchu, Cusco" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1545330785-15356daae141?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "海拔五千公尺的彩虹山（Vinicunca）礦物七彩山稜",
+          "en": "Mineral-Striped Peaks of Rainbow Mountain (Vinicunca)"
+        },
+        "location": { "zh": "安地斯彩虹山", "en": "Vinicunca, Cusco Region" },
+        "credit": "Unsplash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1770834035578-2de752afe3fc?auto=format&fit=crop&w=1400&q=85",
+        "caption": {
+          "zh": "神聖谷地奧揚泰坦波古印加石造梯田與遺址",
+          "en": "Ancient Inca Stone Terraces at Ollantaytambo, Sacred Valley"
+        },
+        "location": { "zh": "印加聖谷", "en": "Sacred Valley, Peru" },
+        "credit": "Unsplash"
+      }
+    ],
+    "pillars": {
+      "geography": {
+        "location": {
+          "zh": "南美洲太平洋沿岸中部，縱貫沙漠海岸（Costa）、安地斯山區（Sierra）與亞馬遜雨林（Selva）",
+          "en": "Western South America uniting arid Pacific coast, high Andes peaks, and lush Amazon basin"
+        },
+        "area": { "zh": "1,285,216 平方公里（南美第三大國）", "en": "1,285,216 km² (3rd largest in South America)" },
+        "climate": {
+          "zh": "海岸涼爽少雨、安地斯高地晝夜溫差大、東部亞馬遜終年濕熱",
+          "en": "Mild dry Pacific coast, crisp highland Andes, and humid tropical Amazon east"
+        },
+        "capital": { "zh": "利馬", "en": "Lima" }
+      },
+      "demographics": {
+        "population": { "zh": "約 3,430 萬人", "en": "Approx. 34.3 Million" },
+        "ethnicGroups": {
+          "zh": "麥士蒂索人（約 60%）、克丘亞與艾馬拉等安地斯原住民族（約 26%）及歐亞裔（含日裔與華裔社群）",
+          "en": "Mestizo (~60%), Quechua & Aymara Indigenous peoples (~26%), plus European, Japanese & Chinese-Peruvian communities"
+        },
+        "officialLanguages": {
+          "zh": "西班牙語（全國通用），並於原住民地區並列克丘亞語及艾馬拉語為官方語言",
+          "en": "Spanish alongside Quechua and Aymara in indigenous regions"
+        }
+      },
+      "economy": {
+        "gdp": { "zh": "約 2,850 億美元", "en": "Approx. US$285 Billion" },
+        "mainIndustries": {
+          "zh": "銅鋅銀金礦業、高值農產出口（藍莓、蘆筍、酪梨、咖啡）、遠洋漁業與紡織旅遊",
+          "en": "Copper, zinc & gold mining, high-value agri-exports (blueberries, avocados, quinoa), fisheries & tourism"
+        },
+        "currency": { "zh": "秘魯索爾 (PEN)", "en": "Peruvian Sol (PEN)" },
+        "taiwanTradeHighlight": {
+          "zh": "秘魯為臺灣重要藍莓、秘魯魷魚、魚粉及礦砂來源國，雙方亦透過 APEC 架構維持密切經貿對話",
+          "en": "Key supplier of blueberries, avocados, giant squid, fishmeal, and minerals to Taiwan within the APEC framework"
+        }
+      },
+      "culture": {
+        "festivals": {
+          "zh": "庫斯科太陽祭（Inti Raymi，每年 6 月冬至盛典）與聖女坎德拉里亞節",
+          "en": "Inti Raymi (Inca Festival of the Sun in Cusco) & Fiesta de la Candelaria"
+        },
+        "cuisine": {
+          "zh": "多次獲評「世界最佳美食目的地」——檸檬醃生魚（Ceviche）、秘魯炒牛肉（Lomo Saltado，融合華人 Chifa 料理影響）",
+          "en": "World-acclaimed culinary capital: Ceviche, Lomo Saltado (Chinese-Peruvian Chifa fusion), and Pisco Sour"
+        },
+        "worldHeritage": {
+          "zh": "馬丘比丘歷史保護區、納斯卡線地畫、庫斯科古城與卡拉爾聖城等 13 處遺產",
+          "en": "13 UNESCO Sites including Machu Picchu, Nazca Lines, Historic Cusco & Sacred City of Caral"
+        },
+        "funFact": {
+          "zh": "馬鈴薯的原生故鄉（境內保有超過 3,000 種原生馬鈴薯），且中式料理在當地融入生活成為國民美食「Chifa」",
+          "en": "Birthplace of the potato (cultivating 3,000+ native varieties) and home to 'Chifa'—beloved Chinese-Peruvian fusion cuisine"
+        }
+      }
+    },
+    "envoy": {
+      "title": { "zh": "秘魯駐台北商務辦事處代理代表", "en": "Acting Representative & Economic-Commercial Counselor" },
+      "name": { "zh": "蓋維斯", "en": "José Belarmino Gálvez Agurto" },
+      "initials": "JG",
+      "photoUrl": null,
+      "arrivalYear": 2026,
+      "arrivalDetail": {
+        "zh": "2026 年兼任秘魯駐台北商務辦事處代理代表（兼駐印度新德里經濟商務參事）",
+        "en": "Designated Acting Head for OCEX Taipei in 2026 (concurrently Economic-Commercial Counselor in New Delhi)"
+      },
+      "education": {
+        "zh": "秘魯聖伊格納西奧德洛約拉大學經濟學士、新加坡南洋理工大學 MBA、史丹佛大學策略與風險管理高階研習",
+        "en": "B.A. Economics (USIL Peru); MBA (Nanyang Technological Univ., Singapore); Executive Program (Stanford Univ.)"
+      },
+      "careerTimeline": [
+        {
+          "period": "早期商界",
+          "role": {
+            "zh": "於秘魯銀行業與顧問機構（BCP 銀行、Aon 及 APOYO 集團）擔任策略與企業管理要職",
+            "en": "Held strategy & corporate management leadership roles at BCP, Aon, and Grupo APOYO in Peru"
+          }
+        },
+        {
+          "period": "2025",
+          "role": {
+            "zh": "通過秘魯出口與旅遊促進委員會（PROMPERÚ）外派經貿參事公開甄選名列前茅",
+            "en": "Top-ranked candidate in PROMPERÚ / MINCETUR merit competition for overseas Economic-Commercial Counselors"
+          }
+        },
+        {
+          "period": "2026.03",
+          "role": {
+            "zh": "赴印度新德里就任秘魯駐印度經濟商務參事",
+            "en": "Assumed post as Economic-Commercial Counselor of Peru in New Delhi, India"
+          }
+        },
+        {
+          "period": "2026–現今",
+          "role": {
+            "zh": "奉派兼理秘魯駐東京及駐臺北商務辦事處（OCEX Taipei）代理館務與雙邊農食礦產推廣",
+            "en": "Designated concurrent Acting Head for OCEX Tokyo and OCEX Taipei"
+          }
+        }
+      ]
+    }
+  }
+]

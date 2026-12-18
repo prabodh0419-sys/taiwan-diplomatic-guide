@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-display: "Space Grotesk", "Noto Sans TC", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Neo-Editorial Paper Background */
+.bg-editorial-paper {
+  background-color: #FAF7F0;
+  background-image: radial-gradient(rgba(18, 18, 18, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Hard-Shadow Editorial Surfaces */
+.editorial-card {
+  border: 2px solid #121212;
+  box-shadow: 6px 6px 0px #121212;
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0px #121212;
+}
+
+.editorial-card:active {
+  transform: translate(1px, 1px);
+  box-shadow: 4px 4px 0px #121212;
+}
+
+.editorial-shadow-sm {
+  border: 2px solid #121212;
+  box-shadow: 3px 3px 0px #121212;
+}
+
+.editorial-shadow-md {
+  border: 2px solid #121212;
+  box-shadow: 5px 5px 0px #121212;
+}
+
+/* Hand-crafted Sticker Badge */
+.sticker-badge {
+  border: 2px solid #121212;
+  box-shadow: 3px 3px 0px #121212;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .sticker-badge {
+  transform: rotate(0deg) scale(1.04);
+}
+
+/* Micro-animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-5px) rotate(-1.5deg);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 460ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 300ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-in {
+  animation: fadeIn 220ms ease-out both;
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
